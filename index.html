@@ -1,19 +1,19 @@
-<!doctype html><html lang="ur"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Class 5-10 Online Test — جماعت 5 سے 10 ٹیسٹ</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Class 5-10 Online Test</title>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#14532d;color:#fff;padding:18px;text-align:center}main{max-width:760px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:14px 18px;font-size:17px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}input,select,textarea{width:100%;padding:13px;font-size:17px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.opt{display:block;background:#f8fafc;border:2px solid #cbd5e1;border-radius:10px;padding:13px;margin:8px 0;font-size:17px}.opt input{width:auto;transform:scale(1.4);margin-right:10px}.sheet{background:#fffdf5;border:2px solid #14532d}.hide{display:none}table{width:100%;border-collapse:collapse}td,th{border:1px solid #ccc;padding:8px}.big{font-size:20px;font-weight:700}</style></head>
-<body><header><h1>📝 Class 5 to 10 Online Test</h1><p>جماعت 5 سے 10 — سائنس، ریاضی، اردو، انگریزی | سارے چیپٹر | ہر ہفتے جمعرات چیپٹر وائز ٹیسٹ</p><p>پہلا ٹیسٹ: جمعرات 24 دسمبر 2026 — رہ جائے تو اگلے دن بھی دے سکتے ہیں (Late لکھا جائے گا)</p></header>
+<body><header><h1>📝 Class 5 to 10 Online Test</h1><p>Classes 5 to 10 — Science, Maths, Urdu, English | All Chapters | Weekly Chapter-wise Test Every Thursday</p><p>First test: Thursday 24 December 2026 — if you miss it, you can take it the next day (marked Late)</p></header>
 <main>
-<section id="home" class="card"><p class="big">جماعت چنیں / Choose Class</p><div id="classes"></div><p class="big">مضمون چنیں / Choose Subject</p><div id="subjects"></div>
-<button class="alt" onclick="showRecords()">📊 میرا ریکارڈ / My Record</button>
-<p>دوست کو یہی لنک بھیجیں، وہ اپنا نام لکھ کر اپنا ٹیسٹ دے سکتا ہے۔ ریکارڈ اسی موبائل/براؤزر میں محفوظ رہتا ہے۔</p></section>
+<section id="home" class="card"><p class="big">Choose Class</p><div id="classes"></div><p class="big">Choose Subject</p><div id="subjects"></div>
+<button class="alt" onclick="showRecords()">📊 My Record</button>
+<p>Send this link to a friend — they can enter their own name and take their own test. Records are saved on this phone/browser.</p></section>
 
 <section id="form" class="card hide"><p class="big" id="formTitle"></p>
-<label>طالب علم کا نام / Student Name<input id="studentName" placeholder="اپنا نام لکھیں"></label>
-<label>سکول کا نام / School Name<input id="schoolName" placeholder="سکول کا نام"></label>
-<label>رول نمبر / Roll Number<input id="rollNo" placeholder="رول نمبر"></label>
-<label>جماعت / Class<select id="cls"></select></label>
-<label>چیپٹر / Chapter<select id="chapterSel"></select></label>
-<button onclick="startPaper()">▶ پیپر شروع کریں / Start Paper</button><button class="alt" onclick="back()">واپس</button></section>
+<label>Student Name<input id="studentName" placeholder="Enter your name"></label>
+<label>School Name<input id="schoolName" placeholder="School name"></label>
+<label>Roll Number<input id="rollNo" placeholder="Roll number"></label>
+<label>Class<select id="cls"></select></label>
+<label>Chapter<select id="chapterSel"></select></label>
+<button onclick="startPaper()">▶ Start Paper</button><button class="alt" onclick="back()">Back</button></section>
 
 <section id="paper" class="card sheet hide"></section>
 <section id="result" class="card hide"></section>
@@ -24,22 +24,22 @@ let DATA={},subject='',current=null,selClass='8';const el=id=>document.getElemen
 fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;document.getElementById('classes').innerHTML=Object.keys(d).map(c=>`<button class="alt" onclick="setClass('${c}')">Class ${c}</button>`).join('');setClass('8')});function setClass(c){selClass=c;document.getElementById('subjects').innerHTML=Object.keys(DATA[c]).map(s=>`<button onclick="choose('${s}')">${s} (${DATA[c][s].length} chapters)</button>`).join('')}
 function hideAll(){['home','form','paper','result','records'].forEach(i=>document.getElementById(i).classList.add('hide'))}
 function back(){hideAll();document.getElementById('home').classList.remove('hide')}
-function choose(s){subject=s;hideAll();document.getElementById('form').classList.remove('hide');document.getElementById('formTitle').textContent=s+' — پہلے اپنی معلومات لکھیں';
+function choose(s){subject=s;hideAll();document.getElementById('form').classList.remove('hide');document.getElementById('formTitle').textContent=s+' — Enter Your Details First';
 document.getElementById('cls').innerHTML=`<option>${selClass}th</option>`;el('chapterSel').innerHTML=DATA[selClass][s].map((c,i)=>`<option value="${i}">Chapter ${i+1}: ${c.ch}</option>`).join('');
 let saved=JSON.parse(localStorage.getItem('student')||'{}');el('studentName').value=saved.name||'';el('schoolName').value=saved.school||'';el('rollNo').value=saved.roll||''}
-function startPaper(){if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert('نام، سکول کا نام اور رول نمبر سب لکھیں');return}
+function startPaper(){if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert('Please enter name, school name and roll number');return}
 localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
-let ch=DATA[selClass][subject][+el('chapterSel').value];current=ch;hideAll();let p=document.getElementById('paper');p.classList.remove('hide');
+let ch=DATA[selClass][subject][+el('chapterSel').value];current=ch;hideAll();let p=document.getElementById('paper');p.classList.remove('hide');p.dir=(subject==='Urdu'?'rtl':'ltr');
 p.innerHTML=`<h2 style="text-align:center">TEST SHEET — ${subject}</h2><p><b>Name:</b> ${el('studentName').value} &nbsp; <b>School:</b> ${el('schoolName').value} &nbsp; <b>Roll No:</b> ${el('rollNo').value} &nbsp; <b>Class:</b> ${selClass}th</p><p><b>Chapter:</b> ${ch.ch} &nbsp; <b>Marks:</b> ${ch.mcqs.length} MCQ + written</p><hr>`+
 ch.mcqs.map((m,i)=>`<div><p class="big">Q${i+1}. ${m.q}</p>${m.o.map((o,j)=>`<label class="opt"><input type="radio" name="q${i}" value="${j}"> ${'ABCD'[j]}. ${o}</label>`).join('')}</div>`).join('')+
-`<h3>لکھنے والے سوال / Written Questions</h3>`+ch.written.map((w,i)=>`<p class="big">W${i+1}. ${w}</p><textarea id="w${i}" rows="4" placeholder="یہاں ٹیپ کر کے جواب لکھیں..."></textarea>`).join('')+
-`<button onclick="submitPaper()">✔ پیپر جمع کریں / Submit Paper</button>`;window.scrollTo(0,0)}
-function submitPaper(){let score=0,rows=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=q${i}]:checked`);let ok=sel&&+sel.value===m.a;if(ok)score++;return `<tr><td>Q${i+1}</td><td>${ok?'✔ صحیح':'✘ غلط'}</td><td>${m.o[m.a]}</td></tr>`}).join('');
+`<h3>Written Questions</h3>`+ch.written.map((w,i)=>`<p class="big">W${i+1}. ${w}</p><textarea id="w${i}" rows="4" placeholder="Tap here and write your answer..."></textarea>`).join('')+
+`<button onclick="submitPaper()">✔ Submit Paper</button>`;window.scrollTo(0,0)}
+function submitPaper(){let score=0,rows=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=q${i}]:checked`);let ok=sel&&+sel.value===m.a;if(ok)score++;return `<tr><td>Q${i+1}</td><td>${ok?'✔ Correct':'✘ Wrong'}</td><td>${m.o[m.a]}</td></tr>`}).join('');
 let now=new Date(),thu=new Date('2026-12-24T00:00:00');let late=now>new Date(thu.getTime()+86400000)?'Late':'On time / Practice';
 let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,written:[(el('w0')?el('w0').value:''),(el('w1')?el('w1').value:'')]};
 let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));
 hideAll();let r=document.getElementById('result');r.classList.remove('hide');
-r.innerHTML=`<h2>نتیجہ / Result: ${score} / ${current.mcqs.length}</h2><p>${rec.name} — ${subject} — ${current.ch}<br>${rec.date} — ${late}</p><table><tr><th>Sawal</th><th>Result</th><th>صحیح جواب</th></tr>${rows}</table><button onclick="back()">🏠 Home</button><button class="alt" onclick="showRecords()">📊 ریکارڈ دیکھیں</button>`}
+r.innerHTML=`<h2>Result: ${score} / ${current.mcqs.length}</h2><p>${rec.name} — ${subject} — ${current.ch}<br>${rec.date} — ${late}</p><table><tr><th>Question</th><th>Result</th><th>Correct Answer</th></tr>${rows}</table><button onclick="back()">🏠 Home</button><button class="alt" onclick="showRecords()">📊 View Record</button>`}
 function showRecords(){hideAll();let r=document.getElementById('records');r.classList.remove('hide');let all=JSON.parse(localStorage.getItem('records')||'[]');
-r.innerHTML='<h2>📊 ٹیسٹ ریکارڈ / Test Record</h2>'+(all.length?`<table><tr><th>نام</th><th>مضمون</th><th>چیپٹر</th><th>نمبر</th><th>تاریخ</th><th>حالت</th></tr>${all.slice().reverse().map(x=>`<tr><td>${x.name} (${x.roll}) Class ${x.cls||8}</td><td>${x.subject}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table>`:'<p>ابھی کوئی ٹیسٹ نہیں دیا۔</p>')+'<button onclick="back()">🏠 Home</button>'}
+r.innerHTML='<h2>📊 Test Record</h2>'+(all.length?`<table><tr><th>Name</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th>Status</th></tr>${all.slice().reverse().map(x=>`<tr><td>${x.name} (${x.roll}) Class ${x.cls||8}</td><td>${x.subject}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table>`:'<p>No test taken yet.</p>')+'<button onclick="back()">🏠 Home</button>'}
 </script></body></html>
