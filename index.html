@@ -8,7 +8,7 @@
 <section id="home" class="card"><p class="big" id="chooseClass"></p><div id="classes"></div><p class="big" id="chooseSubject"></p><div id="subjects"></div>
 <div id="weekly"></div>
 <div class="weekly" id="accountCard"><p class="big">🎓 Student Admission / Account</p>
-<p id="accStatus">First time? Create your account first. Write your email and phone/WhatsApp number — Admin and Muse will send weekly test message on both.</p>
+<p id="accStatus">🔒 Without account you cannot give any test. First time? Create your account first, or login. Write your email and phone/WhatsApp number — Admin and Muse will send weekly test message on both.</p>
 <div id="accForm">
 <label>Student Name<input id="accName"></label>
 <label>Class<select id="accClass"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
@@ -127,6 +127,9 @@ function setClass(c){selClass=c;renderClasses()}
 function hideAll(){['home','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));el('langBar').classList.add('hide')}
 function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}
 function back(){hideAll();el('home').classList.remove('hide')}
+function getAccount(){try{let a=JSON.parse(localStorage.getItem('account')||'null');return(a&&a.id&&a.email)?a:null}catch(e){return null}}
+function requireAccount(){let a=getAccount();if(a)return a;hideAll();el('home').classList.remove('hide');el('accMsg').textContent='🔒 First create your account or login. Without account you cannot give any test.';el('accountCard').scrollIntoView({behavior:'smooth'});setTimeout(()=>el('accName').focus(),400);alert('First create your account or login. Without account you cannot give any test.');return null}
+function logoutAccount(){localStorage.removeItem('account');location.reload()}
 function navRow(backFn,backLabel,nextFn,nextLabel){return `<div class="navrow"><button class="backb" onclick="${backFn}">⬅ ${t('back')}: ${backLabel}</button><button class="next" onclick="${nextFn}">${t('next')}: ${nextLabel} ➡</button></div>`}
 function renderNavs(){if(el('navHome'))el('navHome').innerHTML=navRow('showRecords()',t('navRecord'),'nextFromHome()',t('navDetails'));
 if(el('navForm'))el('navForm').innerHTML=navRow('back()',t('navHome'),'startPaper()',t('navPaper'))}
@@ -134,9 +137,9 @@ function nextFromHome(){if(!subject){alert(t('chooseSubjectFirst'));return}choos
 function backToForm(){hideAll();el('form').classList.remove('hide');applyLang()}
 function backToPaper(){if(current){showPaper()}else back()}
 
-function choose(s){subject=s;if(s==='Urdu'&&!langExplicit){paperLangSel='ur';localStorage.setItem('paperLang','ur')}
+function choose(s){let acc=requireAccount();if(!acc)return;subject=s;selClass=String(acc.class||selClass);if(s==='Urdu'&&!langExplicit){paperLangSel='ur';localStorage.setItem('paperLang','ur')}
 hideAll();el('form').classList.remove('hide');applyLang();fillForm(true);
-let saved=JSON.parse(localStorage.getItem('student')||'{}');el('studentName').value=saved.name||'';el('schoolName').value=saved.school||'';el('rollNo').value=saved.roll||''}
+el('studentName').value=acc.name||'';el('schoolName').value=acc.school||'';el('rollNo').value=acc.roll||''}
 function fillForm(resetChapter){let prev=el('chapterSel').value;
 el('formTitle').textContent=subjName(subject)+' — '+t('enterDetails');
 el('paperLangNote').textContent=(paperLang()==='ur'?t('paperInUr'):t('paperIn'))+(subject==='English'?' '+t('englishAlways'):'');
@@ -198,7 +201,7 @@ function buildFullPaper(base){let pat=patternFor(selClass,subject);
  let long=(base.written||[]).slice(2,3);
  pat=Object.assign({},pat,{obj:mcqs.length,short:short.length,long:long.length,total:mcqs.length+short.length*pat.shortMarks+long.length*pat.longMarks});
  return{ch:base.ch,mcqs:mcqs,written:[...short,...long],_short:short,_long:long,_pat:pat}}
-function startPaper(){if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
+function startPaper(){if(!requireAccount())return;if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
 localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
 let base=DATA[selClass][subject][+el('chapterSel').value];
 current=buildFullPaper(base);
@@ -260,7 +263,7 @@ async function registerReminder(){
 
 const API='https://ronaq-deals.vercel.app';
 function showAccount(){let s=JSON.parse(localStorage.getItem('account')||'null');
- if(s){el('accStatus').textContent='✔ Logged in: '+s.name+' — Class '+s.class+' — '+s.school+' — Roll '+s.roll;el('accForm').style.display='none';
+ if(s){el('accStatus').textContent='✔ Logged in: '+s.name+' — Class '+s.class+' — '+s.school+' — Roll '+s.roll;el('accForm').style.display='none';el('accMsg').innerHTML='You can give chapter and weekly tests. <button class="alt" onclick="logoutAccount()">Logout</button>';
   if(el('studentName')){el('studentName').value=s.name;el('schoolName').value=s.school;el('rollNo').value=s.roll}}}
 async function createAccount(){
  let b={name:el('accName').value.trim(),class:el('accClass').value,school:el('accSchool').value.trim(),roll:el('accRoll').value.trim(),email:el('accEmail').value.trim(),phone:el('accPhone').value.trim(),password:el('accPass').value};
