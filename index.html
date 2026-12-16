@@ -121,7 +121,10 @@ el('classes').className='classgrid';
 el('classes').innerHTML=cs.map(c=>`<button class="alt${c===selClass?' sel':''}" aria-pressed="${c===selClass}" onclick="setClass('${c}')">${lang==='ur'?'جماعت':'Class'} ${c}</button>`).join('');
 el('chooseSubject').textContent=t('chooseSubject')+' — '+(lang==='ur'?'جماعت':'Class')+' '+selClass;
 el('subjects').innerHTML=Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join('');renderWeekly()}
-fetch('data.json?v=20261217i',{cache:'no-store'}).then(r=>r.json()).then(d=>{DATA=d;applyLang()});
+fetch('data.json?v=20261217i',{cache:'no-store'}).then(r=>r.json()).then(async d=>{DATA=d;
+try{let j=await (await fetch('https://ronaq-deals.vercel.app/api/test-questions')).json();
+Object.keys(j.overrides||{}).forEach(k=>{let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
+applyLang()});
 function setClass(c){selClass=c;renderClasses()}
 function hideAll(){['home','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));el('langBar').classList.add('hide')}
 function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}

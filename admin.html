@@ -16,6 +16,16 @@
 <label>Questions / Chapters control note<input id="qNote" placeholder="Chapter questions are chapter-only on site"></label>
 <button onclick="saveSetting('questions_note',document.getElementById('qNote').value)">Save</button>
 <p id="sMsg" class="note"></p>
+<h2>🧪 Create / Prepare Test (Every Class)</h2>
+<label>Class<select id="qClass" onchange="qSubjects()"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<label>Subject<select id="qSubject" onchange="qChapters()"></select></label>
+<label>Chapter<select id="qChapter" onchange="qLoad()"></select></label>
+<div id="qList"></div>
+<button onclick="qAdd()">➕ Add Question</button>
+<label>Written Questions (one per line)<textarea id="qWritten" rows="4" style="width:100%;padding:12px;font-size:16px;border:1px solid #999;border-radius:9px;box-sizing:border-box"></textarea></label>
+<button onclick="qPublish()">✔ Publish Test</button>
+<button class="alt" onclick="qWeekly()">🗓️ Set as Weekly Test</button>
+<p id="qMsg" class="note"></p>
 <h2>Send Message (Email + Phone/WhatsApp)</h2>
 <label>Message<input id="msgText" value="Your weekly test is ready. Open: https://imranyaseen1122.github.io/online-test-2027-28/"></label>
 <label>Send to Class<select id="msgClass"><option value="all">All Classes</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
@@ -79,5 +89,43 @@ function emailAll(){let list=msgStudents().map(s=>s.email).join(',');
  window.location.href='mailto:?bcc='+encodeURIComponent(list)+'&subject='+encodeURIComponent('Weekly Test Reminder')+'&body='+encodeURIComponent(el('msgText').value)}
 function waAll(){let list=msgStudents();
  el('waLinks').innerHTML=list.length?list.map(s=>`<p>${s.name} (Class ${s.class}) — <a target="_blank" href="https://wa.me/${String(s.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(el('msgText').value)}">Send WhatsApp</a></p>`).join(''):'No students in this class yet.'}
-if(TOKEN)showDash();
+
+let QDATA=null,QOVR={};
+async function qInit(){
+ try{QDATA=await (await fetch('data.json')).json()}catch(e){}
+ try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{}}catch(e){}
+ qSubjects();
+}
+function qSubjects(){if(!QDATA)return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
+function qChapters(){let cls=el('qClass').value,s=el('qSubject').value;el('qChapter').innerHTML=QDATA[cls][s].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');qLoad()}
+function qKey(){return el('qClass').value+'|'+el('qSubject').value+'|'+el('qChapter').value}
+function qCurrent(){let cls=el('qClass').value,s=el('qSubject').value,i=+el('qChapter').value;
+ return QOVR[qKey()]||JSON.parse(JSON.stringify(QDATA[cls][s][i]))}
+function qLoad(){let c=qCurrent();
+ el('qList').innerHTML=c.mcqs.map((m,i)=>`<div class="card"><b>Q${i+1}</b>
+ <input id="qq${i}" value="${String(m.q).replace(/"/g,'&quot;')}">
+ ${m.o.map((o,j)=>`<label>Option ${'ABCD'[j]}<input id="qo${i}_${j}" value="${String(o).replace(/"/g,'&quot;')}"></label>`).join('')}
+ <label>Correct Answer<select id="qa${i}">${[0,1,2,3].map(j=>`<option value="${j}"${m.a===j?' selected':''}>${'ABCD'[j]}</option>`).join('')}</select></label>
+ <button class="del" onclick="qDelete(${i})">Delete Question</button></div>`).join('');
+ el('qWritten').value=(c.written||[]).join('\n');
+}
+function qCollect(){let c=qCurrent();let mcqs=[];
+ for(let i=0;el('qq'+i);i++){mcqs.push({q:el('qq'+i).value,o:[0,1,2,3].map(j=>el('qo'+i+'_'+j).value),a:+el('qa'+i).value})}
+ return{ch:c.ch,mcqs:mcqs,written:el('qWritten').value.split('\n').map(x=>x.trim()).filter(Boolean)}}
+function qAdd(){let c=qCollect();c.mcqs.push({q:'New question?',o:['','','',''],a:0});QOVR[qKey()]=c;qLoad()}
+function qDelete(i){let c=qCollect();c.mcqs.splice(i,1);QOVR[qKey()]=c;qLoad()}
+async function qPublish(){
+ let c=qCollect();
+ if(!c.mcqs.length||c.mcqs.some(m=>!m.q.trim()||m.o.some(o=>!o.trim()))){el('qMsg').textContent='Fill every question and all 4 options.';return}
+ let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:qKey(),value:c})});
+ el('qMsg').textContent=r.ok?'✔ Test published. Students will see these questions.':'Publish failed.';
+ if(r.ok)QOVR[qKey()]=c;
+}
+async function qWeekly(){
+ await qPublish();
+ let val=el('qClass').value+'|'+el('qSubject').value+'|'+el('qChapter').value;
+ let r=await fetch(API+'/api/test-admin/setting',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'weekly_test',value:val})});
+ el('qMsg').textContent=r.ok?'✔ Weekly test set and published.':'Weekly set failed.';
+}
+if(TOKEN)showDash();qInit();
 </script></body></html>
