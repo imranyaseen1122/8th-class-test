@@ -10,9 +10,14 @@
 <button onclick="adminLogin()">Login / First Setup</button><p id="aMsg" class="note"></p></section>
 
 <section class="card hide" id="dash">
-<h2>Weekly Test Control</h2>
-<label>Weekly test note / chapter for all classes<input id="weeklyNote" placeholder="e.g. This week: next chapter of every subject"></label>
-<button onclick="saveSetting('weekly_note',document.getElementById('weeklyNote').value)">Save Weekly Test</button>
+<h2>🗓️ Weekly Test Maker — Admin Prepares Weekly Test Himself</h2>
+<p><b>Chapter-wise tests are already prepared on the site. The weekly test is prepared by you (Admin) here — nothing auto-changes it.</b></p>
+<p>How: 1) Below in Create / Prepare Test choose Class, Subject, Chapter. 2) Write/edit the questions. 3) Write Weekly Test Title and Date. 4) Press <b>Publish Weekly Test</b>. It will appear on the site for that class.</p>
+<p><b>Missed weekly test stays on the site</b> — students can take it any day, late, <b>until you (Admin) delete it</b> from the list below. Only Admin can delete it.</p>
+<label>Weekly Test Title<input id="weeklyTitle" placeholder="e.g. Weekly Test 1"></label>
+<label>Weekly Test Date<input id="weeklyDate" type="date"></label>
+<h3>Published Weekly Tests (stay until Admin deletes)</h3>
+<div id="weeklyList">Loading...</div>
 <label>Questions / Chapters control note<input id="qNote" placeholder="Chapter questions are chapter-only on site"></label>
 <button onclick="saveSetting('questions_note',document.getElementById('qNote').value)">Save</button>
 <p id="sMsg" class="note"></p>
@@ -24,7 +29,7 @@
 <button onclick="qAdd()">➕ Add Question</button>
 <label>Written Questions (one per line)<textarea id="qWritten" rows="4" style="width:100%;padding:12px;font-size:16px;border:1px solid #999;border-radius:9px;box-sizing:border-box"></textarea></label>
 <button onclick="qPublish()">✔ Publish Test</button>
-<button class="alt" onclick="qWeekly()">🗓️ Set as Weekly Test</button>
+<button class="alt" onclick="qWeekly()">🗓️ Publish Weekly Test</button>
 <p id="qMsg" class="note"></p>
 <h2>Send Message (Email + Phone/WhatsApp)</h2>
 <label>Message<input id="msgText" value="Your weekly test is ready. Open: https://imranyaseen1122.github.io/online-test-2027-28/"></label>
@@ -93,7 +98,7 @@ function waAll(){let list=msgStudents();
 let QDATA=null,QOVR={};
 async function qInit(){
  try{QDATA=await (await fetch('data.json')).json()}catch(e){}
- try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{}}catch(e){}
+ try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[]}catch(e){}renderWeeklyList();
  qSubjects();
 }
 function qSubjects(){if(!QDATA)return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
@@ -121,11 +126,26 @@ async function qPublish(){
  el('qMsg').textContent=r.ok?'✔ Test published. Students will see these questions.':'Publish failed.';
  if(r.ok)QOVR[qKey()]=c;
 }
+let WEEKLY=[];
+function renderWeeklyList(){let d=el('weeklyList');if(!d)return;
+ d.innerHTML=WEEKLY.length?'<table><tr><th>Title</th><th>Class</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+
+ WEEKLY.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(x=>`<tr><td>${x.title}</td><td>${x.cls}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete Weekly Test</button></td></tr>`).join('')+'</table>'
+ :'No weekly test published yet. Prepare one below and press Publish Weekly Test.'}
+async function saveWeeklyList(){
+ let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'weekly_list',value:{list:WEEKLY}})});
+ return r.ok}
+async function delWeekly(id){if(!confirm('Delete this weekly test? Students will no longer see it.'))return;
+ WEEKLY=WEEKLY.filter(x=>x.id!==id);
+ el('qMsg').textContent=await saveWeeklyList()?'✔ Weekly test deleted by Admin.':'Delete failed.';
+ renderWeeklyList()}
 async function qWeekly(){
+ let title=el('weeklyTitle').value.trim(),date=el('weeklyDate').value;
+ if(!title||!date){el('qMsg').textContent='Write Weekly Test Title and Date first (top section).';window.scrollTo(0,0);return}
  await qPublish();
- let val=el('qClass').value+'|'+el('qSubject').value+'|'+el('qChapter').value;
- let r=await fetch(API+'/api/test-admin/setting',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'weekly_test',value:val})});
- el('qMsg').textContent=r.ok?'✔ Weekly test set and published.':'Weekly set failed.';
+ let cls=el('qClass').value,subj=el('qSubject').value,ci=+el('qChapter').value;
+ WEEKLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,title:title,date:date});
+ el('qMsg').textContent=await saveWeeklyList()?'✔ Weekly test published. It will stay on the site until you delete it.':'Weekly publish failed.';
+ renderWeeklyList();
 }
 if(TOKEN)showDash();qInit();
 </script></body></html>
