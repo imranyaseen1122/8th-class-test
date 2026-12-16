@@ -122,6 +122,7 @@
 const API='https://ronaq-deals.vercel.app';let TOKEN=sessionStorage.getItem('testAdmin')||'';
 const el=i=>document.getElementById(i);
 async function adminLogin(){
+ if(!el('aEmail').value.trim()||!el('aPass').value){el('aMsg').textContent='Write email and password first.';return}
  el('aMsg').textContent='Checking...';
  try{let r=await fetch(API+'/api/test-admin-login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:el('aEmail').value.trim(),password:el('aPass').value})});
  let j=await r.json();
@@ -133,8 +134,8 @@ function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.
 function adminLogout(){TOKEN='';sessionStorage.removeItem('testAdmin');location.reload()}
 function showDash(){el('loginCard').classList.add('hide');el('dash').classList.remove('hide');showPage('dashboard');loadData()}
 async function loadData(){
- let r=await fetch(API+'/api/test-admin/data',{headers:{'X-Test-Admin':TOKEN}});let j=await r.json();
- if(!r.ok){el('sMsg').textContent=j.error||'Load failed';return}
+ let r,j;try{r=await fetch(API+'/api/test-admin/data',{headers:{'X-Test-Admin':TOKEN}});j=await r.json()}catch(e){el('sMsg').textContent='Load failed. Check internet.';return}
+ if(!r.ok){TOKEN='';sessionStorage.removeItem('testAdmin');el('dash').classList.add('hide');el('loginCard').classList.remove('hide');el('aMsg').textContent='Login again: '+(j.error||'session ended');return}
  el('students').innerHTML=j.students.length?'<table><tr><th>Name</th><th>Class</th><th>School</th><th>Roll</th><th>Email</th><th>Phone</th><th></th></tr>'+
   j.students.map(s=>`<tr><td>${s.name}</td><td>${s.class}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td><td><button class="alt" onclick='editStudent(${JSON.stringify(s)})'>Edit</button><button class="del" onclick="delStudent(${s.id})">Delete</button></td></tr>`).join('')+'</table>':'No students yet.';
  el('records').innerHTML=j.records.length?'<table><tr><th>Name</th><th>Class</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th></th></tr>'+
@@ -206,6 +207,18 @@ function qEdit(i){let c=qCollect(),m=c.mcqs[i];QEDIT=i;
  el('qAddBtn').textContent='✔ Save Question '+(i+1);el('qCancelBtn').classList.remove('hide');
  el('nMsg').textContent='Editing Question '+(i+1)+'. Change it, then press Save.';
  el('nq').scrollIntoView({behavior:'smooth',block:'center'})}
+function qDelete(i){if(!confirm('Delete this question?'))return;let c=qCollect();c.mcqs.splice(i,1);QOVR[qKey()]=c;qLoad();el('nMsg').textContent='Question deleted. Press Publish in Step 10 to save on site.'}
+async function qPublish(){
+ let c=qCollect();
+ if(!c.mcqs.length){el('qMsg').textContent='Step 4 to Step 7: Add at least one question first.';return false}
+ if(c.mcqs.some(m=>!m.q.trim()||m.o.some(o=>!o.trim()))){el('qMsg').textContent='Fill every question and all 4 options.';return false}
+ if(!TOKEN){el('qMsg').textContent='Login first, then publish.';return false}
+ try{let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:qKey(),value:c})});
+ let j={};try{j=await r.json()}catch(e){}
+ el('qMsg').textContent=r.ok?'✔ Test published. Students will see these questions.':('Publish failed: '+(j.error||r.status));
+ if(r.ok)QOVR[qKey()]=c;
+ return r.ok}catch(e){el('qMsg').textContent='Publish failed. Check internet.';return false}
+}
 function qPreview(){let c=qCollect();
  if(!c.mcqs.length){el('qPreview').innerHTML='<p class="note">No question yet. Add questions first (Step 4 to Step 7).</p>';return}
  el('qPreview').innerHTML='<div class="preview"><h3 style="text-align:center">Class '+el('qClass').value+' — '+esc(el('qSubject').value)+'</h3>'+
@@ -232,11 +245,11 @@ async function delWeekly(id){if(!confirm('Delete this weekly test? Students will
 async function qWeekly(){
  let title=(el('weeklyTitle2').value||el('weeklyTitle').value).trim(),date=el('weeklyDate2').value||el('weeklyDate').value;
  if(!title||!date){el('qMsg').textContent='Step 10: Write Weekly Test Title and Date first.';return}
- await qPublish();
+ if(!await qPublish())return;
  let cls=el('qClass').value,subj=el('qSubject').value,ci=+el('qChapter').value;
  WEEKLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,title:title,date:date});
  el('qMsg').textContent=await saveWeeklyList()?'✔ Weekly test published. It will stay on the site until you delete it.':'Weekly publish failed.';
  renderWeeklyList();
 }
-if(TOKEN)showDash();qInit();
+el('aPass').addEventListener('keydown',e=>{if(e.key==='Enter')adminLogin()});el('aEmail').addEventListener('keydown',e=>{if(e.key==='Enter')adminLogin()});if(TOKEN)showDash();qInit();
 </script></body></html>
