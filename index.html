@@ -1,11 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
 <title>Class 5-10 Online Test</title>
 <style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#14532d;color:#fff;padding:18px;text-align:center}main{max-width:760px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:14px 18px;font-size:17px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.lang{background:#fff;color:#14532d;border:3px solid #14532d;font-weight:700;min-width:130px}button.lang.on{background:#facc15;color:#122}input,select,textarea{width:100%;padding:13px;font-size:17px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.opt{display:block;background:#f8fafc;border:2px solid #cbd5e1;border-radius:10px;padding:13px;margin:8px 0;font-size:17px}.opt input{width:auto;transform:scale(1.4);margin:0 10px}.sheet{background:#fffdf5;border:2px solid #14532d}.hide{display:none}table{width:100%;border-collapse:collapse}td,th{border:1px solid #ccc;padding:8px}.big{font-size:20px;font-weight:700}.langbar{position:sticky;top:0;z-index:99;background:#fff;padding:12px;text-align:center;border-bottom:4px solid #14532d;box-shadow:0 3px 10px #0003}.langbar .big{font-size:24px}.langrow{display:flex;gap:10px;max-width:760px;margin:8px auto}.langrow button{flex:1;font-size:26px;padding:18px 6px;margin:0}.weekly{background:#fffbeb;border:3px solid #f59e0b;border-radius:14px;padding:14px;margin:14px 0}.weekly button{background:#b45309}.note{font-weight:700;color:#14532d}.classgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}.classgrid button{margin:0;padding:18px 6px;font-size:20px;font-weight:800}.classgrid button.sel{background:#facc15;color:#122;border:3px solid #14532d}.navrow{display:flex;justify-content:space-between;gap:10px;margin:14px 0 4px}.navrow button{flex:1;margin:0}.navrow .next{background:#15803d}.navrow .backb{background:#1d4ed8}.scorebox{background:#14532d;color:#fff;border-radius:14px;padding:18px;text-align:center;font-size:30px;font-weight:900;margin:10px 0}.detail{border:2px solid #cbd5e1;border-radius:12px;padding:12px;margin:10px 0}.detail.ok{border-color:#15803d;background:#f0fdf4}.detail.bad{border-color:#dc2626;background:#fef2f2}.detail.skip{border-color:#d97706;background:#fffbeb}.badge{font-weight:900;font-size:19px}.ok .badge{color:#15803d}.bad .badge{color:#dc2626}.skip .badge{color:#d97706}</style></head>
-<body><div class="langbar"><span class="big" id="langLabel"></span><div class="langrow"><button class="lang" id="langEn" onclick="setLang('en',true)">English</button>
+<body><div class="langbar hide" id="langBar"><span class="big" id="langLabel"></span><div class="langrow"><button class="lang" id="langEn" onclick="setLang('en',true)">English</button>
 <button class="lang" id="langUr" onclick="setLang('ur',true)">اردو</button></div>
 <p class="note" id="langNote"></p></div>
 <header><h1 id="hTitle"></h1><p id="hSub"></p></header>
-<div class="langbar"><span class="big" id="langLabel"></span><br>
+<div class="langbar hide" id="langBar"><span class="big" id="langLabel"></span><br>
 <button class="lang" id="langEn" onclick="setLang('en',true)">English</button>
 <button class="lang" id="langUr" onclick="setLang('ur',true)">اردو</button>
 <p class="note" id="langNote"></p></div>
@@ -109,16 +109,17 @@ el('classes').className='classgrid';
 el('classes').innerHTML=cs.map(c=>`<button class="alt${c===selClass?' sel':''}" aria-pressed="${c===selClass}" onclick="setClass('${c}')">${lang==='ur'?'جماعت':'Class'} ${c}</button>`).join('');
 el('chooseSubject').textContent=t('chooseSubject')+' — '+(lang==='ur'?'جماعت':'Class')+' '+selClass;
 el('subjects').innerHTML=Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join('');renderWeekly()}
-fetch('data.json?v=20261217c',{cache:'no-store'}).then(r=>r.json()).then(d=>{DATA=d;applyLang()});
+fetch('data.json?v=20261217e',{cache:'no-store'}).then(r=>r.json()).then(d=>{DATA=d;applyLang()});
 function setClass(c){selClass=c;renderClasses()}
-function hideAll(){['home','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'))}
+function hideAll(){['home','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));el('langBar').classList.add('hide')}
+function showPaper(){hideAll();el('paper').classList.remove('hide');el('langBar').classList.remove('hide')}
 function back(){hideAll();el('home').classList.remove('hide')}
 function navRow(backFn,backLabel,nextFn,nextLabel){return `<div class="navrow"><button class="backb" onclick="${backFn}">⬅ ${t('back')}: ${backLabel}</button><button class="next" onclick="${nextFn}">${t('next')}: ${nextLabel} ➡</button></div>`}
 function renderNavs(){if(el('navHome'))el('navHome').innerHTML=navRow('showRecords()',t('navRecord'),'nextFromHome()',t('navDetails'));
 if(el('navForm'))el('navForm').innerHTML=navRow('back()',t('navHome'),'startPaper()',t('navPaper'))}
 function nextFromHome(){if(!subject){alert(t('chooseSubjectFirst'));return}choose(subject)}
 function backToForm(){hideAll();el('form').classList.remove('hide');applyLang()}
-function backToPaper(){if(current){hideAll();el('paper').classList.remove('hide')}else back()}
+function backToPaper(){if(current){showPaper()}else back()}
 
 function choose(s){subject=s;if(s==='Urdu'&&!langExplicit&&lang!=='ur'){lang='ur';localStorage.setItem('lang','ur')}
 hideAll();el('form').classList.remove('hide');applyLang();fillForm(true);
@@ -136,7 +137,7 @@ if(weeklyMode){let wi=selWeek===null?weekIndex():selWeek;let rnd=seedRand('w'+wi
 let mcqs=shuffled(base.mcqs,rnd).map(m=>{let idx=shuffled(m.o.map((_,j)=>j),rnd);return {q:m.q,o:idx.map(j=>m.o[j]),a:idx.indexOf(m.a)}});
 current={ch:base.ch+' — '+(lang==='ur'?'ہفتہ وار ٹیسٹ ہفتہ ':'Weekly Test Week ')+(wi+1)+' ('+fmtDate(weekStart(wi))+')',mcqs:mcqs,written:base.written,_week:wi}}
 else{current=JSON.parse(JSON.stringify(base))}
-current._submitted=false;hideAll();el('paper').classList.remove('hide');renderPaper(false);window.scrollTo(0,0)}
+current._submitted=false;showPaper();renderPaper(false);window.scrollTo(0,0)}
 function renderPaper(preserve){let ch=current,pl=paperLang(),p=el('paper'),T=k=>UI[pl][k];
 let sel={},wr={};if(preserve){ch.mcqs.forEach((m,i)=>{let s=document.querySelector(`input[name=q${i}]:checked`);if(s)sel[i]=s.value});ch.written.forEach((w,i)=>{if(el('w'+i))wr[i]=el('w'+i).value})}
 p.dir=pl==='ur'?'rtl':'ltr';
