@@ -8,11 +8,11 @@
 <p>دوست کو یہی لنک بھیجیں، وہ اپنا نام لکھ کر اپنا ٹیسٹ دے سکتا ہے۔ ریکارڈ اسی موبائل/براؤزر میں محفوظ رہتا ہے۔</p></section>
 
 <section id="form" class="card hide"><p class="big" id="formTitle"></p>
-<label>طالب علم کا نام / Student Name<input id="name" placeholder="اپنا نام لکھیں"></label>
-<label>سکول کا نام / School Name<input id="school" placeholder="سکول کا نام"></label>
-<label>رول نمبر / Roll Number<input id="roll" placeholder="رول نمبر"></label>
+<label>طالب علم کا نام / Student Name<input id="studentName" placeholder="اپنا نام لکھیں"></label>
+<label>سکول کا نام / School Name<input id="schoolName" placeholder="سکول کا نام"></label>
+<label>رول نمبر / Roll Number<input id="rollNo" placeholder="رول نمبر"></label>
 <label>جماعت / Class<select id="cls"></select></label>
-<label>چیپٹر / Chapter<select id="chapter"></select></label>
+<label>چیپٹر / Chapter<select id="chapterSel"></select></label>
 <button onclick="startPaper()">▶ پیپر شروع کریں / Start Paper</button><button class="alt" onclick="back()">واپس</button></section>
 
 <section id="paper" class="card sheet hide"></section>
@@ -20,23 +20,23 @@
 <section id="records" class="card hide"></section>
 </main>
 <script>
-let DATA={},subject='',current=null,selClass='8';
+let DATA={},subject='',current=null,selClass='8';const el=id=>document.getElementById(id);
 fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;document.getElementById('classes').innerHTML=Object.keys(d).map(c=>`<button class="alt" onclick="setClass('${c}')">Class ${c}</button>`).join('');setClass('8')});function setClass(c){selClass=c;document.getElementById('subjects').innerHTML=Object.keys(DATA[c]).map(s=>`<button onclick="choose('${s}')">${s} (${DATA[c][s].length} chapters)</button>`).join('')}
 function hideAll(){['home','form','paper','result','records'].forEach(i=>document.getElementById(i).classList.add('hide'))}
 function back(){hideAll();document.getElementById('home').classList.remove('hide')}
 function choose(s){subject=s;hideAll();document.getElementById('form').classList.remove('hide');document.getElementById('formTitle').textContent=s+' — پہلے اپنی معلومات لکھیں';
-document.getElementById('cls').innerHTML=`<option>${selClass}th</option>`;document.getElementById('chapter').innerHTML=DATA[selClass][s].map((c,i)=>`<option value="${i}">Chapter ${i+1}: ${c.ch}</option>`).join('');
-let saved=JSON.parse(localStorage.getItem('student')||'{}');name.value=saved.name||'';school.value=saved.school||'';roll.value=saved.roll||''}
-function startPaper(){if(!name.value.trim()||!school.value.trim()||!roll.value.trim()){alert('نام، سکول کا نام اور رول نمبر سب لکھیں');return}
-localStorage.setItem('student',JSON.stringify({name:name.value,school:school.value,roll:roll.value}));
-let ch=DATA[selClass][subject][+chapter.value];current=ch;hideAll();let p=document.getElementById('paper');p.classList.remove('hide');
-p.innerHTML=`<h2 style="text-align:center">TEST SHEET — ${subject}</h2><p><b>Name:</b> ${name.value} &nbsp; <b>School:</b> ${school.value} &nbsp; <b>Roll No:</b> ${roll.value} &nbsp; <b>Class:</b> ${selClass}th</p><p><b>Chapter:</b> ${ch.ch} &nbsp; <b>Marks:</b> ${ch.mcqs.length} MCQ + written</p><hr>`+
+document.getElementById('cls').innerHTML=`<option>${selClass}th</option>`;el('chapterSel').innerHTML=DATA[selClass][s].map((c,i)=>`<option value="${i}">Chapter ${i+1}: ${c.ch}</option>`).join('');
+let saved=JSON.parse(localStorage.getItem('student')||'{}');el('studentName').value=saved.name||'';el('schoolName').value=saved.school||'';el('rollNo').value=saved.roll||''}
+function startPaper(){if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert('نام، سکول کا نام اور رول نمبر سب لکھیں');return}
+localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
+let ch=DATA[selClass][subject][+el('chapterSel').value];current=ch;hideAll();let p=document.getElementById('paper');p.classList.remove('hide');
+p.innerHTML=`<h2 style="text-align:center">TEST SHEET — ${subject}</h2><p><b>Name:</b> ${el('studentName').value} &nbsp; <b>School:</b> ${el('schoolName').value} &nbsp; <b>Roll No:</b> ${el('rollNo').value} &nbsp; <b>Class:</b> ${selClass}th</p><p><b>Chapter:</b> ${ch.ch} &nbsp; <b>Marks:</b> ${ch.mcqs.length} MCQ + written</p><hr>`+
 ch.mcqs.map((m,i)=>`<div><p class="big">Q${i+1}. ${m.q}</p>${m.o.map((o,j)=>`<label class="opt"><input type="radio" name="q${i}" value="${j}"> ${'ABCD'[j]}. ${o}</label>`).join('')}</div>`).join('')+
 `<h3>لکھنے والے سوال / Written Questions</h3>`+ch.written.map((w,i)=>`<p class="big">W${i+1}. ${w}</p><textarea id="w${i}" rows="4" placeholder="یہاں ٹیپ کر کے جواب لکھیں..."></textarea>`).join('')+
 `<button onclick="submitPaper()">✔ پیپر جمع کریں / Submit Paper</button>`;window.scrollTo(0,0)}
 function submitPaper(){let score=0,rows=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=q${i}]:checked`);let ok=sel&&+sel.value===m.a;if(ok)score++;return `<tr><td>Q${i+1}</td><td>${ok?'✔ صحیح':'✘ غلط'}</td><td>${m.o[m.a]}</td></tr>`}).join('');
 let now=new Date(),thu=new Date('2026-12-24T00:00:00');let late=now>new Date(thu.getTime()+86400000)?'Late':'On time / Practice';
-let rec={cls:selClass,name:name.value,school:school.value,roll:roll.value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,written:[w0.value,w1.value]};
+let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,written:[(el('w0')?el('w0').value:''),(el('w1')?el('w1').value:'')]};
 let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));
 hideAll();let r=document.getElementById('result');r.classList.remove('hide');
 r.innerHTML=`<h2>نتیجہ / Result: ${score} / ${current.mcqs.length}</h2><p>${rec.name} — ${subject} — ${current.ch}<br>${rec.date} — ${late}</p><table><tr><th>Sawal</th><th>Result</th><th>صحیح جواب</th></tr>${rows}</table><button onclick="back()">🏠 Home</button><button class="alt" onclick="showRecords()">📊 ریکارڈ دیکھیں</button>`}
