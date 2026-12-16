@@ -31,7 +31,7 @@
 <section class="card page" id="weeklyPage">
 <h2>🗓️ Weekly Test — Every Class Separate Page / Group</h2><p><b>Class 5, 6, 7, 8, 9, 10 — every class has its own weekly test page below. Tap a class, then prepare that class weekly test.</b></p><div class="classtabs" id="weeklyClassTabs"></div>
 <p><b>Chapter-wise tests are already prepared on the site. The weekly test is prepared by you (Admin) here — nothing auto-changes it.</b></p>
-<p>How: 1) In Test Maker page choose Class, Subject, Chapter. 2) Write/edit the questions. 3) Write Weekly Test Title and Date. 4) Press <b>Publish Weekly Test</b>. It will appear on the site for that class.</p>
+<p>How: 1) Press <b>➕ Add Test</b> or <b>🧪 Make Test</b> under your class group below. 2) Choose Subject and Chapter. 3) Write/edit the questions. 4) Write Weekly Test Title and Date. 5) Press <b>Publish Weekly Test</b>. It will appear on the site for that class.</p>
 <p><b>Missed weekly test stays on the site</b> — students can take it any day, late, <b>until you (Admin) delete it</b> from the list below. Only Admin can delete it.</p>
 <label>Weekly Test Title<input id="weeklyTitle" placeholder="e.g. Weekly Test 1"></label>
 <label>Weekly Test Date<input id="weeklyDate" type="date"></label>
@@ -243,8 +243,8 @@ function renderWeeklyList(){let d=el('weeklyList');if(el('cWeekly'))el('cWeekly'
  if(!d)return;
  d.innerHTML=[5,6,7,8,9,10].filter(c=>WEEKLYCLS==='all'||WEEKLYCLS===String(c)).map(c=>{let list=WEEKLY.filter(x=>String(x.cls)===String(c)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  return `<div class="groupbox"><div class="grouphead">🗓️ Class ${c} Group — Weekly Test Page (${list.length})</div>
- <button class="bigbtn" onclick="prepareWeekly(${c})">➕ Prepare Class ${c} Weekly Test</button>`+
- (list.length?'<table><tr><th>Title</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.title}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete Weekly Test</button></td></tr>`).join('')+'</table>':'<p>No weekly test for Class '+c+' yet. Press Prepare Class '+c+' Weekly Test.</p>')+'</div>'}).join('')}
+ <button type="button" class="bigbtn" onclick="prepareWeekly(${c})">➕ Add Test — Class ${c}</button> <button type="button" class="alt bigbtn" onclick="prepareWeekly(${c})">🧪 Make Test — Class ${c}</button>`+
+ (list.length?'<table><tr><th>Title</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.title}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete Weekly Test</button></td></tr>`).join('')+'</table>':'<p>No weekly test for Class '+c+' yet. Press ➕ Add Test or 🧪 Make Test above.</p>')+'</div>'}).join('')}
 async function saveWeeklyList(){
  let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:'weekly_list',value:{list:WEEKLY}})});
  return r.ok}
