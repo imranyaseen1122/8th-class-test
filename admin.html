@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online Test Admin</title>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}.note{font-weight:700;color:#14532d}</style></head>
+<body><header><h1>🔐 Online Test Admin</h1><p>Full control — students, records, weekly test, reminders</p></header>
+<main>
+<section class="card" id="loginCard"><h2>Admin Login</h2>
+<p>Only the owner email can open this admin. First time: write owner email and choose your own admin password (8+ characters). It will be set.</p>
+<label>Email<input id="aEmail" type="email"></label>
+<label>Admin Password<input id="aPass" type="password"></label>
+<button onclick="adminLogin()">Login / First Setup</button><p id="aMsg" class="note"></p></section>
+
+<section class="card hide" id="dash">
+<h2>Weekly Test Control</h2>
+<label>Weekly test note / chapter for all classes<input id="weeklyNote" placeholder="e.g. This week: next chapter of every subject"></label>
+<button onclick="saveSetting('weekly_note',document.getElementById('weeklyNote').value)">Save Weekly Test</button>
+<label>Questions / Chapters control note<input id="qNote" placeholder="Chapter questions are chapter-only on site"></label>
+<button onclick="saveSetting('questions_note',document.getElementById('qNote').value)">Save</button>
+<p id="sMsg" class="note"></p>
+<h2>Send Message (Email + Phone/WhatsApp)</h2>
+<label>Message<input id="msgText" value="Your weekly test is ready. Open: https://imranyaseen1122.github.io/online-test-2027-28/"></label>
+<label>Send to Class<select id="msgClass"><option value="all">All Classes</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+<button onclick="emailAll()">✉ Email All / Class</button>
+<button class="alt" onclick="waAll()">💬 WhatsApp Links All / Class</button>
+<div id="waLinks"></div>
+<p>Email button opens your email app with all addresses. WhatsApp gives one link per student — tap each to send. Automatic SMS is paid, so it is not used.</p>
+<h2>Add / Edit Student</h2>
+<input type="hidden" id="sId">
+<label>Name<input id="sName"></label><label>Class<select id="sClass"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<label>School<input id="sSchool"></label><label>Roll<input id="sRoll"></label>
+<label>Email<input id="sEmail" type="email"></label><label>Phone / WhatsApp<input id="sPhone"></label>
+<label>Password (only for new student)<input id="sPass" type="password"></label>
+<button onclick="saveStudent()">Save Student</button>
+<h2>All Student Accounts</h2><div id="students"></div>
+<h2>Test Records / Results</h2><div id="records"></div>
+<h2>Reminder List (Email + Phone)</h2><div id="reminders"></div>
+<button class="alt" onclick="loadData()">↻ Refresh</button>
+</section>
+</main>
+<script>
+const API='https://ronaq-deals.vercel.app';let TOKEN=sessionStorage.getItem('testAdmin')||'';
+const el=i=>document.getElementById(i);
+async function adminLogin(){
+ el('aMsg').textContent='Checking...';
+ try{let r=await fetch(API+'/api/test-admin-login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:el('aEmail').value.trim(),password:el('aPass').value})});
+ let j=await r.json();
+ if(r.ok&&j.ok){TOKEN=j.token;sessionStorage.setItem('testAdmin',TOKEN);el('aMsg').textContent=j.message||'✔ Login done.';showDash()}
+ else el('aMsg').textContent=j.error||'Login failed.';
+ }catch(e){el('aMsg').textContent='Login failed. Check internet.'}
+}
+function showDash(){el('loginCard').classList.add('hide');el('dash').classList.remove('hide');loadData()}
+async function loadData(){
+ let r=await fetch(API+'/api/test-admin/data',{headers:{'X-Test-Admin':TOKEN}});let j=await r.json();
+ if(!r.ok){el('sMsg').textContent=j.error||'Load failed';return}
+ el('students').innerHTML=j.students.length?'<table><tr><th>Name</th><th>Class</th><th>School</th><th>Roll</th><th>Email</th><th>Phone</th><th></th></tr>'+
+  j.students.map(s=>`<tr><td>${s.name}</td><td>${s.class}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td><td><button class="alt" onclick='editStudent(${JSON.stringify(s)})'>Edit</button><button class="del" onclick="delStudent(${s.id})">Delete</button></td></tr>`).join('')+'</table>':'No students yet.';
+ el('records').innerHTML=j.records.length?'<table><tr><th>Name</th><th>Class</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th></th></tr>'+
+  j.records.map(x=>`<tr><td>${x.name||''}</td><td>${x.class||''}</td><td>${x.subject||''}</td><td>${x.chapter||''}</td><td>${x.score}/${x.total}</td><td>${new Date(x.created_at).toLocaleString()}</td><td><button class="del" onclick="delRecord(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'No records yet.';
+ window.STUDENTS=j.students;let rem=j.students.map(s=>({name:s.name,phone:s.phone,message:'Class '+s.class+' | '+s.email})).concat(j.reminders||[]);
+ el('reminders').innerHTML=rem.length?'<table><tr><th>Name</th><th>Phone</th><th>Email / Class</th><th>WhatsApp</th></tr>'+
+  rem.map(x=>`<tr><td>${x.name}</td><td>${x.phone}</td><td>${x.message}</td><td><a target="_blank" href="https://wa.me/${String(x.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(document.getElementById('msgText').value)}">WhatsApp</a></td></tr>`).join('')+'</table>':'No reminders yet.';
+ (j.settings||[]).forEach(s=>{if(s.key==='weekly_note')el('weeklyNote').value=s.value;if(s.key==='questions_note')el('qNote').value=s.value});
+}
+function editStudent(s){el('sId').value=s.id;el('sName').value=s.name;el('sClass').value=s.class;el('sSchool').value=s.school;el('sRoll').value=s.roll;el('sEmail').value=s.email;el('sPhone').value=s.phone;window.scrollTo(0,0)}
+async function saveStudent(){
+ let b={id:el('sId').value||null,name:el('sName').value,class:el('sClass').value,school:el('sSchool').value,roll:el('sRoll').value,email:el('sEmail').value,phone:el('sPhone').value,password:el('sPass').value};
+ let r=await fetch(API+'/api/test-admin/student',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify(b)});
+ let j=await r.json();el('sMsg').textContent=r.ok?'✔ Student saved.':(j.error||'Save failed');loadData();
+}
+async function delStudent(id){if(!confirm('Delete this student?'))return;await fetch(API+'/api/test-admin/student/'+id,{method:'DELETE',headers:{'X-Test-Admin':TOKEN}});loadData()}
+async function delRecord(id){if(!confirm('Delete this record?'))return;await fetch(API+'/api/test-admin/record/'+id,{method:'DELETE',headers:{'X-Test-Admin':TOKEN}});loadData()}
+async function saveSetting(key,value){
+ let r=await fetch(API+'/api/test-admin/setting',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:key,value:value})});
+ el('sMsg').textContent=r.ok?'✔ Saved.':'Save failed';
+}
+
+function msgStudents(){let c=el('msgClass').value;return (window.STUDENTS||[]).filter(s=>c==='all'||String(s.class)===c)}
+function emailAll(){let list=msgStudents().map(s=>s.email).join(',');
+ if(!list){el('sMsg').textContent='No students in this class yet.';return}
+ window.location.href='mailto:?bcc='+encodeURIComponent(list)+'&subject='+encodeURIComponent('Weekly Test Reminder')+'&body='+encodeURIComponent(el('msgText').value)}
+function waAll(){let list=msgStudents();
+ el('waLinks').innerHTML=list.length?list.map(s=>`<p>${s.name} (Class ${s.class}) — <a target="_blank" href="https://wa.me/${String(s.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(el('msgText').value)}">Send WhatsApp</a></p>`).join(''):'No students in this class yet.'}
+if(TOKEN)showDash();
+</script></body></html>

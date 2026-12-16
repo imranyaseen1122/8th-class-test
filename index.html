@@ -7,6 +7,22 @@
 <main>
 <section id="home" class="card"><p class="big" id="chooseClass"></p><div id="classes"></div><p class="big" id="chooseSubject"></p><div id="subjects"></div>
 <div id="weekly"></div>
+<div class="weekly" id="accountCard"><p class="big">🎓 Student Admission / Account</p>
+<p id="accStatus">First time? Create your account. Weekly test message will come on your email and phone/WhatsApp.</p>
+<div id="accForm">
+<label>Student Name<input id="accName"></label>
+<label>Class<select id="accClass"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
+<label>School Name<input id="accSchool"></label>
+<label>Roll Number<input id="accRoll"></label>
+<label>Email (Google email)<input id="accEmail" type="email" placeholder="name@gmail.com"></label>
+<label>Phone / WhatsApp Number<input id="accPhone" type="tel" placeholder="03xx xxxxxxx"></label>
+<label>Password (you set it yourself)<input id="accPass" type="password"></label>
+<label style="display:block;margin:10px 0"><input type="checkbox" id="accConsent" style="width:auto;transform:scale(1.4);margin-right:10px">Yes, send me weekly test message on my email and phone/WhatsApp.</label>
+<button onclick="createAccount()">✔ Create Account</button>
+<button class="alt" onclick="loginAccount()">Login</button>
+</div>
+<p id="accMsg" class="note"></p>
+<p>Your email, number and password are private. Password is never shown.</p></div>
 <button class="alt" id="recordBtn" onclick="showRecords()"></button>
 <p id="friendNote"></p><div id="navHome"></div></section>
 
@@ -175,13 +191,12 @@ function expandChapterMcqs(base,need,rnd){
  return shuffled(out,rnd).slice(0,need)}
 function buildFullPaper(base){let pat=patternFor(selClass,subject);
  let rnd=seedRand('paper'+selClass+subject+base.ch+(weeklyMode?('w'+(selWeek||0)):''));
- let mcqs=expandChapterMcqs(base,pat.obj,rnd);
- const shortForms=[`Write two important points from '${base.ch}'.`,`Explain one example related to '${base.ch}' in your own words.`,`Define the key terms of '${base.ch}'.`,`Write the main idea of '${base.ch}'.`,`Give one daily-life example from '${base.ch}'.`,`Write two differences or comparisons from '${base.ch}'.`,`Describe a diagram or process from '${base.ch}'.`,`Why is '${base.ch}' important? Write briefly.`,`Write the formula or rule used in '${base.ch}' with one example.`,`Write cause and effect from '${base.ch}'.`];
- const longForms=[`Write a detailed answer on '${base.ch}' with headings and examples. / '${base.ch}' پر عنوانات اور مثالوں کے ساتھ تفصیلی جواب لکھیں۔`,`Explain '${base.ch}' in detail with a labelled diagram description. / '${base.ch}' کی تفصیل خاکے کی وضاحت کے ساتھ لکھیں۔`,`Discuss the importance and applications of '${base.ch}'. / '${base.ch}' کی اہمیت اور استعمالات پر بحث کریں۔`];
- let short=Array.from({length:pat.short},(_,i)=>shortForms[i%shortForms.length]);
- let long=Array.from({length:pat.long},(_,i)=>longForms[i%longForms.length]);
+ let mcqs=shuffled(base.mcqs.slice(),rnd);
+ if(weeklyMode)mcqs=mcqs.map(m=>{let idx=shuffled(m.o.map((_,j)=>j),rnd);return{q:m.q,o:idx.map(j=>m.o[j]),a:idx.indexOf(m.a),qu:m.qu,ou:m.ou}});
+ let short=(base.written||[]).slice(0,2);
+ let long=(base.written||[]).slice(2,3);
+ pat=Object.assign({},pat,{obj:mcqs.length,short:short.length,long:long.length,total:mcqs.length+short.length*pat.shortMarks+long.length*pat.longMarks});
  return{ch:base.ch,mcqs:mcqs,written:[...short,...long],_short:short,_long:long,_pat:pat}}
-
 function startPaper(){if(!el('studentName').value.trim()||!el('schoolName').value.trim()||!el('rollNo').value.trim()){alert(t('alert'));return}
 localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
 let base=DATA[selClass][subject][+el('chapterSel').value];
@@ -218,7 +233,7 @@ return `<div class="detail ${cls}"><p class="badge">Q${i+1}. ${badge}</p><p clas
 let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w)}</p><p><b>${T('yourAnswer')}:</b> ${v?v.replace(/</g,'&lt;'):T('blank')}</p></div>`}).join('');
 let now=new Date();let late=(weeklyMode&&current._week!==undefined&&current._week<weekIndex())?t('late'):t('onTime');
 let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,lang:pl,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
-let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));
+let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})})}catch(e){}
 hideAll();let r=el('result');r.classList.remove('hide');r.dir='ltr';
 r.innerHTML=`<h2 style="text-align:center">${T('result')}</h2><div class="scorebox">${T('obtained')} (Part-A): ${score} / ${current.mcqs.length}</div><p style="text-align:center" class="big">${rec.name} — ${subject} — ${chName(current.ch)}<br>${rec.date} — ${late}</p>${details}<h3>${T('writtenAnswers')}</h3>${writtenAns}<button onclick="back()">${t('home')}</button><button class="alt" onclick="showRecords()">${t('viewRecord')}</button>`+navRow('back()',t('navHome'),'showRecords()',t('navRecord'));
 window.scrollTo(0,0)}
@@ -226,4 +241,42 @@ function showRecords(){hideAll();let r=el('records');r.classList.remove('hide');
 r.innerHTML='<h2>'+t('testRecord')+'</h2>'+(all.length?`<table><tr><th>${t('name')}</th><th>${t('subject')}</th><th>${t('chapter')}</th><th>${t('marks')}</th><th>${t('date')}</th><th>${t('status')}</th></tr>${all.slice().reverse().map(x=>`<tr><td>${x.name} (${x.roll}) ${t('cls')} ${x.cls||8}</td><td>${subjName(x.subject)}</td><td>${x.chapter}</td><td>${x.score}/${x.total}</td><td>${x.date}</td><td>${x.status}</td></tr>`).join('')}</table>`:'<p>'+t('noTest')+'</p>')+`<button onclick="back()">${t('home')}</button>`+navRow('backToResult()',t('navResult'),'back()',t('navHome'))}
 function backToResult(){if(el('result').innerHTML){hideAll();el('result').classList.remove('hide')}else back()}
 applyLang();
+
+async function registerReminder(){
+ let name=el('remName').value.trim(),cls=el('remClass').value,email=el('remEmail').value.trim(),phone=el('remPhone').value.trim(),consent=el('remConsent').checked;
+ let msg=el('remMsg');
+ if(!name||!consent){msg.textContent='Please write your name and tick Yes.';return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Please write a correct email.';return}
+ if(phone.replace(/\D/g,'').length<10){msg.textContent='Please write a correct phone/WhatsApp number.';return}
+ msg.textContent='Saving...';
+ try{
+  let r=await fetch('https://ronaq-deals.vercel.app/api/test-reminder',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,class:cls,email:email,phone:phone,consent:true})});
+  let j=await r.json();
+  if(r.ok&&j.ok){localStorage.setItem('reminder',JSON.stringify({name:name,class:cls,email:email,phone:phone}));msg.textContent='✔ Registered! Weekly test reminder will come on your email and phone/WhatsApp.'}
+  else msg.textContent=j.error||'Could not save. Try again.';
+ }catch(e){msg.textContent='Could not save. Check internet and try again.'}
+}
+
+const API='https://ronaq-deals.vercel.app';
+function showAccount(){let s=JSON.parse(localStorage.getItem('account')||'null');
+ if(s){el('accStatus').textContent='✔ Logged in: '+s.name+' — Class '+s.class+' — '+s.school+' — Roll '+s.roll;el('accForm').style.display='none';
+  if(el('studentName')){el('studentName').value=s.name;el('schoolName').value=s.school;el('rollNo').value=s.roll}}}
+async function createAccount(){
+ let b={name:el('accName').value.trim(),class:el('accClass').value,school:el('accSchool').value.trim(),roll:el('accRoll').value.trim(),email:el('accEmail').value.trim(),phone:el('accPhone').value.trim(),password:el('accPass').value};
+ let msg=el('accMsg');
+ if(!el('accConsent').checked){msg.textContent='Please tick Yes for weekly test message.';return}
+ msg.textContent='Creating account...';
+ try{let r=await fetch(API+'/api/test-account',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});let j=await r.json();
+  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify({id:j.id,name:b.name,class:b.class,school:b.school,roll:b.roll,email:b.email,phone:b.phone}));msg.textContent='✔ Account created! Weekly test message will come on email and phone/WhatsApp.';showAccount()}
+  else msg.textContent=j.error||'Could not create account.';
+ }catch(e){msg.textContent='Could not create account. Check internet.'}
+}
+async function loginAccount(){
+ let msg=el('accMsg');msg.textContent='Logging in...';
+ try{let r=await fetch(API+'/api/test-login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:el('accEmail').value.trim(),password:el('accPass').value})});let j=await r.json();
+  if(r.ok&&j.ok){localStorage.setItem('account',JSON.stringify(j.student));msg.textContent='✔ Login done.';showAccount()}
+  else msg.textContent=j.error||'Login failed.';
+ }catch(e){msg.textContent='Login failed. Check internet.'}
+}
+showAccount();
 </script></body></html>

@@ -1,0 +1,3720 @@
+{
+ "5": {
+  "Science": [
+   {
+    "ch": "Living Things",
+    "mcqs": [
+     {
+      "q": "Which of these is a characteristic of all living things?",
+      "o": [
+       "They grow and reproduce",
+       "They are made of metal",
+       "They never need food",
+       "They do not respond to surroundings"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A seed growing into a tall tree shows that living things",
+      "o": [
+       "move from place to place",
+       "grow",
+       "make sound",
+       "give out light"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which group contains only living things?",
+      "o": [
+       "Stone, goat and chair",
+       "Sparrow, table and rose plant",
+       "Rose plant, goat and sparrow",
+       "Chair, stone and table"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Living things need which of these to survive?",
+      "o": [
+       "Only toys",
+       "Only sunlight at night",
+       "Plastic and glass",
+       "Food, water and air"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A plant bending towards sunlight is an example of",
+      "o": [
+       "responding to a stimulus",
+       "reproducing",
+       "excreting waste",
+       "growing roots only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which life process removes waste materials from the body?",
+      "o": [
+       "Respiration",
+       "Excretion",
+       "Nutrition",
+       "Reproduction"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Producing young ones or new plants is called",
+      "o": [
+       "movement",
+       "sensitivity",
+       "reproduction",
+       "growth"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which of these is non-living?",
+      "o": [
+       "A mango tree",
+       "A frog",
+       "A mushroom",
+       "A wooden chair"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Fungi such as mushrooms get their food by",
+      "o": [
+       "absorbing it from dead matter",
+       "hunting animals",
+       "photosynthesis",
+       "drinking milk"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The place where a plant or animal naturally lives is its",
+      "o": [
+       "nest only",
+       "habitat",
+       "food chain",
+       "life cycle"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write four characteristics that show a goat is a living thing.",
+     "Explain why a wooden chair is non-living even though it was made from a tree."
+    ]
+   },
+   {
+    "ch": "Human Body",
+    "mcqs": [
+     {
+      "q": "Which organ pumps blood around the human body?",
+      "o": [
+       "Liver",
+       "Heart",
+       "Lung",
+       "Kidney"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We breathe in air mainly to take in",
+      "o": [
+       "carbon dioxide",
+       "nitrogen only",
+       "oxygen",
+       "water vapour only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which sense organ helps us taste sweet and sour food?",
+      "o": [
+       "Skin",
+       "Ear",
+       "Nose",
+       "Tongue"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The hard framework that supports our body is the",
+      "o": [
+       "skeleton",
+       "muscle",
+       "skin",
+       "stomach"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which part of the eye lets light enter?",
+      "o": [
+       "Eyelid",
+       "Pupil",
+       "Eyebrow",
+       "Eyelash"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Food is broken down into small pieces first in the",
+      "o": [
+       "heart",
+       "lung",
+       "mouth",
+       "large intestine"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which teeth are used mainly for tearing food?",
+      "o": [
+       "Molars",
+       "Incisors",
+       "Wisdom teeth only",
+       "Canines"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Muscles help the body to",
+      "o": [
+       "move",
+       "digest food only",
+       "make blood",
+       "see colours"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which organ controls thinking, memory and actions?",
+      "o": [
+       "Heart",
+       "Brain",
+       "Liver",
+       "Kidney"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Washing hands before eating helps to",
+      "o": [
+       "make food sweet",
+       "grow taller at once",
+       "remove germs",
+       "improve eyesight"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Name the five sense organs and write one function of each.",
+     "Why are bones and muscles both needed for movement?"
+    ]
+   },
+   {
+    "ch": "Plants",
+    "mcqs": [
+     {
+      "q": "Which part of a plant absorbs water from the soil?",
+      "o": [
+       "Flower",
+       "Leaf",
+       "Roots",
+       "Fruit"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Green plants make their food in the presence of",
+      "o": [
+       "moonlight",
+       "darkness",
+       "fire",
+       "sunlight"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The green pigment in leaves is called",
+      "o": [
+       "chlorophyll",
+       "haemoglobin",
+       "melanin",
+       "keratin"
+      ],
+      "a": 0
+     },
+     {
+      "q": "During photosynthesis plants release",
+      "o": [
+       "carbon dioxide",
+       "oxygen",
+       "nitrogen",
+       "smoke"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The part of a flower that becomes the fruit is usually the",
+      "o": [
+       "petal",
+       "sepal",
+       "ovary",
+       "anther"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A seed begins to grow when it gets water, air and",
+      "o": [
+       "complete darkness only",
+       "oil",
+       "salt",
+       "suitable warmth"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which plant part carries water from roots to leaves?",
+      "o": [
+       "Stem",
+       "Petal",
+       "Seed",
+       "Bud"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Pollination is the transfer of pollen from anther to",
+      "o": [
+       "root",
+       "stigma",
+       "leaf",
+       "seed coat"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Seeds of a dandelion are dispersed mainly by",
+      "o": [
+       "water",
+       "animals eating them",
+       "wind",
+       "explosion"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which of these plants stores food in its root?",
+      "o": [
+       "Rose",
+       "Mint",
+       "Sunflower",
+       "Carrot"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Draw and label the main parts of a flowering plant and write the function of each part.",
+     "What three conditions does a seed need to germinate? Explain briefly."
+    ]
+   },
+   {
+    "ch": "Animals",
+    "mcqs": [
+     {
+      "q": "Animals that eat only plants are called",
+      "o": [
+       "carnivores",
+       "omnivores",
+       "decomposers",
+       "herbivores"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A lion is a carnivore because it eats",
+      "o": [
+       "other animals",
+       "only grass",
+       "only fruits",
+       "nectar"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which animal is a vertebrate?",
+      "o": [
+       "Earthworm",
+       "Frog",
+       "Butterfly",
+       "Snail"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Animals without a backbone are called",
+      "o": [
+       "vertebrates",
+       "mammals",
+       "invertebrates",
+       "reptiles"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which animal lays eggs and has feathers?",
+      "o": [
+       "Cat",
+       "Frog",
+       "Snake",
+       "Hen"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A caterpillar changing into a butterfly is an example of",
+      "o": [
+       "metamorphosis",
+       "hibernation",
+       "migration",
+       "camouflage"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The thick fur of a polar bear helps it to",
+      "o": [
+       "swim faster only",
+       "stay warm",
+       "see in dark",
+       "dig holes"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which animal is a mammal?",
+      "o": [
+       "Penguin",
+       "Shark",
+       "Bat",
+       "Lizard"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Frogs breathe through lungs on land and through ___ in water.",
+      "o": [
+       "gills",
+       "feathers",
+       "scales",
+       "skin"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Animals that are active mainly at night are called",
+      "o": [
+       "nocturnal",
+       "diurnal",
+       "aquatic",
+       "domestic"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Classify cow, lion and human as herbivore, carnivore or omnivore, giving a reason for each.",
+     "Describe two adaptations that help a camel survive in a desert."
+    ]
+   },
+   {
+    "ch": "Matter and Materials",
+    "mcqs": [
+     {
+      "q": "Which of these is a liquid at room temperature?",
+      "o": [
+       "Milk",
+       "Ice",
+       "Wood",
+       "Steam"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ice changing into water on heating is called",
+      "o": [
+       "freezing",
+       "melting",
+       "condensation",
+       "evaporation"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Water vapour changing back into liquid water is",
+      "o": [
+       "melting",
+       "freezing",
+       "condensation",
+       "dissolving"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which material is a good conductor of heat?",
+      "o": [
+       "Wood",
+       "Plastic",
+       "Rubber",
+       "Copper"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sugar disappears in tea because it",
+      "o": [
+       "dissolves",
+       "melts into gas",
+       "evaporates",
+       "freezes"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A material that does not allow water to pass through it is",
+      "o": [
+       "absorbent",
+       "waterproof",
+       "transparent",
+       "flexible"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which state of matter has a fixed shape and volume?",
+      "o": [
+       "Liquid",
+       "Gas",
+       "Solid",
+       "Steam"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Gases spread out to fill a container because their particles",
+      "o": [
+       "are fixed in rows",
+       "do not move",
+       "are very heavy",
+       "move freely in all directions"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sand can be separated from water by",
+      "o": [
+       "filtration",
+       "evaporation only",
+       "using a magnet",
+       "freezing"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which material is attracted by a magnet?",
+      "o": [
+       "Wooden stick",
+       "Iron nail",
+       "Plastic ruler",
+       "Rubber band"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Compare solids, liquids and gases in terms of shape and volume.",
+     "Describe how you would separate a mixture of sand and salt."
+    ]
+   },
+   {
+    "ch": "Energy",
+    "mcqs": [
+     {
+      "q": "The main source of energy for Earth is the",
+      "o": [
+       "Moon",
+       "Sun",
+       "Wind only",
+       "Ocean"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Energy stored in food is mainly",
+      "o": [
+       "sound energy",
+       "light energy",
+       "chemical energy",
+       "magnetic energy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A moving bicycle has",
+      "o": [
+       "potential energy only",
+       "chemical energy only",
+       "nuclear energy",
+       "kinetic energy"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which of these is a renewable source of energy?",
+      "o": [
+       "Solar energy",
+       "Coal",
+       "Natural gas",
+       "Petrol"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A bulb changes electrical energy mainly into",
+      "o": [
+       "sound only",
+       "light and heat energy",
+       "chemical energy",
+       "kinetic energy"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Plants store sunlight energy as",
+      "o": [
+       "electricity",
+       "sound",
+       "food",
+       "magnetism"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which appliance changes electrical energy into movement?",
+      "o": [
+       "Bulb",
+       "Heater",
+       "Torch",
+       "Electric fan"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Burning wood releases energy stored as",
+      "o": [
+       "chemical energy",
+       "light energy only",
+       "sound energy only",
+       "elastic energy"
+      ],
+      "a": 0
+     },
+     {
+      "q": "We should switch off lights when leaving a room to",
+      "o": [
+       "make bulbs brighter",
+       "save energy",
+       "increase bills",
+       "heat the room"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Water stored behind a dam has",
+      "o": [
+       "sound energy",
+       "light energy",
+       "potential energy",
+       "chemical energy only"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Name four forms of energy and give one example of each.",
+     "Why are solar and wind energy called renewable sources?"
+    ]
+   },
+   {
+    "ch": "Forces and Motion",
+    "mcqs": [
+     {
+      "q": "A push or a pull is called a",
+      "o": [
+       "mass",
+       "speed",
+       "force",
+       "energy store"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which force pulls objects towards Earth?",
+      "o": [
+       "Friction",
+       "Magnetism",
+       "Air resistance only",
+       "Gravity"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Friction between shoe soles and ground helps us to",
+      "o": [
+       "walk without slipping",
+       "fly",
+       "see clearly",
+       "hear sounds"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A ball rolling on grass slows down mainly because of",
+      "o": [
+       "gravity only",
+       "friction",
+       "magnetism",
+       "light"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which object will fall to the ground when dropped?",
+      "o": [
+       "Smoke only",
+       "A helium balloon",
+       "A stone",
+       "Steam"
+      ],
+      "a": 2
+     },
+     {
+      "q": "To move a heavy box, applying a bigger push will usually",
+      "o": [
+       "make it lighter",
+       "stop gravity",
+       "change its colour",
+       "move it faster"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A magnet attracts objects made of",
+      "o": [
+       "iron",
+       "wood",
+       "plastic",
+       "glass"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The speed of an object tells us",
+      "o": [
+       "how heavy it is",
+       "how fast it moves",
+       "its colour",
+       "its temperature"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Opening a door is an example of a",
+      "o": [
+       "push only",
+       "twist only",
+       "pull",
+       "fall"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Oil on machine parts reduces",
+      "o": [
+       "gravity",
+       "mass",
+       "weight",
+       "friction"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Give two examples each of push and pull from daily life.",
+     "Explain why a cyclist slows down when she stops pedalling."
+    ]
+   },
+   {
+    "ch": "Light",
+    "mcqs": [
+     {
+      "q": "Which of these is a source of light?",
+      "o": [
+       "Moon",
+       "Mirror",
+       "Book",
+       "Sun"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Light travels in",
+      "o": [
+       "straight lines",
+       "circles",
+       "zigzags only",
+       "curves around corners"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A material that allows all light to pass through is",
+      "o": [
+       "opaque",
+       "transparent",
+       "translucent",
+       "reflective"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Frosted glass is",
+      "o": [
+       "transparent",
+       "opaque",
+       "translucent",
+       "a light source"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A shadow is formed when light is blocked by an",
+      "o": [
+       "transparent object",
+       "open window",
+       "mirror only",
+       "opaque object"
+      ],
+      "a": 3
+     },
+     {
+      "q": "We see a book because light from it",
+      "o": [
+       "reflects into our eyes",
+       "is absorbed completely",
+       "passes through our eyes",
+       "turns into sound"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The Moon shines at night because it",
+      "o": [
+       "makes its own light",
+       "reflects sunlight",
+       "burns like the Sun",
+       "stores electricity"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Shadows are longest when the Sun is",
+      "o": [
+       "directly overhead",
+       "behind clouds",
+       "low in the sky",
+       "at noon"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which surface reflects light best?",
+      "o": [
+       "Rough wood",
+       "Black cloth",
+       "Sandpaper",
+       "A smooth mirror"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A torch is an example of an",
+      "o": [
+       "artificial light source",
+       "natural light source",
+       "opaque material",
+       "shadow"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain how a shadow is formed, using the words light source and opaque object.",
+     "Classify clear glass, frosted glass and cardboard as transparent, translucent or opaque, with reasons."
+    ]
+   },
+   {
+    "ch": "Sound",
+    "mcqs": [
+     {
+      "q": "Sound is produced when an object",
+      "o": [
+       "vibrates",
+       "melts",
+       "reflects light",
+       "dissolves"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which part of a drum vibrates to make sound?",
+      "o": [
+       "Its wooden rim only",
+       "Its stretched skin",
+       "The stick only",
+       "The air outside only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Loudness of a sound depends mainly on the",
+      "o": [
+       "colour of object",
+       "speed of light",
+       "size of vibrations",
+       "temperature only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A thin, tight string produces a sound of",
+      "o": [
+       "low pitch",
+       "no pitch",
+       "only loudness",
+       "high pitch"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sound travels fastest through",
+      "o": [
+       "solids",
+       "liquids",
+       "gases",
+       "vacuum"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sound cannot travel through",
+      "o": [
+       "air",
+       "a vacuum",
+       "water",
+       "wood"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We hear sound when vibrations reach our",
+      "o": [
+       "eyes",
+       "skin only",
+       "eardrum",
+       "tongue"
+      ],
+      "a": 2
+     },
+     {
+      "q": "An echo is heard when sound",
+      "o": [
+       "is absorbed completely",
+       "travels through vacuum",
+       "changes into light",
+       "reflects from a surface"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which instrument makes sound by blowing air?",
+      "o": [
+       "Flute",
+       "Drum",
+       "Guitar",
+       "Tabla"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Soft materials like curtains help to",
+      "o": [
+       "reflect all sound",
+       "absorb sound",
+       "make sound louder",
+       "produce echoes"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Explain how a guitar string produces sound and how its pitch can be changed.",
+     "Why can astronauts not hear each other directly in space without radios?"
+    ]
+   },
+   {
+    "ch": "Electricity",
+    "mcqs": [
+     {
+      "q": "A complete path for electric current is called a",
+      "o": [
+       "switch",
+       "circuit",
+       "battery",
+       "wire"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which component provides energy in a simple circuit?",
+      "o": [
+       "Bulb",
+       "Wire",
+       "Cell",
+       "Switch"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A switch is used to",
+      "o": [
+       "store electricity",
+       "make wires longer",
+       "change bulb colour",
+       "open or close a circuit"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which material is a good conductor of electricity?",
+      "o": [
+       "Copper",
+       "Rubber",
+       "Wood",
+       "Plastic"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The covering of electric wires is made of plastic because plastic is an",
+      "o": [
+       "conductor",
+       "insulator",
+       "magnet",
+       "energy source"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A bulb will not glow if the circuit is",
+      "o": [
+       "complete",
+       "closed",
+       "open",
+       "connected to a cell"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which symbol represents a cell in a circuit diagram?",
+      "o": [
+       "A circle with a cross",
+       "A zigzag line",
+       "A triangle",
+       "Short and long parallel lines"
+      ],
+      "a": 3
+     },
+     {
+      "q": "We must never touch electrical appliances with",
+      "o": [
+       "wet hands",
+       "dry hands",
+       "gloves",
+       "one finger only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "In a torch, electrical energy is changed into",
+      "o": [
+       "sound energy",
+       "light energy",
+       "chemical energy",
+       "kinetic energy"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which of these uses electricity from cells?",
+      "o": [
+       "A bicycle",
+       "A hand fan",
+       "A wall clock with batteries",
+       "A candle"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Draw a simple circuit with a cell, switch and bulb, and label each part.",
+     "Why are copper wires covered with plastic?"
+    ]
+   }
+  ]
+ },
+ "6": {
+  "Science": [
+   {
+    "ch": "Living Things",
+    "mcqs": [
+     {
+      "q": "The smallest unit of life is the",
+      "o": [
+       "cell",
+       "organ",
+       "tissue",
+       "organ system"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which of these organisms is unicellular?",
+      "o": [
+       "Rose plant",
+       "Amoeba",
+       "Frog",
+       "Mushroom"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bacteria are classified as",
+      "o": [
+       "plants",
+       "animals",
+       "microorganisms",
+       "fungi"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In a food chain, green plants are called",
+      "o": [
+       "consumers",
+       "decomposers",
+       "predators",
+       "producers"
+      ],
+      "a": 3
+     },
+     {
+      "q": "An animal that eats another animal is a",
+      "o": [
+       "predator",
+       "producer",
+       "prey only",
+       "decomposer"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Bacteria and fungi that break down dead matter are",
+      "o": [
+       "producers",
+       "decomposers",
+       "herbivores",
+       "parasites only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which characteristic helps scientists classify living things?",
+      "o": [
+       "Colour of habitat only",
+       "Size of shadow",
+       "Body structure and features",
+       "Sound they make only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Yeast is used in baking because it",
+      "o": [
+       "produces oxygen",
+       "absorbs flour",
+       "makes dough cold",
+       "produces carbon dioxide gas"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A group of organisms of the same species living in an area is a",
+      "o": [
+       "population",
+       "community",
+       "ecosystem",
+       "habitat"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which of these is a harmful microorganism effect?",
+      "o": [
+       "Making curd from milk",
+       "Causing diseases like cholera",
+       "Helping bread rise",
+       "Decomposing dead leaves"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Draw a food chain with a producer, herbivore and carnivore, and label each level.",
+     "Write two useful and two harmful effects of microorganisms."
+    ]
+   },
+   {
+    "ch": "Human Body",
+    "mcqs": [
+     {
+      "q": "Digestion of starch begins in the mouth with the help of",
+      "o": [
+       "bile",
+       "saliva",
+       "gastric juice",
+       "pancreatic juice"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Most absorption of digested food takes place in the",
+      "o": [
+       "stomach",
+       "large intestine",
+       "small intestine",
+       "oesophagus"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The windpipe carries air to the",
+      "o": [
+       "heart",
+       "stomach",
+       "liver",
+       "lungs"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Oxygen enters the blood in tiny air sacs called",
+      "o": [
+       "alveoli",
+       "villi",
+       "nephrons",
+       "bronchi only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which blood cells carry oxygen?",
+      "o": [
+       "White blood cells",
+       "Red blood cells",
+       "Platelets",
+       "Plasma cells"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Platelets in blood help in",
+      "o": [
+       "carrying oxygen",
+       "fighting germs only",
+       "clotting of blood",
+       "digesting food"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The joint at the elbow is a",
+      "o": [
+       "ball and socket joint",
+       "fixed joint",
+       "pivot joint",
+       "hinge joint"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which organ filters waste from blood to make urine?",
+      "o": [
+       "Kidney",
+       "Liver",
+       "Spleen",
+       "Pancreas"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Messages travel between brain and body through",
+      "o": [
+       "blood vessels only",
+       "nerves",
+       "bones",
+       "muscles only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A balanced diet must contain carbohydrates, proteins, fats, vitamins, minerals and",
+      "o": [
+       "only sugar",
+       "only salt",
+       "water",
+       "preservatives"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Describe the path of food through the human digestive system in order.",
+     "How do alveoli help in exchange of gases in the lungs?"
+    ]
+   },
+   {
+    "ch": "Plants",
+    "mcqs": [
+     {
+      "q": "The raw materials for photosynthesis are carbon dioxide and",
+      "o": [
+       "oxygen",
+       "glucose",
+       "water",
+       "nitrogen"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Water is transported up a plant through tubes called",
+      "o": [
+       "phloem",
+       "stomata",
+       "root hairs only",
+       "xylem"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Food made in leaves is transported by",
+      "o": [
+       "phloem",
+       "xylem",
+       "petals",
+       "sepals"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Tiny pores on leaves for gas exchange are",
+      "o": [
+       "veins",
+       "stomata",
+       "lenticels only",
+       "chloroplasts"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Loss of water vapour from leaves is called",
+      "o": [
+       "respiration",
+       "germination",
+       "transpiration",
+       "pollination"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which factor will increase the rate of photosynthesis up to a limit?",
+      "o": [
+       "Less carbon dioxide",
+       "Complete darkness",
+       "Freezing temperature",
+       "More light intensity"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The male part of a flower is the",
+      "o": [
+       "stamen",
+       "carpel",
+       "ovary",
+       "stigma"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fertilisation in plants occurs when pollen nucleus joins with the",
+      "o": [
+       "petal",
+       "ovule",
+       "sepal",
+       "anther"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which plant reproduces by runners?",
+      "o": [
+       "Potato",
+       "Onion",
+       "Strawberry",
+       "Ginger"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Root hairs increase absorption because they provide a large",
+      "o": [
+       "volume of soil",
+       "amount of sunlight",
+       "number of leaves",
+       "surface area"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Write the word equation for photosynthesis and name where it occurs in the cell.",
+     "Compare xylem and phloem in function and direction of transport."
+    ]
+   },
+   {
+    "ch": "Animals",
+    "mcqs": [
+     {
+      "q": "Which group of invertebrates has jointed legs and an exoskeleton?",
+      "o": [
+       "Molluscs",
+       "Annelids",
+       "Cnidarians",
+       "Arthropods"
+      ],
+      "a": 3
+     },
+     {
+      "q": "An earthworm belongs to the group",
+      "o": [
+       "annelids",
+       "arthropods",
+       "molluscs",
+       "echinoderms"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Fish breathe by extracting oxygen from water using",
+      "o": [
+       "lungs",
+       "gills",
+       "skin",
+       "spiracles"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which adaptation helps a fish swim efficiently?",
+      "o": [
+       "Thick fur",
+       "Long neck",
+       "Streamlined body",
+       "Webbed feet only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In a food web, arrows show the direction of",
+      "o": [
+       "animal movement",
+       "water flow",
+       "growth",
+       "energy flow"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Internal fertilisation occurs in",
+      "o": [
+       "hens",
+       "frogs",
+       "fish",
+       "toads"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which animal shows complete metamorphosis?",
+      "o": [
+       "Grasshopper",
+       "Butterfly",
+       "Cockroach",
+       "Dragonfly nymph only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Camouflage helps prey animals to",
+      "o": [
+       "find mates only",
+       "stay warm",
+       "hide from predators",
+       "swim faster"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Hibernation is a long period of",
+      "o": [
+       "migration",
+       "reproduction",
+       "feeding",
+       "inactivity in winter"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A species that no longer exists anywhere is said to be",
+      "o": [
+       "extinct",
+       "endangered",
+       "domestic",
+       "nocturnal"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain how a food web differs from a food chain, with an example.",
+     "Describe three adaptations of a desert animal and how each helps survival."
+    ]
+   },
+   {
+    "ch": "Matter and Materials",
+    "mcqs": [
+     {
+      "q": "Particles in a gas are",
+      "o": [
+       "far apart and move randomly",
+       "tightly packed in rows",
+       "fixed in position",
+       "unable to move"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The spreading of perfume smell across a room is due to",
+      "o": [
+       "evaporation only",
+       "diffusion",
+       "condensation",
+       "filtration"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which change is a chemical change?",
+      "o": [
+       "Melting of ice",
+       "Dissolving sugar",
+       "Burning of paper",
+       "Cutting wood"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Rusting of iron requires oxygen and",
+      "o": [
+       "sunlight only",
+       "salt only",
+       "carbon dioxide only",
+       "water"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Litmus paper turns red in a solution that is",
+      "o": [
+       "acidic",
+       "alkaline",
+       "neutral",
+       "salty only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which of these is an alkali?",
+      "o": [
+       "Lemon juice",
+       "Soap solution",
+       "Vinegar",
+       "Tomato juice"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A mixture of iron filings and sand is best separated using",
+      "o": [
+       "filtration",
+       "evaporation",
+       "a magnet",
+       "a sieve only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Distillation separates liquids based on different",
+      "o": [
+       "colours",
+       "densities only",
+       "particle sizes",
+       "boiling points"
+      ],
+      "a": 3
+     },
+     {
+      "q": "When a solid dissolves, the liquid is called the",
+      "o": [
+       "solvent",
+       "solute",
+       "solution",
+       "residue"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Heating a substance usually makes its particles",
+      "o": [
+       "move slower",
+       "move faster",
+       "disappear",
+       "become heavier"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Distinguish between physical and chemical changes with two examples of each.",
+     "Describe how you would test whether a solution is acidic, alkaline or neutral using litmus."
+    ]
+   },
+   {
+    "ch": "Energy",
+    "mcqs": [
+     {
+      "q": "Energy of a stretched rubber band is",
+      "o": [
+       "kinetic energy",
+       "elastic potential energy",
+       "thermal energy",
+       "sound energy"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A falling ball gains kinetic energy and loses",
+      "o": [
+       "chemical energy",
+       "elastic energy",
+       "gravitational potential energy",
+       "nuclear energy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Heat transfer through a metal rod is mainly by",
+      "o": [
+       "convection",
+       "radiation",
+       "evaporation",
+       "conduction"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Warm air rising above a heater shows heat transfer by",
+      "o": [
+       "convection",
+       "conduction",
+       "radiation",
+       "reflection"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Heat from the Sun reaches Earth by",
+      "o": [
+       "conduction",
+       "radiation",
+       "convection",
+       "diffusion"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which surface absorbs heat radiation best?",
+      "o": [
+       "Shiny silver surface",
+       "White polished surface",
+       "Dull black surface",
+       "Mirror"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In a hydroelectric dam, potential energy of water changes into",
+      "o": [
+       "chemical energy",
+       "sound only",
+       "light only",
+       "electrical energy"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Fossil fuels are non-renewable because they",
+      "o": [
+       "take millions of years to form",
+       "produce no energy",
+       "are found everywhere",
+       "burn without oxygen"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An energy-efficient bulb wastes less energy as",
+      "o": [
+       "light",
+       "heat",
+       "electricity",
+       "sound only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The unit of energy is the",
+      "o": [
+       "newton",
+       "watt only",
+       "joule",
+       "metre"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Describe the energy changes when a torch is switched on.",
+     "Compare conduction, convection and radiation with one example of each."
+    ]
+   },
+   {
+    "ch": "Forces and Motion",
+    "mcqs": [
+     {
+      "q": "If forces on an object are balanced, the object will",
+      "o": [
+       "always speed up",
+       "always stop suddenly",
+       "stay still or move at constant speed",
+       "change direction only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "The force that opposes motion between surfaces is",
+      "o": [
+       "gravity",
+       "magnetism",
+       "upthrust",
+       "friction"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Weight is measured in",
+      "o": [
+       "newtons",
+       "kilograms",
+       "metres",
+       "joules"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Mass of an object stays the same on Moon, but its weight",
+      "o": [
+       "increases",
+       "decreases",
+       "becomes zero mass",
+       "doubles"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A lever helps us by",
+      "o": [
+       "removing gravity",
+       "reducing mass",
+       "multiplying force",
+       "creating energy"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which simple machine is used in a ramp?",
+      "o": [
+       "Pulley",
+       "Wheel and axle",
+       "Screw only",
+       "Inclined plane"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Air resistance is a type of",
+      "o": [
+       "friction",
+       "gravity",
+       "magnetism",
+       "elastic force"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A parachute slows a fall by increasing",
+      "o": [
+       "gravity",
+       "air resistance",
+       "mass",
+       "weight"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Speed is calculated as distance divided by",
+      "o": [
+       "mass",
+       "force",
+       "time",
+       "area"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A car travels 100 km in 2 hours. Its average speed is",
+      "o": [
+       "200 km/h",
+       "25 km/h",
+       "102 km/h",
+       "50 km/h"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain the difference between mass and weight.",
+     "A cyclist travels 30 km in 1.5 hours. Calculate her average speed and show working."
+    ]
+   },
+   {
+    "ch": "Light",
+    "mcqs": [
+     {
+      "q": "The angle of incidence equals the angle of",
+      "o": [
+       "refraction",
+       "dispersion",
+       "absorption",
+       "reflection"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Bending of light when it passes from air into water is called",
+      "o": [
+       "refraction",
+       "reflection",
+       "diffraction only",
+       "dispersion"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A straw in water looks bent because of",
+      "o": [
+       "reflection",
+       "refraction",
+       "shadow formation",
+       "absorption"
+      ],
+      "a": 1
+     },
+     {
+      "q": "White light splitting into seven colours is called",
+      "o": [
+       "reflection",
+       "refraction only",
+       "dispersion",
+       "eclipse"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which colour is bent most in a prism?",
+      "o": [
+       "Red",
+       "Yellow",
+       "Green",
+       "Violet"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A convex lens is thicker at the",
+      "o": [
+       "centre",
+       "edges",
+       "top only",
+       "bottom only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which lens is used in a magnifying glass?",
+      "o": [
+       "Concave lens",
+       "Convex lens",
+       "Plane mirror",
+       "Prism"
+      ],
+      "a": 1
+     },
+     {
+      "q": "We see colours of objects because they",
+      "o": [
+       "produce their own light",
+       "absorb all colours",
+       "reflect some colours and absorb others",
+       "reflect no light"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A plane mirror forms an image that is",
+      "o": [
+       "much larger",
+       "upside down",
+       "smaller",
+       "same size as object"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The coloured part of the eye is the",
+      "o": [
+       "iris",
+       "retina",
+       "cornea",
+       "lens"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Draw a ray diagram showing reflection from a plane mirror and label angles of incidence and reflection.",
+     "Explain why a swimming pool appears shallower than it really is."
+    ]
+   },
+   {
+    "ch": "Sound",
+    "mcqs": [
+     {
+      "q": "Pitch of a sound depends on its",
+      "o": [
+       "frequency",
+       "amplitude",
+       "speed only",
+       "loudness"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Loudness of a sound depends on its",
+      "o": [
+       "frequency",
+       "amplitude",
+       "wavelength only",
+       "pitch"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Frequency is measured in",
+      "o": [
+       "decibels",
+       "metres",
+       "hertz",
+       "seconds only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Sound travels slowest in",
+      "o": [
+       "water",
+       "steel",
+       "wood",
+       "air"
+      ],
+      "a": 3
+     },
+     {
+      "q": "An echo is produced when sound reflects and returns after at least about",
+      "o": [
+       "0.1 second",
+       "1 minute",
+       "0.001 second",
+       "10 seconds"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Ultrasound has frequency",
+      "o": [
+       "below 20 Hz",
+       "above 20,000 Hz",
+       "exactly 100 Hz",
+       "zero"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which material is best for soundproofing a room?",
+      "o": [
+       "Thin glass",
+       "Metal sheet",
+       "Thick foam",
+       "Marble"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In a string instrument, shortening the string makes pitch",
+      "o": [
+       "lower",
+       "unchanged",
+       "zero",
+       "higher"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The human ear can hear frequencies roughly between",
+      "o": [
+       "20 Hz and 20,000 Hz",
+       "2 Hz and 20 Hz",
+       "200 Hz and 2000 Hz only",
+       "20,000 Hz and 50,000 Hz"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Vibrations of a tuning fork produce sound waves in",
+      "o": [
+       "vacuum",
+       "air",
+       "light",
+       "magnets"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Distinguish between pitch and loudness, naming what each depends on.",
+     "Explain how ultrasound is used to scan an unborn baby."
+    ]
+   },
+   {
+    "ch": "Electricity",
+    "mcqs": [
+     {
+      "q": "Electric current is the flow of",
+      "o": [
+       "protons only",
+       "electrons",
+       "neutrons",
+       "atoms"
+      ],
+      "a": 1
+     },
+     {
+      "q": "In a series circuit, if one bulb fuses, the other bulbs",
+      "o": [
+       "glow brighter",
+       "stay same",
+       "go out",
+       "glow dimmer only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In a parallel circuit, each bulb gets the full",
+      "o": [
+       "current only",
+       "resistance",
+       "charge",
+       "voltage"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which component controls current by varying resistance?",
+      "o": [
+       "Variable resistor",
+       "Cell",
+       "Switch",
+       "Fuse"
+      ],
+      "a": 0
+     },
+     {
+      "q": "An electromagnet is made by passing current through a coil around an",
+      "o": [
+       "wooden core",
+       "iron core",
+       "plastic core",
+       "copper core only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The strength of an electromagnet increases with",
+      "o": [
+       "fewer turns",
+       "less current",
+       "more turns of coil",
+       "a wooden core"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which material is used for heating element in an electric heater?",
+      "o": [
+       "Copper only",
+       "Rubber",
+       "Aluminium foil only",
+       "Nichrome"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A fuse protects a circuit by",
+      "o": [
+       "melting when current is too high",
+       "increasing voltage",
+       "storing charge",
+       "reducing resistance"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Current is measured with an",
+      "o": [
+       "voltmeter",
+       "ammeter",
+       "thermometer",
+       "barometer"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Voltage is measured in",
+      "o": [
+       "amperes",
+       "ohms",
+       "volts",
+       "watts"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Compare series and parallel circuits for bulbs in a house.",
+     "How can you make an electromagnet stronger? Give three ways."
+    ]
+   },
+   {
+    "ch": "Earth and Space",
+    "mcqs": [
+     {
+      "q": "Earth rotates on its axis once in about",
+      "o": [
+       "365 days",
+       "30 days",
+       "24 hours",
+       "12 hours"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Seasons are caused by Earth's revolution and the tilt of its",
+      "o": [
+       "orbit only",
+       "equator",
+       "moon",
+       "axis"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The planet closest to the Sun is",
+      "o": [
+       "Mercury",
+       "Venus",
+       "Mars",
+       "Earth"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which planet is known as the Red Planet?",
+      "o": [
+       "Jupiter",
+       "Mars",
+       "Saturn",
+       "Neptune"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The Moon shines because it reflects light from the",
+      "o": [
+       "Earth",
+       "stars",
+       "Sun",
+       "planets"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A solar eclipse occurs when the Moon comes between",
+      "o": [
+       "Earth and Mars",
+       "Sun and Venus",
+       "Earth and stars",
+       "Sun and Earth"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The force that keeps planets in orbit around the Sun is",
+      "o": [
+       "gravity",
+       "magnetism",
+       "friction",
+       "electricity"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Earth completes one revolution around the Sun in about",
+      "o": [
+       "24 hours",
+       "365 days",
+       "28 days",
+       "12 years"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which is the largest planet in our solar system?",
+      "o": [
+       "Saturn",
+       "Earth",
+       "Jupiter",
+       "Neptune"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Stars appear to move across the sky at night because Earth",
+      "o": [
+       "revolves only",
+       "stops",
+       "tilts suddenly",
+       "rotates"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain why we have day and night on Earth.",
+     "Describe the difference between a solar eclipse and a lunar eclipse."
+    ]
+   },
+   {
+    "ch": "Environment",
+    "mcqs": [
+     {
+      "q": "Which gas is mainly responsible for the greenhouse effect increase?",
+      "o": [
+       "Oxygen",
+       "Nitrogen",
+       "Hydrogen",
+       "Carbon dioxide"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Burning fossil fuels releases carbon dioxide and causes",
+      "o": [
+       "global warming",
+       "acid rain only",
+       "ozone formation",
+       "more rainfall only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Recycling aluminium cans helps to",
+      "o": [
+       "increase pollution",
+       "save energy and resources",
+       "use more mining",
+       "waste water"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which waste is biodegradable?",
+      "o": [
+       "Plastic bottle",
+       "Glass jar",
+       "Vegetable peels",
+       "Aluminium can"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Deforestation leads to loss of habitat and increase in",
+      "o": [
+       "oxygen in air",
+       "rainfall everywhere",
+       "soil fertility",
+       "carbon dioxide in air"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Water pollution can be reduced by",
+      "o": [
+       "treating sewage before release",
+       "dumping oil in rivers",
+       "throwing plastic in canals",
+       "washing chemicals into drains"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The ozone layer protects Earth from harmful",
+      "o": [
+       "visible light",
+       "ultraviolet radiation",
+       "infrared only",
+       "sound waves"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which action conserves water at home?",
+      "o": [
+       "Leaving taps open",
+       "Washing car daily with hose",
+       "Fixing leaking taps",
+       "Watering plants at noon"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Acid rain is caused mainly by gases from",
+      "o": [
+       "photosynthesis",
+       "evaporation",
+       "respiration of plants",
+       "burning fossil fuels"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Planting trees helps environment by absorbing",
+      "o": [
+       "carbon dioxide",
+       "plastic",
+       "smoke particles only",
+       "noise only"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Suggest four ways students can reduce pollution in their school.",
+     "Explain how deforestation affects climate and wildlife."
+    ]
+   }
+  ]
+ },
+ "7": {
+  "Science": [
+   {
+    "ch": "Living Things",
+    "mcqs": [
+     {
+      "q": "Which organelle controls all activities of a cell?",
+      "o": [
+       "Nucleus",
+       "Ribosome",
+       "Vacuole",
+       "Cell wall"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Energy is released in cells during respiration in the",
+      "o": [
+       "chloroplast",
+       "mitochondria",
+       "nucleus",
+       "cytoplasm only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which structure is present in plant cells but not animal cells?",
+      "o": [
+       "Cell membrane",
+       "Cytoplasm",
+       "Cell wall",
+       "Nucleus"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Protein synthesis in a cell occurs at the",
+      "o": [
+       "vacuole",
+       "Golgi body only",
+       "lysosome",
+       "ribosomes"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Viruses are considered non-living outside a host because they",
+      "o": [
+       "cannot reproduce on their own",
+       "have no genetic material",
+       "are too small",
+       "do not contain protein"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A dichotomous key is used to",
+      "o": [
+       "measure cell size",
+       "identify organisms using paired choices",
+       "count chromosomes",
+       "test for starch"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Variation within a species helps survival because some individuals may",
+      "o": [
+       "all die together",
+       "stop reproducing",
+       "adapt better to change",
+       "become identical"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which kingdom includes mushrooms and yeast?",
+      "o": [
+       "Plantae",
+       "Animalia",
+       "Protista only",
+       "Fungi"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Chloroplasts are the site of",
+      "o": [
+       "photosynthesis",
+       "respiration only",
+       "protein synthesis",
+       "digestion"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The jelly-like substance inside a cell where reactions occur is",
+      "o": [
+       "cell sap only",
+       "cytoplasm",
+       "nucleoplasm only",
+       "cell wall"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Compare plant and animal cells in a table with at least four differences.",
+     "Explain why viruses are placed on the borderline between living and non-living."
+    ]
+   },
+   {
+    "ch": "Human Body",
+    "mcqs": [
+     {
+      "q": "The enzyme pepsin in stomach digests",
+      "o": [
+       "starch",
+       "proteins",
+       "fats",
+       "cellulose"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bile helps digestion of fats by",
+      "o": [
+       "digesting them chemically",
+       "absorbing them",
+       "emulsifying them into small droplets",
+       "neutralising acid only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Villi in small intestine increase surface area for",
+      "o": [
+       "digestion only",
+       "peristalsis",
+       "secretion",
+       "absorption"
+      ],
+      "a": 3
+     },
+     {
+      "q": "During inhalation, the diaphragm",
+      "o": [
+       "contracts and moves down",
+       "relaxes and moves up",
+       "stops moving",
+       "pushes ribs inward"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Blood returning from body to heart enters the",
+      "o": [
+       "left atrium",
+       "right atrium",
+       "right ventricle",
+       "aorta"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which blood vessel carries blood away from heart to body?",
+      "o": [
+       "Vena cava",
+       "Pulmonary vein",
+       "Aorta",
+       "Coronary vein"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Urea is produced in the liver and removed by the",
+      "o": [
+       "lungs",
+       "skin only",
+       "large intestine",
+       "kidneys"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A reflex action is controlled mainly by the",
+      "o": [
+       "spinal cord",
+       "cerebrum only",
+       "heart",
+       "cerebellum only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "White blood cells protect body by",
+      "o": [
+       "carrying oxygen",
+       "destroying pathogens",
+       "clotting blood",
+       "transporting food"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Insulin, which controls blood sugar, is produced by the",
+      "o": [
+       "liver",
+       "kidney",
+       "pancreas",
+       "thyroid"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Trace the path of blood through the heart, naming chambers and main vessels.",
+     "Explain how the structure of villi is suited for absorption."
+    ]
+   },
+   {
+    "ch": "Plants",
+    "mcqs": [
+     {
+      "q": "The balanced word equation for photosynthesis produces glucose and",
+      "o": [
+       "carbon dioxide",
+       "water only",
+       "oxygen",
+       "starch only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Stomata open and close by movement of",
+      "o": [
+       "xylem vessels",
+       "root hairs",
+       "palisade cells",
+       "guard cells"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which mineral is needed by plants to make proteins?",
+      "o": [
+       "Nitrogen",
+       "Magnesium only",
+       "Potassium only",
+       "Calcium only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Magnesium deficiency in plants causes leaves to become",
+      "o": [
+       "purple only",
+       "yellow",
+       "black",
+       "white spots only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Plants bend towards light due to a hormone called",
+      "o": [
+       "insulin",
+       "adrenaline",
+       "auxin",
+       "thyroxine"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Growth of roots towards gravity is called",
+      "o": [
+       "negative phototropism",
+       "hydrotropism only",
+       "thigmotropism",
+       "positive geotropism"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Asexual reproduction in potato occurs through",
+      "o": [
+       "tubers",
+       "seeds",
+       "spores",
+       "runners"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which tissue transports water and minerals in plants?",
+      "o": [
+       "Phloem",
+       "Xylem",
+       "Cambium only",
+       "Epidermis"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Transpiration pull helps in",
+      "o": [
+       "making glucose",
+       "pollination",
+       "drawing water up the stem",
+       "seed dispersal"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Insect-pollinated flowers usually have",
+      "o": [
+       "feathery stigma only",
+       "no petals",
+       "light dry pollen only",
+       "bright petals and nectar"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain how leaf structure is adapted for photosynthesis.",
+     "Compare wind-pollinated and insect-pollinated flowers."
+    ]
+   },
+   {
+    "ch": "Animals",
+    "mcqs": [
+     {
+      "q": "Fertilisation in frogs is",
+      "o": [
+       "internal",
+       "asexual",
+       "by budding",
+       "external"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Which animal reproduces by budding?",
+      "o": [
+       "Hydra",
+       "Earthworm",
+       "Frog",
+       "Butterfly"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Insects breathe through openings called",
+      "o": [
+       "gills",
+       "spiracles",
+       "alveoli",
+       "stomata"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A predator-prey graph shows prey numbers rise, then predator numbers",
+      "o": [
+       "fall to zero at once",
+       "stay unchanged",
+       "rise after a delay",
+       "rise before prey"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which adaptation helps prey avoid predators?",
+      "o": [
+       "Bright warning colours only",
+       "Large size only",
+       "Loud calls only",
+       "Camouflage"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Endangered species are those that are",
+      "o": [
+       "at risk of extinction",
+       "already extinct",
+       "very common",
+       "domesticated"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Birds have hollow bones mainly to",
+      "o": [
+       "store food",
+       "reduce weight for flight",
+       "make sounds",
+       "keep warm only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which animal has a three-chambered heart?",
+      "o": [
+       "Human",
+       "Pigeon",
+       "Frog",
+       "Crocodile"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Regeneration of a lost tail is seen in some",
+      "o": [
+       "snakes",
+       "frogs",
+       "birds",
+       "lizards"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Competition between organisms occurs when they need the same",
+      "o": [
+       "limited resources",
+       "habitat colour",
+       "predator",
+       "mate only"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain how predator and prey populations affect each other over time.",
+     "Describe adaptations of birds for flight."
+    ]
+   },
+   {
+    "ch": "Matter and Materials",
+    "mcqs": [
+     {
+      "q": "An element is a substance made of only one type of",
+      "o": [
+       "atom",
+       "molecule",
+       "compound",
+       "mixture"
+      ],
+      "a": 0
+     },
+     {
+      "q": "The chemical symbol for sodium is",
+      "o": [
+       "So",
+       "Na",
+       "S",
+       "Sd"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Water is a compound because it contains hydrogen and oxygen",
+      "o": [
+       "mixed loosely",
+       "in equal volumes only",
+       "chemically combined",
+       "as separate gases"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which particle has a negative charge?",
+      "o": [
+       "Proton",
+       "Neutron",
+       "Nucleus",
+       "Electron"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Neutralisation occurs when an acid reacts with an",
+      "o": [
+       "alkali",
+       "metal only",
+       "carbonate only",
+       "indicator"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Acid + metal carbonate produces salt, water and",
+      "o": [
+       "oxygen",
+       "carbon dioxide",
+       "hydrogen",
+       "chlorine"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Which metal is most reactive among these?",
+      "o": [
+       "Iron",
+       "Copper",
+       "Potassium",
+       "Gold"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A sign that a chemical reaction has occurred is",
+      "o": [
+       "change in shape only",
+       "dissolving",
+       "melting",
+       "production of a gas"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The pH of a neutral solution is",
+      "o": [
+       "7",
+       "0",
+       "1",
+       "14"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Rusting is prevented by painting iron because paint blocks",
+      "o": [
+       "sunlight only",
+       "air and water",
+       "heat only",
+       "magnetism"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Write word equations for acid reacting with a metal and with a metal carbonate.",
+     "Explain the difference between an element, a compound and a mixture with examples."
+    ]
+   },
+   {
+    "ch": "Energy",
+    "mcqs": [
+     {
+      "q": "Work done is calculated as force multiplied by",
+      "o": [
+       "time taken",
+       "distance moved",
+       "mass",
+       "speed"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Power is the rate of doing work and is measured in",
+      "o": [
+       "joules",
+       "newtons",
+       "watts",
+       "metres"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A 100 W bulb used for 2 hours consumes energy of",
+      "o": [
+       "200 kWh",
+       "50 kWh",
+       "2 kWh",
+       "0.2 kWh"
+      ],
+      "a": 3
+     },
+     {
+      "q": "In an energy transfer diagram, wasted energy is often shown as",
+      "o": [
+       "heat",
+       "useful light",
+       "kinetic energy",
+       "chemical energy"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which energy resource is formed from decayed plants over millions of years?",
+      "o": [
+       "Solar",
+       "Coal",
+       "Wind",
+       "Tidal"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Geothermal energy comes from heat inside the",
+      "o": [
+       "Sun",
+       "ocean surface",
+       "Earth",
+       "atmosphere"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Efficiency of a machine increases when wasted energy",
+      "o": [
+       "increases",
+       "stays maximum",
+       "turns into mass",
+       "decreases"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A solar cell converts light energy directly into",
+      "o": [
+       "electrical energy",
+       "thermal energy only",
+       "kinetic energy",
+       "chemical energy"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Kinetic energy of an object increases when its speed",
+      "o": [
+       "decreases",
+       "increases",
+       "becomes zero",
+       "is constant"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Burning natural gas in a power station mainly converts chemical energy to",
+      "o": [
+       "light only",
+       "sound only",
+       "thermal energy",
+       "elastic energy"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Calculate work done when a force of 20 N moves a box 5 m, and state the unit.",
+     "Explain why no machine is 100 percent efficient."
+    ]
+   },
+   {
+    "ch": "Forces and Motion",
+    "mcqs": [
+     {
+      "q": "Newton's first law states an object stays at rest unless acted on by an",
+      "o": [
+       "balanced force",
+       "friction only",
+       "unbalanced force",
+       "gravity only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Acceleration is change in velocity divided by",
+      "o": [
+       "distance",
+       "mass",
+       "force",
+       "time"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Force equals mass multiplied by",
+      "o": [
+       "acceleration",
+       "velocity",
+       "distance",
+       "time"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A 2 kg object accelerating at 3 m/s² needs a force of",
+      "o": [
+       "5 N",
+       "6 N",
+       "1.5 N",
+       "0.67 N"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Action and reaction forces act on",
+      "o": [
+       "the same object",
+       "no object",
+       "different objects",
+       "only moving objects"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Moment of a force depends on force and perpendicular",
+      "o": [
+       "mass of object",
+       "speed",
+       "area",
+       "distance from pivot"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Pressure increases when force is applied over a",
+      "o": [
+       "smaller area",
+       "larger area",
+       "same area only",
+       "wider surface"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A sharp knife cuts easily because it exerts greater",
+      "o": [
+       "mass",
+       "pressure",
+       "weight",
+       "friction"
+      ],
+      "a": 1
+     },
+     {
+      "q": "On a distance-time graph, a horizontal line shows the object is",
+      "o": [
+       "accelerating",
+       "moving fast",
+       "stationary",
+       "returning"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Streamlining a car reduces",
+      "o": [
+       "gravity",
+       "mass",
+       "weight",
+       "air resistance"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Use F = ma to calculate force needed to accelerate a 5 kg trolley at 2 m/s².",
+     "Explain, using pressure, why snowshoes stop a person sinking in snow."
+    ]
+   },
+   {
+    "ch": "Light",
+    "mcqs": [
+     {
+      "q": "Total internal reflection occurs when light travels from glass to air at an angle greater than the",
+      "o": [
+       "angle of incidence only",
+       "right angle always",
+       "angle of refraction",
+       "critical angle"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Optical fibres work by",
+      "o": [
+       "total internal reflection",
+       "dispersion",
+       "absorption",
+       "diffraction"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A concave lens causes parallel rays to",
+      "o": [
+       "converge",
+       "diverge",
+       "reflect",
+       "stop"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Short-sightedness is corrected using a",
+      "o": [
+       "convex lens",
+       "plane mirror",
+       "concave lens",
+       "prism"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Long-sightedness is corrected using a",
+      "o": [
+       "concave lens",
+       "convex mirror",
+       "filter",
+       "convex lens"
+      ],
+      "a": 3
+     },
+     {
+      "q": "A red filter allows only ___ light to pass.",
+      "o": [
+       "red",
+       "white",
+       "green",
+       "blue"
+      ],
+      "a": 0
+     },
+     {
+      "q": "A green leaf appears green because it reflects green light and",
+      "o": [
+       "produces green light",
+       "absorbs other colours",
+       "reflects all colours",
+       "absorbs green"
+      ],
+      "a": 1
+     },
+     {
+      "q": "The image formed on retina is",
+      "o": [
+       "upright",
+       "enlarged always",
+       "inverted",
+       "virtual"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which mirror gives a wider field of view in vehicles?",
+      "o": [
+       "Concave mirror",
+       "Plane mirror",
+       "Parabolic mirror only",
+       "Convex mirror"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Dispersion occurs because different colours of light are refracted by",
+      "o": [
+       "different amounts",
+       "same amount",
+       "no amount",
+       "reflection only"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Explain how total internal reflection is used in optical fibres.",
+     "Compare concave and convex lenses and state one use of each."
+    ]
+   },
+   {
+    "ch": "Sound",
+    "mcqs": [
+     {
+      "q": "Wavelength is the distance between two consecutive",
+      "o": [
+       "compressions",
+       "amplitudes",
+       "frequencies",
+       "echoes"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Wave speed equals frequency multiplied by",
+      "o": [
+       "amplitude",
+       "wavelength",
+       "time",
+       "period only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A sound wave with frequency 500 Hz and wavelength 0.68 m has speed about",
+      "o": [
+       "500 m/s",
+       "0.00136 m/s",
+       "340 m/s",
+       "868 m/s"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Resonance occurs when an object vibrates at its",
+      "o": [
+       "maximum amplitude only",
+       "lowest pitch",
+       "zero frequency",
+       "natural frequency"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Noise pollution can damage hearing and cause",
+      "o": [
+       "stress and sleep disturbance",
+       "better concentration",
+       "stronger bones",
+       "improved vision"
+      ],
+      "a": 0
+     },
+     {
+      "q": "SONAR uses reflected ultrasound to measure",
+      "o": [
+       "temperature of water",
+       "depth of sea",
+       "salinity",
+       "speed of ships only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Bats navigate in darkness using",
+      "o": [
+       "infrared vision",
+       "magnetism",
+       "echolocation",
+       "smell only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Decibel scale measures",
+      "o": [
+       "pitch",
+       "frequency",
+       "wavelength",
+       "loudness level"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Sound waves are longitudinal because particles vibrate",
+      "o": [
+       "parallel to wave direction",
+       "perpendicular to wave direction",
+       "in circles",
+       "not at all"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Increasing amplitude of a sound wave makes it",
+      "o": [
+       "higher pitched",
+       "louder",
+       "faster",
+       "lower pitched"
+      ],
+      "a": 1
+     }
+    ],
+    "written": [
+     "Calculate speed of sound if frequency is 200 Hz and wavelength is 1.7 m.",
+     "Explain how echolocation helps bats catch insects."
+    ]
+   },
+   {
+    "ch": "Electricity",
+    "mcqs": [
+     {
+      "q": "Ohm's law states voltage equals current multiplied by",
+      "o": [
+       "charge",
+       "resistance",
+       "power",
+       "time"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A resistor of 4 Ω with current 2 A has voltage across it of",
+      "o": [
+       "2 V",
+       "6 V",
+       "8 V",
+       "0.5 V"
+      ],
+      "a": 2
+     },
+     {
+      "q": "In series circuit, current is ___ at all points.",
+      "o": [
+       "different",
+       "zero",
+       "doubled",
+       "the same"
+      ],
+      "a": 3
+     },
+     {
+      "q": "In parallel circuit, voltage across each branch is",
+      "o": [
+       "the same",
+       "shared equally always",
+       "zero",
+       "doubled"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Static electricity builds up when electrons are transferred by",
+      "o": [
+       "conduction only",
+       "friction",
+       "heating",
+       "magnetism"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Like charges ___ each other.",
+      "o": [
+       "attract",
+       "neutralise",
+       "repel",
+       "ignore"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A lightning conductor protects buildings by providing a safe path to",
+      "o": [
+       "roof",
+       "clouds",
+       "wires inside",
+       "earth"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Electrical power equals voltage multiplied by",
+      "o": [
+       "current",
+       "resistance",
+       "charge",
+       "time"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which device converts electrical energy to kinetic energy?",
+      "o": [
+       "Generator",
+       "Motor",
+       "Cell",
+       "Fuse"
+      ],
+      "a": 1
+     },
+     {
+      "q": "A generator converts kinetic energy into",
+      "o": [
+       "chemical energy",
+       "thermal only",
+       "electrical energy",
+       "light only"
+      ],
+      "a": 2
+     }
+    ],
+    "written": [
+     "Use Ohm's law to find current when voltage is 12 V and resistance is 6 Ω.",
+     "Explain why household appliances are connected in parallel."
+    ]
+   },
+   {
+    "ch": "Earth and Space",
+    "mcqs": [
+     {
+      "q": "Gravity between Earth and Moon causes mainly",
+      "o": [
+       "day and night",
+       "seasons",
+       "tides in oceans",
+       "eclipses"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A satellite in orbit is continuously",
+      "o": [
+       "moving away from Earth",
+       "stationary",
+       "accelerating upwards",
+       "falling towards Earth"
+      ],
+      "a": 3
+     },
+     {
+      "q": "The Moon's phases are caused by changing view of its",
+      "o": [
+       "sunlit half",
+       "shadow on Earth",
+       "dark side only",
+       "craters"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Which phase occurs when Moon is between Sun and Earth?",
+      "o": [
+       "Full moon",
+       "New moon",
+       "First quarter",
+       "Gibbous"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Stars produce light and heat by",
+      "o": [
+       "burning coal",
+       "reflection",
+       "nuclear fusion",
+       "chemical burning only"
+      ],
+      "a": 2
+     },
+     {
+      "q": "A galaxy is a huge collection of",
+      "o": [
+       "planets only",
+       "moons only",
+       "comets only",
+       "stars, gas and dust"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Earth's axis is tilted at about",
+      "o": [
+       "23.5 degrees",
+       "0 degrees",
+       "45 degrees",
+       "90 degrees"
+      ],
+      "a": 0
+     },
+     {
+      "q": "When northern hemisphere tilts towards Sun, it experiences",
+      "o": [
+       "winter",
+       "summer",
+       "spring everywhere",
+       "night only"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Comets develop a tail when they approach the",
+      "o": [
+       "Earth",
+       "Moon",
+       "Sun",
+       "Mars"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Light from Sun takes about ___ to reach Earth.",
+      "o": [
+       "1 second",
+       "1 hour",
+       "1 day",
+       "8 minutes"
+      ],
+      "a": 3
+     }
+    ],
+    "written": [
+     "Explain why Moon shows different phases during a month.",
+     "How does Earth's tilted axis cause seasons in northern and southern hemispheres?"
+    ]
+   },
+   {
+    "ch": "Environment",
+    "mcqs": [
+     {
+      "q": "Carbon dioxide is removed from atmosphere by",
+      "o": [
+       "respiration",
+       "burning fuels",
+       "decomposition only",
+       "photosynthesis"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Eutrophication in a lake is caused by excess",
+      "o": [
+       "fertilisers washing into water",
+       "oxygen",
+       "fish",
+       "sunlight only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Algal bloom in eutrophication leads to death of fish due to lack of",
+      "o": [
+       "food only",
+       "oxygen",
+       "light only",
+       "water"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Biodiversity means variety of",
+      "o": [
+       "rocks in soil",
+       "weather types",
+       "living species in an area",
+       "human jobs"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Which gas from refrigerators damaged ozone layer?",
+      "o": [
+       "Carbon dioxide",
+       "Methane",
+       "Oxygen",
+       "CFCs"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Methane is released into atmosphere mainly from",
+      "o": [
+       "livestock and decaying waste",
+       "photosynthesis",
+       "evaporation",
+       "volcanoes only"
+      ],
+      "a": 0
+     },
+     {
+      "q": "Sustainable development means meeting present needs without harming",
+      "o": [
+       "present economy only",
+       "future generations",
+       "wildlife only",
+       "technology"
+      ],
+      "a": 1
+     },
+     {
+      "q": "Acid rain damages buildings made of limestone by",
+      "o": [
+       "freezing them",
+       "heating them",
+       "reacting with calcium carbonate",
+       "colouring them"
+      ],
+      "a": 2
+     },
+     {
+      "q": "Indicator species help scientists judge",
+      "o": [
+       "age of rocks",
+       "height of trees",
+       "speed of river only",
+       "pollution level of water"
+      ],
+      "a": 3
+     },
+     {
+      "q": "Carbon footprint is total greenhouse gases caused by",
+      "o": [
+       "a person or activity",
+       "only factories",
+       "only cars",
+       "plants"
+      ],
+      "a": 0
+     }
+    ],
+    "written": [
+     "Describe the carbon cycle, naming processes that add and remove carbon dioxide.",
+     "Explain how fertiliser runoff causes eutrophication and fish death."
+    ]
+   }
+  ]
+ }
+}

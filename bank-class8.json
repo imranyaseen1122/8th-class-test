@@ -1,0 +1,2074 @@
+{
+  "8": {
+    "Maths": [
+      {
+        "ch": "Real Numbers",
+        "mcqs": [
+          {
+            "q": "Which of the following is an irrational number?",
+            "o": [
+              "-2/3",
+              "0.75",
+              "√7",
+              "√16"
+            ],
+            "a": 2
+          },
+          {
+            "q": "0.375 written as a fraction in simplest form is",
+            "o": [
+              "3/10",
+              "5/8",
+              "7/20",
+              "3/8"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The additive inverse of -7/9 is",
+            "o": [
+              "7/9",
+              "-7/9",
+              "0",
+              "9/7"
+            ],
+            "a": 0
+          },
+          {
+            "q": "|-12.5| =",
+            "o": [
+              "12.5",
+              "0",
+              "-12.5",
+              "25"
+            ],
+            "a": 0
+          },
+          {
+            "q": "-3/4 + 5/6 =",
+            "o": [
+              "19/12",
+              "2/10",
+              "-1/12",
+              "1/12"
+            ],
+            "a": 3
+          },
+          {
+            "q": "2.5 × (-0.4) =",
+            "o": [
+              "0.1",
+              "-1.0",
+              "1.0",
+              "-10"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Which number lies between 1/3 and 1/2?",
+            "o": [
+              "1/4",
+              "2/3",
+              "3/5",
+              "2/5"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The multiplicative inverse (reciprocal) of -5/8 is",
+            "o": [
+              "-5/8",
+              "5/8",
+              "8/5",
+              "-8/5"
+            ],
+            "a": 3
+          },
+          {
+            "q": "7 - (-4) =",
+            "o": [
+              "3",
+              "11",
+              "-11",
+              "-3"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The decimal expansion of 1/6 is",
+            "o": [
+              "terminating",
+              "non-terminating and repeating",
+              "finite with one digit",
+              "an integer"
+            ],
+            "a": 1
+          }
+        ],
+        "written": [
+          "Find three rational numbers between 2/5 and 3/5, showing your working.",
+          "Simplify (-3/4 + 5/8) ÷ (-1/2) with full steps."
+        ]
+      },
+      {
+        "ch": "Estimation and Approximation",
+        "mcqs": [
+          {
+            "q": "47,386 rounded to the nearest thousand is",
+            "o": [
+              "47,000",
+              "46,000",
+              "48,000",
+              "47,400"
+            ],
+            "a": 0
+          },
+          {
+            "q": "6.738 rounded to 2 decimal places is",
+            "o": [
+              "6.73",
+              "6.738",
+              "6.70",
+              "6.74"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The best estimate of 49 × 21 is",
+            "o": [
+              "1,500",
+              "10,000",
+              "500",
+              "1,000"
+            ],
+            "a": 3
+          },
+          {
+            "q": "0.0456 rounded to 2 significant figures is",
+            "o": [
+              "0.046",
+              "0.045",
+              "0.04",
+              "0.05"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The best estimate of 812 ÷ 19 is",
+            "o": [
+              "30",
+              "80",
+              "20",
+              "40"
+            ],
+            "a": 3
+          },
+          {
+            "q": "A length is 8.4 cm correct to 1 decimal place. Its upper bound is",
+            "o": [
+              "8.44 cm",
+              "8.35 cm",
+              "8.5 cm",
+              "8.45 cm"
+            ],
+            "a": 3
+          },
+          {
+            "q": "99,750 rounded to the nearest hundred is",
+            "o": [
+              "99,700",
+              "100,000",
+              "99,750",
+              "99,800"
+            ],
+            "a": 3
+          },
+          {
+            "q": "√50 is approximately",
+            "o": [
+              "25",
+              "7.1",
+              "8.1",
+              "6.1"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Estimating each number to the nearest whole number, 3.97 + 5.02 ≈",
+            "o": [
+              "10",
+              "9",
+              "8",
+              "8.99"
+            ],
+            "a": 1
+          },
+          {
+            "q": "2.449 rounded to 1 decimal place is",
+            "o": [
+              "2.45",
+              "2.0",
+              "2.5",
+              "2.4"
+            ],
+            "a": 3
+          }
+        ],
+        "written": [
+          "A shopper buys items costing Rs 498, Rs 1,205 and Rs 297. Estimate the total bill to the nearest hundred rupees and compare it with the exact total.",
+          "Round 5,847.362 to (a) the nearest hundred, (b) 2 decimal places, and (c) 3 significant figures."
+        ]
+      },
+      {
+        "ch": "Square Roots and Cube Roots",
+        "mcqs": [
+          {
+            "q": "√225 =",
+            "o": [
+              "13",
+              "225",
+              "15",
+              "25"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The cube root of 216 is",
+            "o": [
+              "8",
+              "4",
+              "6",
+              "36"
+            ],
+            "a": 2
+          },
+          {
+            "q": "13² =",
+            "o": [
+              "144",
+              "196",
+              "26",
+              "169"
+            ],
+            "a": 3
+          },
+          {
+            "q": "√(81/100) =",
+            "o": [
+              "3/10",
+              "9/10",
+              "9/100",
+              "81/10"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Which of these is a perfect cube?",
+            "o": [
+              "200",
+              "100",
+              "125",
+              "144"
+            ],
+            "a": 2
+          },
+          {
+            "q": "√144 + √25 =",
+            "o": [
+              "169",
+              "17",
+              "13",
+              "15"
+            ],
+            "a": 1
+          },
+          {
+            "q": "9³ =",
+            "o": [
+              "27",
+              "999",
+              "81",
+              "729"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The cube root of -64 is",
+            "o": [
+              "4",
+              "-8",
+              "-4",
+              "8"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The smallest natural number by which 72 must be multiplied to make it a perfect square is",
+            "o": [
+              "3",
+              "2",
+              "6",
+              "8"
+            ],
+            "a": 1
+          },
+          {
+            "q": "√2.25 =",
+            "o": [
+              "2.5",
+              "1.5",
+              "0.15",
+              "15"
+            ],
+            "a": 1
+          }
+        ],
+        "written": [
+          "Find √1764 by the prime factorisation method, showing all steps.",
+          "Find the cube root of 3375 by prime factorisation, showing all steps."
+        ]
+      },
+      {
+        "ch": "Sets",
+        "mcqs": [
+          {
+            "q": "If A = {2, 4, 6, 8} and B = {4, 6, 9}, then A ∩ B =",
+            "o": [
+              "{4, 6}",
+              "{2, 8}",
+              "{9}",
+              "{2, 4, 6, 8, 9}"
+            ],
+            "a": 0
+          },
+          {
+            "q": "If A = {2, 4, 6, 8} and B = {4, 6, 9}, then n(A ∪ B) =",
+            "o": [
+              "5",
+              "7",
+              "4",
+              "6"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The number of subsets of {a, b, c} is",
+            "o": [
+              "8",
+              "3",
+              "9",
+              "6"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Which of these is the empty set?",
+            "o": [
+              "{0}",
+              "{x : x is a prime number less than 10}",
+              "{x : x is even}",
+              "{x : x is a natural number less than 1}"
+            ],
+            "a": 3
+          },
+          {
+            "q": "If U = {1,2,3,4,5,6,7,8,9,10} and A = {2,4,6,8,10}, the complement of A is",
+            "o": [
+              "{1,3,5,7,9}",
+              "{0}",
+              "{2,4,6,8,10}",
+              "{1,2,3,4,5}"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Which pair of sets is disjoint?",
+            "o": [
+              "{a,b} and {b,c}",
+              "{5,6} and {6,7}",
+              "{1,3} and {2,4}",
+              "{1,2} and {2,3}"
+            ],
+            "a": 2
+          },
+          {
+            "q": "If n(A)=12, n(B)=9 and n(A∩B)=4, then n(A∪B) =",
+            "o": [
+              "25",
+              "13",
+              "17",
+              "21"
+            ],
+            "a": 2
+          },
+          {
+            "q": "Which statement is correct?",
+            "o": [
+              "5 ∉ {1,3,5}",
+              "{5} ∈ {1,3,5}",
+              "5 ∈ {1,3,5}",
+              "5 ⊂ {1,3,5}"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The set of multiples of 3 less than 13 is",
+            "o": [
+              "{3,6,9,12}",
+              "{3,6,9}",
+              "{0,3,6,9,12}",
+              "{3,6,9,12,15}"
+            ],
+            "a": 0
+          },
+          {
+            "q": "If A ⊆ B, n(A)=5 and n(B)=8, then n(B - A) =",
+            "o": [
+              "8",
+              "13",
+              "3",
+              "5"
+            ],
+            "a": 2
+          }
+        ],
+        "written": [
+          "In a class of 30 students, 18 play cricket, 14 play football and 8 play both. Draw a Venn diagram and find how many play neither game.",
+          "Write all the subsets of {1, 2, 3} and state how many there are."
+        ]
+      },
+      {
+        "ch": "Ratio, Rate and Proportion",
+        "mcqs": [
+          {
+            "q": "The ratio 15 : 25 in simplest form is",
+            "o": [
+              "3 : 5",
+              "5 : 3",
+              "1 : 2",
+              "15 : 25"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Rs 900 is divided in the ratio 2 : 3. The larger share is",
+            "o": [
+              "Rs 450",
+              "Rs 360",
+              "Rs 540",
+              "Rs 600"
+            ],
+            "a": 2
+          },
+          {
+            "q": "A car travels 240 km in 4 hours. Its average speed is",
+            "o": [
+              "60 km/h",
+              "40 km/h",
+              "80 km/h",
+              "960 km/h"
+            ],
+            "a": 0
+          },
+          {
+            "q": "If 5 pens cost Rs 350, then 8 pens cost",
+            "o": [
+              "Rs 400",
+              "Rs 480",
+              "Rs 700",
+              "Rs 560"
+            ],
+            "a": 3
+          },
+          {
+            "q": "If x/12 = 5/6, then x =",
+            "o": [
+              "12",
+              "10",
+              "15",
+              "6"
+            ],
+            "a": 1
+          },
+          {
+            "q": "On a map with scale 1 : 50,000, a distance of 3 cm represents",
+            "o": [
+              "15 km",
+              "1.5 km",
+              "150 m",
+              "150 km"
+            ],
+            "a": 1
+          },
+          {
+            "q": "In a class there are 12 boys and 18 girls. The percentage of girls is",
+            "o": [
+              "40%",
+              "75%",
+              "60%",
+              "50%"
+            ],
+            "a": 2
+          },
+          {
+            "q": "6 workers build a wall in 10 days. Working at the same rate, 3 workers will take",
+            "o": [
+              "15 days",
+              "10 days",
+              "5 days",
+              "20 days"
+            ],
+            "a": 3
+          },
+          {
+            "q": "72 km/h expressed in metres per second is",
+            "o": [
+              "72 m/s",
+              "25 m/s",
+              "12 m/s",
+              "20 m/s"
+            ],
+            "a": 3
+          },
+          {
+            "q": "If a : b = 3 : 4 and b : c = 2 : 5, then a : c =",
+            "o": [
+              "3 : 10",
+              "3 : 5",
+              "6 : 20",
+              "4 : 5"
+            ],
+            "a": 0
+          }
+        ],
+        "written": [
+          "Divide Rs 2,400 among Ali, Bilal and Hamza in the ratio 3 : 4 : 5. Find each share.",
+          "A train travels 450 km in 5 hours. Find its speed, and how far it travels in 8 hours at the same speed."
+        ]
+      },
+      {
+        "ch": "Percentage and Financial Arithmetic",
+        "mcqs": [
+          {
+            "q": "15% of 600 =",
+            "o": [
+              "90",
+              "150",
+              "75",
+              "60"
+            ],
+            "a": 0
+          },
+          {
+            "q": "250 increased by 20% becomes",
+            "o": [
+              "500",
+              "300",
+              "320",
+              "270"
+            ],
+            "a": 1
+          },
+          {
+            "q": "A jacket costing Rs 4,000 is sold at 25% discount. The price paid is",
+            "o": [
+              "Rs 3,500",
+              "Rs 1,000",
+              "Rs 2,500",
+              "Rs 3,000"
+            ],
+            "a": 3
+          },
+          {
+            "q": "An article bought for Rs 800 is sold for Rs 920. The profit percentage is",
+            "o": [
+              "20%",
+              "120%",
+              "12%",
+              "15%"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Simple interest on Rs 10,000 at 5% per year for 3 years is",
+            "o": [
+              "Rs 1,000",
+              "Rs 3,000",
+              "Rs 500",
+              "Rs 1,500"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Zakat at 2.5% on savings of Rs 80,000 is",
+            "o": [
+              "Rs 2,500",
+              "Rs 800",
+              "Rs 2,000",
+              "Rs 20,000"
+            ],
+            "a": 2
+          },
+          {
+            "q": "Sales tax of 16% on an item priced at Rs 500 is",
+            "o": [
+              "Rs 80",
+              "Rs 580",
+              "Rs 50",
+              "Rs 16"
+            ],
+            "a": 0
+          },
+          {
+            "q": "45 is what percentage of 180?",
+            "o": [
+              "20%",
+              "30%",
+              "45%",
+              "25%"
+            ],
+            "a": 3
+          },
+          {
+            "q": "A quantity decreases from 80 to 60. The percentage decrease is",
+            "o": [
+              "33%",
+              "25%",
+              "20%",
+              "40%"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Rs 5,000 invested at 10% compound interest per year amounts to, after 2 years,",
+            "o": [
+              "Rs 6,500",
+              "Rs 5,500",
+              "Rs 6,050",
+              "Rs 6,000"
+            ],
+            "a": 2
+          }
+        ],
+        "written": [
+          "A shopkeeper buys a bicycle for Rs 12,000 and sells it at a profit of 18%. Find the selling price.",
+          "Find the simple interest and total amount on Rs 25,000 borrowed at 8% per year for 4 years."
+        ]
+      },
+      {
+        "ch": "Number Sequence and Patterns",
+        "mcqs": [
+          {
+            "q": "Next term: 2, 6, 12, 20, 30, ___",
+            "o": [
+              "36",
+              "40",
+              "44",
+              "42"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Next term: 1, 4, 9, 16, 25, ___",
+            "o": [
+              "49",
+              "32",
+              "30",
+              "36"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Next term: 80, 40, 20, 10, ___",
+            "o": [
+              "0",
+              "8",
+              "2",
+              "5"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The nth term of 5, 8, 11, 14, ... is",
+            "o": [
+              "3n + 5",
+              "5n",
+              "2n + 3",
+              "3n + 2"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The 10th term of the sequence with first term 7 and common difference 4 is",
+            "o": [
+              "43",
+              "40",
+              "47",
+              "70"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Next term: 3, 5, 8, 13, ___ (each term is the sum of the two before it)",
+            "o": [
+              "20",
+              "26",
+              "21",
+              "18"
+            ],
+            "a": 2
+          },
+          {
+            "q": "Missing term: 4, 9, ___, 25, 36",
+            "o": [
+              "12",
+              "16",
+              "20",
+              "14"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Next term: 3, 12, 48, 192, ___",
+            "o": [
+              "384",
+              "576",
+              "960",
+              "768"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The 10th odd number (1, 3, 5, ...) is",
+            "o": [
+              "21",
+              "19",
+              "20",
+              "17"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Next term: 100, 91, 83, 76, ___",
+            "o": [
+              "71",
+              "68",
+              "69",
+              "70"
+            ],
+            "a": 3
+          }
+        ],
+        "written": [
+          "For the sequence 4, 9, 14, 19, ... find the nth term and the 20th term.",
+          "Draw the next figure in a pattern of dots with 1, 3, 6, 10 dots and state how many dots the 6th figure will have, explaining the pattern."
+        ]
+      },
+      {
+        "ch": "Expansion and Factorization",
+        "mcqs": [
+          {
+            "q": "(x + 3)(x + 5) =",
+            "o": [
+              "x² + 8x + 8",
+              "x² + 15x + 8",
+              "x² + 2x + 15",
+              "x² + 8x + 15"
+            ],
+            "a": 3
+          },
+          {
+            "q": "(x - 4)² =",
+            "o": [
+              "x² - 4x + 16",
+              "x² - 8x + 16",
+              "x² - 16",
+              "x² + 8x + 16"
+            ],
+            "a": 1
+          },
+          {
+            "q": "x² - 49 factorised is",
+            "o": [
+              "(x - 7)²",
+              "(x - 7)(x + 7)",
+              "x(x - 49)",
+              "(x - 49)(x + 1)"
+            ],
+            "a": 1
+          },
+          {
+            "q": "6x + 9 factorised is",
+            "o": [
+              "3(2x + 3)",
+              "3(2x + 9)",
+              "6(x + 9)",
+              "2(3x + 9)"
+            ],
+            "a": 0
+          },
+          {
+            "q": "3x(2x - 5) =",
+            "o": [
+              "5x² - 15x",
+              "6x² - 15x",
+              "6x - 15",
+              "6x² - 5x"
+            ],
+            "a": 1
+          },
+          {
+            "q": "(x + 6)(x - 2) =",
+            "o": [
+              "x² - 4x - 12",
+              "x² + 4x + 12",
+              "x² + 4x - 12",
+              "x² + 8x - 12"
+            ],
+            "a": 2
+          },
+          {
+            "q": "x² + 7x + 12 factorised is",
+            "o": [
+              "(x - 3)(x - 4)",
+              "(x + 2)(x + 6)",
+              "(x + 3)(x + 4)",
+              "(x + 1)(x + 12)"
+            ],
+            "a": 2
+          },
+          {
+            "q": "(2x + 1)(x + 3) =",
+            "o": [
+              "2x² + 7x + 1",
+              "2x² + 3x + 3",
+              "2x² + 7x + 3",
+              "x² + 7x + 3"
+            ],
+            "a": 2
+          },
+          {
+            "q": "x² - 5x + 6 factorised is",
+            "o": [
+              "(x + 2)(x + 3)",
+              "(x - 1)(x - 6)",
+              "(x - 2)(x - 3)",
+              "(x - 5)(x + 1)"
+            ],
+            "a": 2
+          },
+          {
+            "q": "(3x - 2)² =",
+            "o": [
+              "6x² - 12x + 4",
+              "9x² + 12x + 4",
+              "9x² - 12x + 4",
+              "9x² - 4"
+            ],
+            "a": 2
+          }
+        ],
+        "written": [
+          "Factorise completely: (a) x² + 9x + 20  (b) 4x² - 25.",
+          "Expand and simplify (x + 4)(x - 1) + 3x, showing each step."
+        ]
+      },
+      {
+        "ch": "Linear Equations and Inequalities",
+        "mcqs": [
+          {
+            "q": "If 3x - 5 = 16, then x =",
+            "o": [
+              "5",
+              "7",
+              "11",
+              "6"
+            ],
+            "a": 1
+          },
+          {
+            "q": "If 2(x + 4) = 18, then x =",
+            "o": [
+              "5",
+              "4",
+              "7",
+              "9"
+            ],
+            "a": 0
+          },
+          {
+            "q": "If x/4 + 3 = 8, then x =",
+            "o": [
+              "20",
+              "5",
+              "44",
+              "12"
+            ],
+            "a": 0
+          },
+          {
+            "q": "5x - 2 > 13 gives",
+            "o": [
+              "x > 11/5",
+              "x < 3",
+              "x > 3",
+              "x > 15"
+            ],
+            "a": 2
+          },
+          {
+            "q": "-2x ≤ 10 gives",
+            "o": [
+              "x ≥ -5",
+              "x ≤ -5",
+              "x ≤ 5",
+              "x ≥ 5"
+            ],
+            "a": 0
+          },
+          {
+            "q": "If 4x + 3 = 2x + 11, then x =",
+            "o": [
+              "4",
+              "7",
+              "3",
+              "14"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Which value of x satisfies 2x - 1 < 7?",
+            "o": [
+              "4",
+              "6",
+              "3",
+              "5"
+            ],
+            "a": 2
+          },
+          {
+            "q": "A number doubled and then increased by 6 gives 20. The number is",
+            "o": [
+              "13",
+              "6",
+              "7",
+              "14"
+            ],
+            "a": 2
+          },
+          {
+            "q": "If (x - 3)/2 = 5, then x =",
+            "o": [
+              "7",
+              "10",
+              "16",
+              "13"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The smallest integer satisfying x ≥ -2 is",
+            "o": [
+              "-1",
+              "-2",
+              "0",
+              "-3"
+            ],
+            "a": 1
+          }
+        ],
+        "written": [
+          "Solve 5(x - 2) = 3x + 14 and check your answer by substitution.",
+          "Solve the inequality 3x + 4 ≤ 19 and show the solution on a number line."
+        ]
+      },
+      {
+        "ch": "Mensuration",
+        "mcqs": [
+          {
+            "q": "The area of a rectangle 12 cm by 7 cm is",
+            "o": [
+              "96 cm²",
+              "19 cm²",
+              "38 cm²",
+              "84 cm²"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The area of a triangle with base 10 cm and height 6 cm is",
+            "o": [
+              "32 cm²",
+              "60 cm²",
+              "30 cm²",
+              "16 cm²"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The circumference of a circle of radius 7 cm (use π = 22/7) is",
+            "o": [
+              "154 cm",
+              "14 cm",
+              "44 cm",
+              "22 cm"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The area of a circle of radius 7 cm (use π = 22/7) is",
+            "o": [
+              "308 cm²",
+              "77 cm²",
+              "154 cm²",
+              "44 cm²"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The volume of a cube of side 5 cm is",
+            "o": [
+              "150 cm³",
+              "125 cm³",
+              "75 cm³",
+              "25 cm³"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The volume of a cuboid 6 cm × 4 cm × 3 cm is",
+            "o": [
+              "72 cm³",
+              "108 cm³",
+              "13 cm³",
+              "36 cm³"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The area of a trapezium with parallel sides 8 cm and 12 cm and height 5 cm is",
+            "o": [
+              "40 cm²",
+              "100 cm²",
+              "50 cm²",
+              "60 cm²"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The area of a parallelogram with base 9 cm and height 4 cm is",
+            "o": [
+              "13 cm²",
+              "36 cm²",
+              "72 cm²",
+              "26 cm²"
+            ],
+            "a": 1
+          },
+          {
+            "q": "A square has perimeter 36 cm. Each side is",
+            "o": [
+              "18 cm",
+              "9 cm",
+              "12 cm",
+              "6 cm"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The volume of a cylinder of radius 7 cm and height 10 cm (use π = 22/7) is",
+            "o": [
+              "770 cm³",
+              "440 cm³",
+              "1,540 cm³",
+              "3,080 cm³"
+            ],
+            "a": 2
+          }
+        ],
+        "written": [
+          "A rectangular garden is 25 m long and 16 m wide. Find its perimeter and area, and the cost of fencing it at Rs 150 per metre.",
+          "Find the total surface area and volume of a cube of side 8 cm."
+        ]
+      },
+      {
+        "ch": "Geometry",
+        "mcqs": [
+          {
+            "q": "Two angles of a triangle are 55° and 65°. The third angle is",
+            "o": [
+              "60°",
+              "70°",
+              "120°",
+              "50°"
+            ],
+            "a": 0
+          },
+          {
+            "q": "An exterior angle of a triangle equals the sum of the two opposite interior angles. If those are 40° and 70°, the exterior angle is",
+            "o": [
+              "110°",
+              "70°",
+              "140°",
+              "90°"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Two parallel lines are cut by a transversal. If one corresponding angle is 115°, the other is",
+            "o": [
+              "115°",
+              "90°",
+              "65°",
+              "180°"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The supplement of 73° is",
+            "o": [
+              "17°",
+              "97°",
+              "117°",
+              "107°"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The complement of 38° is",
+            "o": [
+              "52°",
+              "42°",
+              "142°",
+              "62°"
+            ],
+            "a": 0
+          },
+          {
+            "q": "An isosceles triangle has vertex angle 40°. Each base angle is",
+            "o": [
+              "40°",
+              "70°",
+              "60°",
+              "80°"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Three angles of a quadrilateral are 90°, 85° and 95°. The fourth angle is",
+            "o": [
+              "80°",
+              "90°",
+              "100°",
+              "110°"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Each interior angle of a regular pentagon is",
+            "o": [
+              "120°",
+              "72°",
+              "90°",
+              "108°"
+            ],
+            "a": 3
+          },
+          {
+            "q": "A right-angled triangle has legs 6 cm and 8 cm. Its hypotenuse is",
+            "o": [
+              "10 cm",
+              "12 cm",
+              "14 cm",
+              "48 cm"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Vertically opposite angles are equal. If one is 125°, the angle opposite it is",
+            "o": [
+              "55°",
+              "235°",
+              "90°",
+              "125°"
+            ],
+            "a": 3
+          }
+        ],
+        "written": [
+          "In a triangle, the angles are in the ratio 2 : 3 : 4. Find each angle.",
+          "Two parallel lines are cut by a transversal making an angle of 68°. Find the corresponding, alternate and co-interior angles, giving reasons."
+        ]
+      },
+      {
+        "ch": "Practical Geometry",
+        "mcqs": [
+          {
+            "q": "Which set of lengths can form a triangle?",
+            "o": [
+              "5 cm, 6 cm, 10 cm",
+              "1 cm, 2 cm, 3 cm",
+              "2 cm, 3 cm, 6 cm",
+              "4 cm, 4 cm, 9 cm"
+            ],
+            "a": 0
+          },
+          {
+            "q": "An angle of 80° is bisected. Each part measures",
+            "o": [
+              "80°",
+              "20°",
+              "60°",
+              "40°"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Every point on the perpendicular bisector of a line segment is",
+            "o": [
+              "equidistant from the two ends",
+              "on the segment",
+              "closer to one end",
+              "at the midpoint"
+            ],
+            "a": 0
+          },
+          {
+            "q": "In a parallelogram, opposite sides are",
+            "o": [
+              "equal and parallel",
+              "perpendicular",
+              "curved",
+              "always unequal"
+            ],
+            "a": 0
+          },
+          {
+            "q": "A pentagon has how many diagonals?",
+            "o": [
+              "10",
+              "5",
+              "2",
+              "3"
+            ],
+            "a": 1
+          },
+          {
+            "q": "To construct a 60° angle with compasses, we use the fact that the sides of an equilateral triangle meet at",
+            "o": [
+              "30°",
+              "45°",
+              "60°",
+              "90°"
+            ],
+            "a": 2
+          },
+          {
+            "q": "A line segment 14 cm long is bisected. Each part is",
+            "o": [
+              "10 cm",
+              "28 cm",
+              "4 cm",
+              "7 cm"
+            ],
+            "a": 3
+          },
+          {
+            "q": "To construct a quadrilateral uniquely, the number of independent measurements generally needed is",
+            "o": [
+              "4",
+              "3",
+              "5",
+              "6"
+            ],
+            "a": 2
+          },
+          {
+            "q": "On a scale drawing 1 cm represents 2 m. A wall drawn 5 cm long is really",
+            "o": [
+              "7 m",
+              "10 m",
+              "2.5 m",
+              "20 m"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The instrument used to measure an angle is a",
+            "o": [
+              "ruler",
+              "compass",
+              "set square only",
+              "protractor"
+            ],
+            "a": 3
+          }
+        ],
+        "written": [
+          "Construct triangle ABC with AB = 6 cm, BC = 7 cm and CA = 8 cm. Write the steps of construction.",
+          "Construct a parallelogram PQRS with PQ = 7 cm, QR = 5 cm and angle P = 60°. Write the steps of construction."
+        ]
+      },
+      {
+        "ch": "Information Handling",
+        "mcqs": [
+          {
+            "q": "The mean of 4, 6, 8, 10 and 12 is",
+            "o": [
+              "10",
+              "6",
+              "8",
+              "40"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The median of 3, 7, 5, 9, 11 is",
+            "o": [
+              "35",
+              "7",
+              "9",
+              "5"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The mode of 2, 3, 3, 5, 3, 7 is",
+            "o": [
+              "5",
+              "3",
+              "2",
+              "7"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The range of 4, 9, 15, 18 is",
+            "o": [
+              "4",
+              "18",
+              "14",
+              "9"
+            ],
+            "a": 2
+          },
+          {
+            "q": "In a pie chart, 25% of the data is shown by an angle of",
+            "o": [
+              "90°",
+              "180°",
+              "45°",
+              "25°"
+            ],
+            "a": 0
+          },
+          {
+            "q": "A frequency table shows: Red 6, Blue 9, Green 5. The total frequency is",
+            "o": [
+              "20",
+              "15",
+              "30",
+              "9"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The mean of x, 10 and 14 is 12. Then x =",
+            "o": [
+              "36",
+              "12",
+              "14",
+              "10"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The class width of the class 10-20 in a histogram is",
+            "o": [
+              "15",
+              "20",
+              "10",
+              "5"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The median of 2, 4, 6, 8 is",
+            "o": [
+              "6",
+              "4",
+              "5",
+              "20"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The sum of 5 numbers is 45. Their mean is",
+            "o": [
+              "5",
+              "9",
+              "225",
+              "40"
+            ],
+            "a": 1
+          }
+        ],
+        "written": [
+          "Marks of 10 students are: 5, 7, 7, 8, 9, 7, 10, 6, 8, 3. Find the mean, median and mode.",
+          "A survey of favourite fruits gave: Mango 12, Banana 8, Apple 10, Orange 6. Draw a bar graph and state the most popular fruit."
+        ]
+      },
+      {
+        "ch": "Probability",
+        "mcqs": [
+          {
+            "q": "A fair die is rolled. The probability of getting an even number is",
+            "o": [
+              "1/3",
+              "2/3",
+              "1/2",
+              "1/6"
+            ],
+            "a": 2
+          },
+          {
+            "q": "A fair die is rolled. The probability of getting a number greater than 4 is",
+            "o": [
+              "1/2",
+              "5/6",
+              "1/3",
+              "1/6"
+            ],
+            "a": 2
+          },
+          {
+            "q": "A bag has 3 red and 5 blue balls. The probability of picking a red ball is",
+            "o": [
+              "3/8",
+              "5/8",
+              "3/5",
+              "1/3"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The probability of picking an ace from a pack of 52 cards is",
+            "o": [
+              "1/4",
+              "1/13",
+              "1/52",
+              "4/13"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The probability of a certain event is",
+            "o": [
+              "1",
+              "1/2",
+              "100",
+              "0"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The probability of an impossible event is",
+            "o": [
+              "1/2",
+              "0",
+              "-1",
+              "1"
+            ],
+            "a": 1
+          },
+          {
+            "q": "A spinner has 8 equal sectors, 2 of them green. The probability of green is",
+            "o": [
+              "2/3",
+              "1/4",
+              "1/2",
+              "1/8"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Two fair coins are tossed. The probability of two heads is",
+            "o": [
+              "1/4",
+              "1/3",
+              "1",
+              "1/2"
+            ],
+            "a": 0
+          },
+          {
+            "q": "A bag has 4 red and 6 black balls. The probability of NOT picking red is",
+            "o": [
+              "3/5",
+              "2/5",
+              "4/6",
+              "1/6"
+            ],
+            "a": 0
+          },
+          {
+            "q": "A letter is chosen at random from the word MATHEMATICS. The probability it is a vowel is",
+            "o": [
+              "3/11",
+              "4/11",
+              "5/11",
+              "4/7"
+            ],
+            "a": 1
+          }
+        ],
+        "written": [
+          "A bag contains 5 white, 3 black and 2 green balls. One ball is picked at random. Find the probability it is (a) black, (b) not white.",
+          "A fair die is rolled 60 times. How many times would you expect to get a 6? Explain your answer."
+        ]
+      }
+    ],
+    "Science": [
+      {
+        "ch": "Human Digestive System",
+        "mcqs": [
+          {
+            "q": "The acid present in gastric juice in the stomach is",
+            "o": [
+              "hydrochloric acid",
+              "sulphuric acid",
+              "citric acid",
+              "acetic acid"
+            ],
+            "a": 0
+          },
+          {
+            "q": "The enzyme pepsin in the stomach begins the digestion of",
+            "o": [
+              "fats",
+              "starch",
+              "vitamins",
+              "proteins"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Bile juice is stored in the",
+            "o": [
+              "pancreas",
+              "spleen",
+              "gall bladder",
+              "kidney"
+            ],
+            "a": 2
+          },
+          {
+            "q": "Most of the water from undigested food is absorbed in the",
+            "o": [
+              "stomach",
+              "oesophagus",
+              "mouth",
+              "large intestine"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "ch": "Human Nervous System",
+        "mcqs": [
+          {
+            "q": "Thinking, memory and reasoning are controlled mainly by the",
+            "o": [
+              "cerebrum",
+              "medulla",
+              "spinal cord",
+              "cerebellum"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Sensory neurons carry messages",
+            "o": [
+              "only inside muscles",
+              "from sense organs to the brain and spinal cord",
+              "from the brain to muscles",
+              "from bones to skin"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The small gap between two neurons where a message passes is called a",
+            "o": [
+              "villus",
+              "alveolus",
+              "synapse",
+              "nephron"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The light-sensitive layer at the back of the eye is the",
+            "o": [
+              "cornea",
+              "lens",
+              "retina",
+              "iris"
+            ],
+            "a": 2
+          }
+        ]
+      },
+      {
+        "ch": "Variations, Heredity & Cell Division",
+        "mcqs": [
+          {
+            "q": "The number of chromosomes in a normal human body cell is",
+            "o": [
+              "92",
+              "23",
+              "46",
+              "44"
+            ],
+            "a": 2
+          },
+          {
+            "q": "A sudden change in a gene that can cause variation is called a",
+            "o": [
+              "mutation",
+              "adaptation only",
+              "fermentation",
+              "reflex"
+            ],
+            "a": 0
+          },
+          {
+            "q": "After meiosis, each human gamete (sperm or egg) contains",
+            "o": [
+              "46 chromosomes",
+              "no chromosomes",
+              "23 chromosomes",
+              "92 chromosomes"
+            ],
+            "a": 2
+          },
+          {
+            "q": "A trait that appears in offspring even when only one copy of its gene is present is called",
+            "o": [
+              "dominant",
+              "acquired",
+              "learned",
+              "recessive"
+            ],
+            "a": 0
+          }
+        ]
+      },
+      {
+        "ch": "Biotechnology",
+        "mcqs": [
+          {
+            "q": "The antibiotic penicillin is obtained from a",
+            "o": [
+              "fungus",
+              "virus",
+              "bacterium",
+              "plant root"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Choosing parents with desired traits to breed better animals or plants is called",
+            "o": [
+              "selective breeding",
+              "cloning",
+              "fermentation",
+              "vaccination"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Dolly, the first mammal cloned from an adult cell, was a",
+            "o": [
+              "goat",
+              "sheep",
+              "horse",
+              "cow"
+            ],
+            "a": 1
+          },
+          {
+            "q": "A vaccine protects the body by",
+            "o": [
+              "training the immune system to recognise a germ",
+              "lowering body temperature",
+              "replacing blood",
+              "killing all bacteria directly"
+            ],
+            "a": 0
+          }
+        ]
+      },
+      {
+        "ch": "Periodic Table",
+        "mcqs": [
+          {
+            "q": "The atomic number of an element is equal to the number of",
+            "o": [
+              "isotopes",
+              "shells",
+              "neutrons",
+              "protons"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Elements in Group 1, such as sodium and potassium, are called",
+            "o": [
+              "alkali metals",
+              "halogens",
+              "transition metals",
+              "noble gases"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Noble gases such as helium and neon are",
+            "o": [
+              "metals",
+              "unreactive",
+              "very reactive",
+              "always liquids"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The chemical symbol of iron is",
+            "o": [
+              "Ir",
+              "In",
+              "I",
+              "Fe"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "ch": "Chemical Reactions",
+        "mcqs": [
+          {
+            "q": "In a balanced chemical equation, the total mass of reactants is",
+            "o": [
+              "less than the products",
+              "always zero",
+              "equal to the mass of products",
+              "more than the products"
+            ],
+            "a": 2
+          },
+          {
+            "q": "Bubbles of gas forming when two substances are mixed is a sign of",
+            "o": [
+              "a chemical reaction",
+              "only melting",
+              "evaporation only",
+              "dissolving salt always"
+            ],
+            "a": 0
+          },
+          {
+            "q": "A reaction in which one compound breaks down into simpler substances is called",
+            "o": [
+              "neutralisation",
+              "decomposition",
+              "combustion only",
+              "synthesis"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Magnesium burning in oxygen forms",
+            "o": [
+              "magnesium hydroxide",
+              "magnesium carbonate",
+              "magnesium chloride",
+              "magnesium oxide"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "ch": "Acids, Bases and Salts",
+        "mcqs": [
+          {
+            "q": "Bases turn red litmus paper",
+            "o": [
+              "red",
+              "blue",
+              "colourless",
+              "yellow"
+            ],
+            "a": 1
+          },
+          {
+            "q": "An antacid tablet relieves acidity by",
+            "o": [
+              "cooling the stomach",
+              "neutralising excess stomach acid",
+              "adding more acid",
+              "killing bacteria"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Common table salt is chemically",
+            "o": [
+              "potassium chloride",
+              "calcium sulphate",
+              "sodium carbonate",
+              "sodium chloride"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Lemon juice tastes sour because it contains",
+            "o": [
+              "hydrochloric acid",
+              "acetic acid only",
+              "citric acid",
+              "sodium hydroxide"
+            ],
+            "a": 2
+          }
+        ]
+      },
+      {
+        "ch": "Force and Pressure",
+        "mcqs": [
+          {
+            "q": "A sharp knife cuts easily because its small edge area produces",
+            "o": [
+              "less friction only",
+              "greater pressure",
+              "less pressure",
+              "no force"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Atmospheric pressure is measured with a",
+            "o": [
+              "barometer",
+              "thermometer",
+              "ammeter",
+              "speedometer"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Density of an object is calculated as",
+            "o": [
+              "mass + volume",
+              "mass ÷ volume",
+              "volume ÷ mass",
+              "mass × volume"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The upward force exerted by a liquid on a floating object is called",
+            "o": [
+              "pressure only",
+              "gravity",
+              "upthrust",
+              "friction"
+            ],
+            "a": 2
+          }
+        ]
+      },
+      {
+        "ch": "Light and Sound",
+        "mcqs": [
+          {
+            "q": "When light reflects from a mirror, the angle of incidence is",
+            "o": [
+              "always 90°",
+              "greater than the angle of reflection",
+              "always 0°",
+              "equal to the angle of reflection"
+            ],
+            "a": 3
+          },
+          {
+            "q": "A convex lens",
+            "o": [
+              "blocks all light",
+              "brings light rays together",
+              "spreads light rays apart",
+              "acts as a mirror"
+            ],
+            "a": 1
+          },
+          {
+            "q": "The loudness of a sound depends mainly on its",
+            "o": [
+              "speed",
+              "frequency",
+              "amplitude",
+              "pitch"
+            ],
+            "a": 2
+          },
+          {
+            "q": "An echo is produced by the",
+            "o": [
+              "dispersion of light",
+              "reflection of sound",
+              "absorption of sound",
+              "refraction of sound"
+            ],
+            "a": 1
+          }
+        ]
+      },
+      {
+        "ch": "Electricity and Magnetism",
+        "mcqs": [
+          {
+            "q": "In a series circuit, the current is",
+            "o": [
+              "zero",
+              "the same through every component",
+              "different in each bulb",
+              "only in the battery"
+            ],
+            "a": 1
+          },
+          {
+            "q": "Using Ohm's law, the current through a 4 ohm resistor connected to 12 V is",
+            "o": [
+              "3 A",
+              "48 A",
+              "0.33 A",
+              "16 A"
+            ],
+            "a": 0
+          },
+          {
+            "q": "An electromagnet can be made stronger by",
+            "o": [
+              "removing the iron core",
+              "using a wooden core",
+              "using fewer turns of wire",
+              "increasing the current"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Which of these is an electrical insulator?",
+            "o": [
+              "copper",
+              "iron",
+              "aluminium",
+              "rubber"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "ch": "Technology in Everyday Life",
+        "mcqs": [
+          {
+            "q": "A ramp is an example of which simple machine?",
+            "o": [
+              "lever",
+              "wheel and axle",
+              "inclined plane",
+              "pulley"
+            ],
+            "a": 2
+          },
+          {
+            "q": "Gears in a bicycle are used to change",
+            "o": [
+              "tyre pressure",
+              "the mass of the rider",
+              "the colour of the chain",
+              "speed and direction of rotation"
+            ],
+            "a": 3
+          },
+          {
+            "q": "Which of these is a renewable source of energy?",
+            "o": [
+              "natural gas",
+              "coal",
+              "wind",
+              "petrol"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The sharp edge of an axe works as a",
+            "o": [
+              "pulley",
+              "lever",
+              "screw",
+              "wedge"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "ch": "Our Universe",
+        "mcqs": [
+          {
+            "q": "Our solar system is part of the galaxy called the",
+            "o": [
+              "Triangulum",
+              "Andromeda",
+              "Orion",
+              "Milky Way"
+            ],
+            "a": 3
+          },
+          {
+            "q": "The Sun is a",
+            "o": [
+              "moon",
+              "comet",
+              "star",
+              "planet"
+            ],
+            "a": 2
+          },
+          {
+            "q": "The phases of the Moon are caused by",
+            "o": [
+              "the Moon changing shape",
+              "the Moon revolving around Earth and reflecting sunlight",
+              "clouds covering the Moon",
+              "Earth's shadow every night"
+            ],
+            "a": 1
+          },
+          {
+            "q": "A light-year is a unit of",
+            "o": [
+              "distance",
+              "brightness",
+              "speed",
+              "time"
+            ],
+            "a": 0
+          }
+        ]
+      }
+    ]
+  }
+}
