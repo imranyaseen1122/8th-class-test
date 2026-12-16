@@ -39,7 +39,7 @@
 <section id="records" class="card hide"></section>
 </main>
 <script>
-let DATA={},subject='',current=null,selClass='8',lang='en',paperLangSel=localStorage.getItem('paperLang')||'en',langExplicit=false,weeklyMode=false,selWeek=null;
+let DATA={},subject='',current=null,selClass='8',lang='en',paperLangSel=localStorage.getItem('paperLang')||'en',langExplicit=false,weeklyMode=false,selWeek=null,WEEKLY=[],weeklyEntry=null;
 const el=id=>document.getElementById(id);
 const UI={
 en:{title:'📝 Class 5 to 10 Online Test',sub:'Classes 5 to 10 — All Subjects, Separate Test for Each Class (Class 8: Science, Maths, Urdu, English) | All Chapters | Weekly Chapter-wise Test Every Thursday',langLabel:'Choose Language',langNote:'Give the test in English or Urdu. Only the English subject paper is always in English.',chooseClass:'Choose Class',chooseSubject:'Choose Subject',record:'📊 My Record',friend:'Send this link to a friend — they can enter their own name and take their own test. Records are saved on this phone/browser.',name:'Student Name',school:'School Name',roll:'Roll Number',cls:'Class',chapter:'Chapter',start:'▶ Start Paper',back:'Back',enterDetails:'Enter Your Details First',chapters:'chapters',alert:'Please enter name, school name and roll number',sheet:'TEST SHEET',marks:'Marks',mcqWritten:'MCQ + written',writtenQ:'Written Questions',writeHere:'Tap here and write your answer...',submit:'✔ Submit Paper',result:'Result',correct:'✔ Correct',wrong:'✘ Wrong',question:'Question',correctAnswer:'Correct Answer',home:'🏠 Home',viewRecord:'📊 View Record',testRecord:'📊 Test Record',noTest:'No test taken yet.',subject:'Subject',date:'Date',status:'Status',late:'Late',onTime:'On time / Practice',paperIn:'Paper language: English',paperInUr:'Paper language: Urdu',englishAlways:'English subject paper is always in English.',next:'Next',chooseSubjectFirst:'Please choose a subject first',navHome:'Home',navDetails:'Details',navPaper:'Paper',navResult:'Result',navRecord:'Record',yourAnswer:'Your Answer',skipped:'— Skipped / Not Answered',notAnswered:'Not answered',writtenAnswers:'Your Written Answers',obtained:'Marks Obtained',outOf:'out of',blank:'(blank)'},
@@ -107,23 +107,20 @@ function fmtDate(d){return d.toLocaleDateString(lang==='ur'?'ur-PK':'en-GB',{day
 function seedRand(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619)}return function(){h=Math.imul(h^h>>>15,2246822507);h^=h>>>13;return ((h>>>0)/4294967296)}}
 function shuffled(arr,rnd){let a=arr.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function weeklyChapterIdx(cls,subj,wi){let n=DATA[cls][subj].length;return ((wi*3+ +cls)%n+n)%n}
-function renderWeekly(){let w=el('weekly');if(!w||!DATA[selClass])return;let cur=weekIndex();if(selWeek===null||selWeek>cur)selWeek=cur;
-let opts='';for(let i=cur;i>=Math.max(0,cur-7);i--){opts+=`<option value="${i}"${i===selWeek?' selected':''}>${lang==='ur'?'ہفتہ':'Week'} ${i+1}: ${fmtDate(weekStart(i))}${i===cur?(lang==='ur'?' (اس ہفتے کا نیا ٹیسٹ)':' (this week - NEW)'):''}</option>`}
-w.innerHTML=`<div class="weekly"><p class="big">🗓️ ${lang==='ur'?'ہفتہ وار نیا ٹیسٹ':'Weekly NEW Test'} — ${lang==='ur'?'جماعت':'Class'} ${selClass}</p>
-<p>${lang==='ur'?'ہر ہفتے ہر کلاس کا ٹیسٹ نیا ہوگا۔ رہا ہوا ٹیسٹ اگلے دن بھی دے سکتے ہو، پچھلے ہفتے بھی نیچے سے چن سکتے ہو۔':'Every week every class gets a NEW test. Missed it? Take it next day - pick a previous week below.'}</p>
-<label class="big">${lang==='ur'?'ہفتہ چنیں':'Choose week'}</label><select id="weekSel" onchange="selWeek=+this.value;renderWeekly()">${opts}</select>
-<p class="big">${lang==='ur'?'مضمون چن کر ہفتہ وار ٹیسٹ شروع کریں':'Pick subject to start weekly test'}:</p>
-${Object.keys(DATA[selClass]).map(x=>`<button onclick="chooseWeekly('${x}')">${subjName(x)} — ${chName(DATA[selClass][x][weeklyChapterIdx(selClass,x,selWeek)].ch)}</button>`).join('')}</div>`}
-function chooseWeekly(s){weeklyMode=true;choose(s)}
-
+function renderWeekly(){let w=el('weekly');if(!w||!DATA[selClass])return;
+let list=WEEKLY.filter(x=>String(x.cls)===String(selClass)).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+w.innerHTML=`<div class="weekly"><p class="big">🗓️ Weekly Test — Class ${selClass}</p>
+<p>Weekly test is prepared by Admin himself. A missed weekly test stays here — you can take it any day, late, until Admin deletes it.</p>
+${list.length?list.map(x=>`<button onclick="chooseWeeklyEntry(${x.id})">🗓️ ${x.title} — ${subjName(x.subject)}: ${chName(x.chapterName)} (${x.date})</button>`).join(''):'<p class="big">No weekly test published yet. Admin will prepare and publish it here.</p>'}</div>`}
+function chooseWeeklyEntry(id){let x=WEEKLY.find(y=>y.id===id);if(!x)return;weeklyEntry=x;weeklyMode=true;choose(x.subject)}
 function renderClasses(){let cs=Object.keys(DATA).sort((a,b)=>a-b);
 el('classes').className='classgrid';
 el('classes').innerHTML=cs.map(c=>`<button class="alt${c===selClass?' sel':''}" aria-pressed="${c===selClass}" onclick="setClass('${c}')">${lang==='ur'?'جماعت':'Class'} ${c}</button>`).join('');
 el('chooseSubject').textContent=t('chooseSubject')+' — '+(lang==='ur'?'جماعت':'Class')+' '+selClass;
-el('subjects').innerHTML=Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join('');renderWeekly()}
-fetch('data.json?v=20261217i',{cache:'no-store'}).then(r=>r.json()).then(async d=>{DATA=d;
+el('subjects').innerHTML=Object.keys(DATA[selClass]).map(s=>`<button onclick="weeklyMode=false;weeklyEntry=null;choose('${s}')">${subjName(s)} (${DATA[selClass][s].length} ${t('chapters')})</button>`).join('');renderWeekly()}
+fetch('data.json?v=20261217j',{cache:'no-store'}).then(r=>r.json()).then(async d=>{DATA=d;
 try{let j=await (await fetch('https://ronaq-deals.vercel.app/api/test-questions')).json();
-Object.keys(j.overrides||{}).forEach(k=>{let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
+Object.keys(j.overrides||{}).forEach(k=>{if(k==='weekly_list'){WEEKLY=(j.overrides[k]&&j.overrides[k].list)||[];return}let[a,b,c]=k.split('|');if(DATA[a]&&DATA[a][b]&&DATA[a][b][+c])DATA[a][b][+c]=j.overrides[k]})}catch(e){}
 applyLang()});
 function setClass(c){selClass=c;renderClasses()}
 function hideAll(){['home','form','paper','result','records'].forEach(i=>el(i).classList.add('hide'));el('langBar').classList.add('hide')}
@@ -143,7 +140,7 @@ function fillForm(resetChapter){let prev=el('chapterSel').value;
 el('formTitle').textContent=subjName(subject)+' — '+t('enterDetails');
 el('paperLangNote').textContent=(paperLang()==='ur'?t('paperInUr'):t('paperIn'))+(subject==='English'?' '+t('englishAlways'):'');
 el('cls').innerHTML=`<option>${selClass}th</option>`;
-if(weeklyMode){let wi=selWeek===null?weekIndex():selWeek,ci=weeklyChapterIdx(selClass,subject,wi);el('chapterSel').innerHTML=`<option value="${ci}">🗓️ ${lang==='ur'?'ہفتہ وار ٹیسٹ':'Weekly Test'} ${lang==='ur'?'ہفتہ':'Week'} ${wi+1} (${fmtDate(weekStart(wi))}) — ${t('chapter')} ${ci+1}: ${chName(DATA[selClass][subject][ci].ch)}</option>`}else{el('chapterSel').innerHTML=DATA[selClass][subject].map((c,i)=>`<option value="${i}">${t('chapter')} ${i+1}: ${chName(c.ch)}</option>`).join('')}
+if(weeklyMode&&weeklyEntry){let ci=weeklyEntry.chapterIdx;el('chapterSel').innerHTML=`<option value="${ci}">🗓️ Weekly Test: ${weeklyEntry.title} (${weeklyEntry.date}) — ${t('chapter')} ${ci+1}: ${chName(DATA[selClass][subject][ci].ch)}</option>`}else{el('chapterSel').innerHTML=DATA[selClass][subject].map((c,i)=>`<option value="${i}">${t('chapter')} ${i+1}: ${chName(c.ch)}</option>`).join('')}
 if(!resetChapter&&prev)el('chapterSel').value=prev}
 
 // Real paper patterns checked online 2026-12-17:
@@ -193,7 +190,7 @@ function expandChapterMcqs(base,need,rnd){
  let round=2;while(out.length<need&&round<6){for(let f of forms){for(let m of src){if(out.length>=need)break;let v=f(m);add(variant(m,'Set '+round+': '+v[0],v[1]?'سیٹ '+round+': '+v[1]:null))}if(out.length>=need)break}round++}
  return shuffled(out,rnd).slice(0,need)}
 function buildFullPaper(base){let pat=patternFor(selClass,subject);
- let rnd=seedRand('paper'+selClass+subject+base.ch+(weeklyMode?('w'+(selWeek||0)):''));
+ let rnd=seedRand('paper'+selClass+subject+base.ch+(weeklyMode&&weeklyEntry?('w'+weeklyEntry.id):''));
  let mcqs=shuffled(base.mcqs.slice(),rnd);
  if(weeklyMode)mcqs=mcqs.map(m=>{let idx=shuffled(m.o.map((_,j)=>j),rnd);return{q:m.q,o:idx.map(j=>m.o[j]),a:idx.indexOf(m.a),qu:m.qu,ou:m.ou}});
  let short=(base.written||[]).slice(0,2);
@@ -204,7 +201,7 @@ function startPaper(){if(!el('studentName').value.trim()||!el('schoolName').valu
 localStorage.setItem('student',JSON.stringify({name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value}));
 let base=DATA[selClass][subject][+el('chapterSel').value];
 current=buildFullPaper(base);
-if(weeklyMode){let wi=selWeek===null?weekIndex():selWeek;current.ch=base.ch+' — '+(lang==='ur'?'ہفتہ وار ٹیسٹ ہفتہ ':'Weekly Test Week ')+(wi+1)+' ('+fmtDate(weekStart(wi))+')';current._week=wi}
+if(weeklyMode&&weeklyEntry){current.ch=base.ch+' — Weekly Test: '+weeklyEntry.title+' ('+weeklyEntry.date+')';current._weekDate=weeklyEntry.date}
 current._submitted=false;showPaper();renderPaper(false);window.scrollTo(0,0)}
 function renderPaper(preserve){let ch=current,pl=paperLang(),p=el('paper'),T=k=>UI[pl][k],pat=ch._pat||patternFor(selClass,subject);
 let sel={},wr={};if(preserve){ch.mcqs.forEach((m,i)=>{let s=document.querySelector(`input[name=q${i}]:checked`);if(s)sel[i]=s.value});ch.written.forEach((w,i)=>{if(el('w'+i))wr[i]=el('w'+i).value})}
@@ -234,7 +231,7 @@ let details=current.mcqs.map((m,i)=>{let sel=document.querySelector(`input[name=
 let cls=chosen<0?'skip':(ok?'ok':'bad'),badge=chosen<0?T('skipped'):(ok?T('correct'):T('wrong'));
 return `<div class="detail ${cls}"><p class="badge">Q${i+1}. ${badge}</p><p class="big">${trQ(m.q,m)}</p><p><b>${T('yourAnswer')}:</b> ${chosen<0?T('notAnswered'):'ABCD'[chosen]+'. '+trO(m.o[chosen],m,chosen)}</p>${ok?'':`<p><b>${T('correctAnswer')}:</b> ${'ABCD'[m.a]}. ${trO(m.o[m.a],m,m.a)}</p>`}</div>`}).join('');
 let writtenAns=current.written.map((w,i)=>{let v=el('w'+i)?el('w'+i).value.trim():'';return `<div class="detail"><p class="big">W${i+1}. ${trWritten(w)}</p><p><b>${T('yourAnswer')}:</b> ${v?v.replace(/</g,'&lt;'):T('blank')}</p></div>`}).join('');
-let now=new Date();let late=(weeklyMode&&current._week!==undefined&&current._week<weekIndex())?t('late'):t('onTime');
+let now=new Date();let late=(weeklyMode&&current._weekDate&&current._weekDate<now.toISOString().slice(0,10))?t('late'):t('onTime');
 let rec={cls:selClass,name:el('studentName').value,school:el('schoolName').value,roll:el('rollNo').value,subject,chapter:current.ch,score,total:current.mcqs.length,date:now.toLocaleString(),status:late,lang:pl,written:current.written.map((w,i)=>el('w'+i)?el('w'+i).value:'')};
 let all=JSON.parse(localStorage.getItem('records')||'[]');all.push(rec);localStorage.setItem('records',JSON.stringify(all));try{let acc=JSON.parse(localStorage.getItem('account')||'null');fetch(API+'/api/test-record',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({student_id:acc?acc.id:null,name:rec.name,class:rec.cls,subject:rec.subject,chapter:rec.chapter,score:rec.score,total:rec.total,status:rec.status})})}catch(e){}
 hideAll();let r=el('result');r.classList.remove('hide');r.dir='ltr';
