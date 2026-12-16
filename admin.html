@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Online Test Admin</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}.note{font-weight:700;color:#14532d}</style></head>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:5;background:#7f1d1d;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}nav button{background:#fff;color:#7f1d1d;padding:10px 12px;font-size:15px;margin:0}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}</style></head>
 <body><header><h1>🔐 Online Test Admin</h1><p>Full control — students, records, weekly test, reminders</p></header>
 <main>
 <section class="card" id="loginCard"><h2>Admin Login</h2>
@@ -9,19 +9,36 @@
 <label>Admin Password<input id="aPass" type="password"></label>
 <button onclick="adminLogin()">Login / First Setup</button><p id="aMsg" class="note"></p></section>
 
-<section class="card hide" id="dash">
+<div class="hide" id="dash">
+<nav id="adminNav">
+<button data-p="dashboard" onclick="showPage('dashboard')">🏠 Dashboard</button>
+<button data-p="studentsPage" onclick="showPage('studentsPage')">👥 Students</button>
+<button data-p="testMaker" onclick="showPage('testMaker')">🧪 Test Maker</button>
+<button data-p="weeklyPage" onclick="showPage('weeklyPage')">🗓️ Weekly Test</button>
+<button data-p="recordsPage" onclick="showPage('recordsPage')">📊 Records</button>
+<button data-p="messagesPage" onclick="showPage('messagesPage')">✉️ Messages</button>
+<button data-p="settingsPage" onclick="showPage('settingsPage')">⚙️ Settings</button>
+</nav>
+<section class="card page" id="dashboard"><h2>🏠 Dashboard</h2>
+<div class="grid">
+<div class="tile" onclick="showPage('studentsPage')">👥 Students<br><span id="cStudents">-</span></div>
+<div class="tile" onclick="showPage('recordsPage')">📊 Records<br><span id="cRecords">-</span></div>
+<div class="tile" onclick="showPage('weeklyPage')">🗓️ Weekly Tests<br><span id="cWeekly">-</span></div>
+<div class="tile" onclick="showPage('testMaker')">🧪 Test Maker</div>
+<div class="tile" onclick="showPage('messagesPage')">✉️ Messages</div>
+<div class="tile" onclick="showPage('settingsPage')">⚙️ Settings</div>
+</div><p>Tap a box to open that page. Only one page opens at a time.</p></section>
+<section class="card page" id="weeklyPage">
 <h2>🗓️ Weekly Test Maker — Admin Prepares Weekly Test Himself</h2>
 <p><b>Chapter-wise tests are already prepared on the site. The weekly test is prepared by you (Admin) here — nothing auto-changes it.</b></p>
-<p>How: 1) Below in Create / Prepare Test choose Class, Subject, Chapter. 2) Write/edit the questions. 3) Write Weekly Test Title and Date. 4) Press <b>Publish Weekly Test</b>. It will appear on the site for that class.</p>
+<p>How: 1) In Test Maker page choose Class, Subject, Chapter. 2) Write/edit the questions. 3) Write Weekly Test Title and Date. 4) Press <b>Publish Weekly Test</b>. It will appear on the site for that class.</p>
 <p><b>Missed weekly test stays on the site</b> — students can take it any day, late, <b>until you (Admin) delete it</b> from the list below. Only Admin can delete it.</p>
 <label>Weekly Test Title<input id="weeklyTitle" placeholder="e.g. Weekly Test 1"></label>
 <label>Weekly Test Date<input id="weeklyDate" type="date"></label>
 <h3>Published Weekly Tests (stay until Admin deletes)</h3>
 <div id="weeklyList">Loading...</div>
-<label>Questions / Chapters control note<input id="qNote" placeholder="Chapter questions are chapter-only on site"></label>
-<button onclick="saveSetting('questions_note',document.getElementById('qNote').value)">Save</button>
-<p id="sMsg" class="note"></p>
-<h2>🧪 Create / Prepare Test (Every Class)</h2>
+</section>
+<section class="card page" id="testMaker"><h2>🧪 Create / Prepare Test (Every Class)</h2>
 <label>Class<select id="qClass" onchange="qSubjects()"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
 <label>Subject<select id="qSubject" onchange="qChapters()"></select></label>
 <label>Chapter<select id="qChapter" onchange="qLoad()"></select></label>
@@ -31,25 +48,34 @@
 <button onclick="qPublish()">✔ Publish Test</button>
 <button class="alt" onclick="qWeekly()">🗓️ Publish Weekly Test</button>
 <p id="qMsg" class="note"></p>
-<h2>Send Message (Email + Phone/WhatsApp)</h2>
+</section>
+<section class="card page" id="messagesPage"><h2>Send Message (Email + Phone/WhatsApp)</h2>
 <label>Message<input id="msgText" value="Your weekly test is ready. Open: https://imranyaseen1122.github.io/online-test-2027-28/"></label>
 <label>Send to Class<select id="msgClass"><option value="all">All Classes</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
 <button onclick="emailAll()">✉ Email All / Class</button>
 <button class="alt" onclick="waAll()">💬 WhatsApp Links All / Class</button>
 <div id="waLinks"></div>
+<h2>Reminder List (Email + Phone)</h2><div id="reminders"></div>
 <p>Email button opens your email app with all addresses. WhatsApp gives one link per student — tap each to send. Automatic SMS is paid, so it is not used.</p>
-<h2>Add / Edit Student</h2>
+</section>
+<section class="card page" id="studentsPage"><h2>Add / Edit Student</h2>
 <input type="hidden" id="sId">
 <label>Name<input id="sName"></label><label>Class<select id="sClass"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
 <label>School<input id="sSchool"></label><label>Roll<input id="sRoll"></label>
 <label>Email<input id="sEmail" type="email"></label><label>Phone / WhatsApp<input id="sPhone"></label>
 <label>Password (only for new student)<input id="sPass" type="password"></label>
-<button onclick="saveStudent()">Save Student</button>
+<button onclick="saveStudent()">Save Student</button><p id="sMsg" class="note"></p>
 <h2>All Student Accounts</h2><div id="students"></div>
-<h2>Test Records / Results</h2><div id="records"></div>
-<h2>Reminder List (Email + Phone)</h2><div id="reminders"></div>
-<button class="alt" onclick="loadData()">↻ Refresh</button>
 </section>
+<section class="card page" id="recordsPage"><h2>Test Records / Results</h2><div id="records"></div></section>
+<section class="card page" id="settingsPage"><h2>⚙️ Settings</h2>
+<button class="alt" onclick="loadData()">↻ Refresh Data</button>
+<button class="del" onclick="adminLogout()">Logout</button>
+<label>Questions / Chapters control note<input id="qNote" placeholder="Chapter questions are chapter-only on site"></label>
+<button onclick="saveSetting('questions_note',document.getElementById('qNote').value)">Save</button>
+<p id="setMsg" class="note"></p>
+</section>
+</div>
 </main>
 <script>
 const API='https://ronaq-deals.vercel.app';let TOKEN=sessionStorage.getItem('testAdmin')||'';
@@ -62,7 +88,9 @@ async function adminLogin(){
  else el('aMsg').textContent=j.error||'Login failed.';
  }catch(e){el('aMsg').textContent='Login failed. Check internet.'}
 }
-function showDash(){el('loginCard').classList.add('hide');el('dash').classList.remove('hide');loadData()}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#adminNav button').forEach(b=>b.classList.toggle('on',b.dataset.p===id));showPage('studentsPage')}
+function adminLogout(){TOKEN='';sessionStorage.removeItem('testAdmin');location.reload()}
+function showDash(){el('loginCard').classList.add('hide');el('dash').classList.remove('hide');showPage('dashboard');loadData()}
 async function loadData(){
  let r=await fetch(API+'/api/test-admin/data',{headers:{'X-Test-Admin':TOKEN}});let j=await r.json();
  if(!r.ok){el('sMsg').textContent=j.error||'Load failed';return}
@@ -70,7 +98,7 @@ async function loadData(){
   j.students.map(s=>`<tr><td>${s.name}</td><td>${s.class}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td><td><button class="alt" onclick='editStudent(${JSON.stringify(s)})'>Edit</button><button class="del" onclick="delStudent(${s.id})">Delete</button></td></tr>`).join('')+'</table>':'No students yet.';
  el('records').innerHTML=j.records.length?'<table><tr><th>Name</th><th>Class</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th></th></tr>'+
   j.records.map(x=>`<tr><td>${x.name||''}</td><td>${x.class||''}</td><td>${x.subject||''}</td><td>${x.chapter||''}</td><td>${x.score}/${x.total}</td><td>${new Date(x.created_at).toLocaleString()}</td><td><button class="del" onclick="delRecord(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'No records yet.';
- window.STUDENTS=j.students;let rem=j.students.map(s=>({name:s.name,phone:s.phone,message:'Class '+s.class+' | '+s.email})).concat(j.reminders||[]);
+ window.STUDENTS=j.students;el('cStudents').textContent=j.students.length;el('cRecords').textContent=j.records.length;let rem=j.students.map(s=>({name:s.name,phone:s.phone,message:'Class '+s.class+' | '+s.email})).concat(j.reminders||[]);
  el('reminders').innerHTML=rem.length?'<table><tr><th>Name</th><th>Phone</th><th>Email / Class</th><th>WhatsApp</th></tr>'+
   rem.map(x=>`<tr><td>${x.name}</td><td>${x.phone}</td><td>${x.message}</td><td><a target="_blank" href="https://wa.me/${String(x.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(document.getElementById('msgText').value)}">WhatsApp</a></td></tr>`).join('')+'</table>':'No reminders yet.';
  (j.settings||[]).forEach(s=>{if(s.key==='weekly_note')el('weeklyNote').value=s.value;if(s.key==='questions_note')el('qNote').value=s.value});
@@ -85,7 +113,7 @@ async function delStudent(id){if(!confirm('Delete this student?'))return;await f
 async function delRecord(id){if(!confirm('Delete this record?'))return;await fetch(API+'/api/test-admin/record/'+id,{method:'DELETE',headers:{'X-Test-Admin':TOKEN}});loadData()}
 async function saveSetting(key,value){
  let r=await fetch(API+'/api/test-admin/setting',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:key,value:value})});
- el('sMsg').textContent=r.ok?'✔ Saved.':'Save failed';
+ el('setMsg').textContent=r.ok?'✔ Saved.':'Save failed';
 }
 
 function msgStudents(){let c=el('msgClass').value;return (window.STUDENTS||[]).filter(s=>c==='all'||String(s.class)===c)}
@@ -98,8 +126,7 @@ function waAll(){let list=msgStudents();
 let QDATA=null,QOVR={};
 async function qInit(){
  try{QDATA=await (await fetch('data.json')).json()}catch(e){}
- try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[]}catch(e){}renderWeeklyList();
- qSubjects();
+ try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[]}catch(e){}renderWeeklyList();qSubjects();
 }
 function qSubjects(){if(!QDATA)return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
 function qChapters(){let cls=el('qClass').value,s=el('qSubject').value;el('qChapter').innerHTML=QDATA[cls][s].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');qLoad()}
@@ -127,7 +154,7 @@ async function qPublish(){
  if(r.ok)QOVR[qKey()]=c;
 }
 let WEEKLY=[];
-function renderWeeklyList(){let d=el('weeklyList');if(!d)return;
+function renderWeeklyList(){let d=el('weeklyList');if(el('cWeekly'))el('cWeekly').textContent=WEEKLY.length;if(!d)return;
  d.innerHTML=WEEKLY.length?'<table><tr><th>Title</th><th>Class</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+
  WEEKLY.slice().sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(x=>`<tr><td>${x.title}</td><td>${x.cls}</td><td>${x.subject}</td><td>${x.chapterName}</td><td>${x.date}</td><td><button class="del" onclick="delWeekly(${x.id})">Delete Weekly Test</button></td></tr>`).join('')+'</table>'
  :'No weekly test published yet. Prepare one below and press Publish Weekly Test.'}
@@ -140,7 +167,7 @@ async function delWeekly(id){if(!confirm('Delete this weekly test? Students will
  renderWeeklyList()}
 async function qWeekly(){
  let title=el('weeklyTitle').value.trim(),date=el('weeklyDate').value;
- if(!title||!date){el('qMsg').textContent='Write Weekly Test Title and Date first (top section).';window.scrollTo(0,0);return}
+ if(!title||!date){el('qMsg').textContent='Write Weekly Test Title and Date first (Weekly Test page).';showPage('weeklyPage');return}
  await qPublish();
  let cls=el('qClass').value,subj=el('qSubject').value,ci=+el('qChapter').value;
  WEEKLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,title:title,date:date});
