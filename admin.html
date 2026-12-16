@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Online Test Admin</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:5;background:#7f1d1d;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}nav button{background:#fff;color:#7f1d1d;padding:10px 12px;font-size:15px;margin:0}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}</style></head>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:5;background:#7f1d1d;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}nav button{background:#fff;color:#7f1d1d;padding:10px 12px;font-size:15px;margin:0}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}</style></head>
 <body><header><h1>🔐 Online Test Admin</h1><p>Full control — students, records, weekly test, reminders</p></header>
 <main>
 <section class="card" id="loginCard"><h2>Admin Login</h2>
@@ -38,16 +38,57 @@
 <h3>Published Weekly Tests (stay until Admin deletes)</h3>
 <div id="weeklyList">Loading...</div>
 </section>
-<section class="card page" id="testMaker"><h2>🧪 Create / Prepare Test (Every Class)</h2>
-<label>Class<select id="qClass" onchange="qSubjects()"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
-<label>Subject<select id="qSubject" onchange="qChapters()"></select></label>
-<label>Chapter<select id="qChapter" onchange="qLoad()"></select></label>
-<div id="qList"></div>
-<button onclick="qAdd()">➕ Add Question</button>
-<label>Written Questions (one per line)<textarea id="qWritten" rows="4" style="width:100%;padding:12px;font-size:16px;border:1px solid #999;border-radius:9px;box-sizing:border-box"></textarea></label>
-<button onclick="qPublish()">✔ Publish Test</button>
-<button class="alt" onclick="qWeekly()">🗓️ Publish Weekly Test</button>
-<p id="qMsg" class="note"></p>
+<section class="card page" id="testMaker"><h2>🧪 Test Maker — Make Test Step by Step</h2>
+<p><b>Follow the steps in order: 1 → 2 → 3 → 4 → 5 → 6 → 7, then Preview and Publish.</b> One test is for one class, one subject, one chapter.</p>
+
+<div class="step"><h3>Step 1: Choose Class</h3>
+<select id="qClass" onchange="qSubjects()"><option value="5">Class 5</option><option value="6">Class 6</option><option value="7">Class 7</option><option value="8" selected>Class 8</option><option value="9">Class 9</option><option value="10">Class 10</option></select></div>
+
+<div class="step"><h3>Step 2: Choose Subject (Book)</h3>
+<select id="qSubject" onchange="qChapters()"></select></div>
+
+<div class="step"><h3>Step 3: Choose Chapter</h3>
+<select id="qChapter" onchange="qLoad()"></select>
+<p>Questions must be from this chapter only.</p></div>
+
+<div class="step"><h3>Step 4: Write Question</h3>
+<textarea id="nq" rows="2" placeholder="Example: Which acid is in vinegar?"></textarea>
+
+<h3>Step 5: Write 4 Options (A, B, C, D)</h3>
+<div class="optrow"><b>A</b><input type="text" id="no0" placeholder="Example: Acetic acid"><label><input type="radio" name="ncorrect" value="0"> ✔ Correct</label></div>
+<div class="optrow"><b>B</b><input type="text" id="no1" placeholder="Example: Hydrochloric acid"><label><input type="radio" name="ncorrect" value="1"> ✔ Correct</label></div>
+<div class="optrow"><b>C</b><input type="text" id="no2" placeholder="Example: Sulphuric acid"><label><input type="radio" name="ncorrect" value="2"> ✔ Correct</label></div>
+<div class="optrow"><b>D</b><input type="text" id="no3" placeholder="Example: Nitric acid"><label><input type="radio" name="ncorrect" value="3"> ✔ Correct</label></div>
+
+<h3>Step 6: Tick ✔ Correct Answer</h3>
+<p>Tick the circle next to the correct option above. Only one correct answer.</p>
+
+<h3>Step 7: Add Question</h3>
+<button class="bigbtn" id="qAddBtn" onclick="qAddFromForm()">➕ Add This Question</button>
+<button class="alt hide" id="qCancelBtn" onclick="qCancelEdit()">✖ Cancel Edit</button>
+<p id="nMsg" class="note"></p>
+<p>Then write the next question. Repeat Step 4 to Step 7 for every question.</p></div>
+
+<div class="step"><h3>Your Questions</h3>
+<p class="count" id="qCount">Questions: 0</p>
+<div id="qList"></div></div>
+
+<div class="step"><h3>Step 8: Written Questions</h3>
+<p>Write one written question in one line.</p>
+<textarea id="qWritten" rows="4" placeholder="Example: Write two uses of acids.&#10;Example: What is a base? Write with example."></textarea></div>
+
+<div class="step"><h3>Step 9: Preview Paper</h3>
+<p>See the paper first. Check every question is correct.</p>
+<button class="alt bigbtn" onclick="qPreview()">👀 Preview Paper</button>
+<div id="qPreview"></div></div>
+
+<div class="step"><h3>Step 10: Publish</h3>
+<button class="bigbtn" onclick="qPublish()">✔ Publish Test (Chapter Test)</button>
+<p><b>For Weekly Test:</b> write title and date, then publish weekly.</p>
+<label>Weekly Test Title<input id="weeklyTitle2" placeholder="Example: Weekly Test 1"></label>
+<label>Weekly Test Date<input id="weeklyDate2" type="date"></label>
+<button class="alt bigbtn" onclick="qWeekly()">🗓️ Publish Weekly Test</button>
+<p id="qMsg" class="note"></p></div>
 </section>
 <section class="card page" id="messagesPage"><h2>Send Message (Email + Phone/WhatsApp)</h2>
 <label>Message<input id="msgText" value="Your weekly test is ready. Open: https://imranyaseen1122.github.io/online-test-2027-28/"></label>
@@ -88,7 +129,7 @@ async function adminLogin(){
  else el('aMsg').textContent=j.error||'Login failed.';
  }catch(e){el('aMsg').textContent='Login failed. Check internet.'}
 }
-function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#adminNav button').forEach(b=>b.classList.toggle('on',b.dataset.p===id));showPage('studentsPage')}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#adminNav button').forEach(b=>b.classList.toggle('on',b.dataset.p===id))}
 function adminLogout(){TOKEN='';sessionStorage.removeItem('testAdmin');location.reload()}
 function showDash(){el('loginCard').classList.add('hide');el('dash').classList.remove('hide');showPage('dashboard');loadData()}
 async function loadData(){
@@ -101,7 +142,7 @@ async function loadData(){
  window.STUDENTS=j.students;el('cStudents').textContent=j.students.length;el('cRecords').textContent=j.records.length;let rem=j.students.map(s=>({name:s.name,phone:s.phone,message:'Class '+s.class+' | '+s.email})).concat(j.reminders||[]);
  el('reminders').innerHTML=rem.length?'<table><tr><th>Name</th><th>Phone</th><th>Email / Class</th><th>WhatsApp</th></tr>'+
   rem.map(x=>`<tr><td>${x.name}</td><td>${x.phone}</td><td>${x.message}</td><td><a target="_blank" href="https://wa.me/${String(x.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(document.getElementById('msgText').value)}">WhatsApp</a></td></tr>`).join('')+'</table>':'No reminders yet.';
- (j.settings||[]).forEach(s=>{if(s.key==='weekly_note')el('weeklyNote').value=s.value;if(s.key==='questions_note')el('qNote').value=s.value});
+ (j.settings||[]).forEach(s=>{if(s.key==='weekly_note'&&el('weeklyNote'))el('weeklyNote').value=s.value;if(s.key==='questions_note')el('qNote').value=s.value});
 }
 function editStudent(s){el('sId').value=s.id;el('sName').value=s.name;el('sClass').value=s.class;el('sSchool').value=s.school;el('sRoll').value=s.roll;el('sEmail').value=s.email;el('sPhone').value=s.phone;window.scrollTo(0,0)}
 async function saveStudent(){
@@ -128,31 +169,54 @@ async function qInit(){
  try{QDATA=await (await fetch('data.json')).json()}catch(e){}
  try{let j=await (await fetch(API+'/api/test-questions')).json();QOVR=j.overrides||{};WEEKLY=(QOVR.weekly_list&&QOVR.weekly_list.list)||[]}catch(e){}renderWeeklyList();qSubjects();
 }
-function qSubjects(){if(!QDATA)return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
-function qChapters(){let cls=el('qClass').value,s=el('qSubject').value;el('qChapter').innerHTML=QDATA[cls][s].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');qLoad()}
+function qSubjects(){if(!QDATA||!QDATA[el('qClass').value])return;el('qSubject').innerHTML=Object.keys(QDATA[el('qClass').value]).map(s=>`<option>${s}</option>`).join('');qChapters()}
+function qChapters(){if(!QDATA||!QDATA[el('qClass').value]||!QDATA[el('qClass').value][el('qSubject').value])return;let cls=el('qClass').value,s=el('qSubject').value;el('qChapter').innerHTML=QDATA[cls][s].map((c,i)=>`<option value="${i}">${c.ch}</option>`).join('');qLoad()}
 function qKey(){return el('qClass').value+'|'+el('qSubject').value+'|'+el('qChapter').value}
 function qCurrent(){let cls=el('qClass').value,s=el('qSubject').value,i=+el('qChapter').value;
  return QOVR[qKey()]||JSON.parse(JSON.stringify(QDATA[cls][s][i]))}
-function qLoad(){let c=qCurrent();
- el('qList').innerHTML=c.mcqs.map((m,i)=>`<div class="card"><b>Q${i+1}</b>
- <input id="qq${i}" value="${String(m.q).replace(/"/g,'&quot;')}">
- ${m.o.map((o,j)=>`<label>Option ${'ABCD'[j]}<input id="qo${i}_${j}" value="${String(o).replace(/"/g,'&quot;')}"></label>`).join('')}
- <label>Correct Answer<select id="qa${i}">${[0,1,2,3].map(j=>`<option value="${j}"${m.a===j?' selected':''}>${'ABCD'[j]}</option>`).join('')}</select></label>
- <button class="del" onclick="qDelete(${i})">Delete Question</button></div>`).join('');
+let QEDIT=-1;
+function esc(x){return String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function qLoad(){let c=qCurrent();QEDIT=-1;
+ el('qCount').textContent='Questions: '+c.mcqs.length+'  |  Class '+el('qClass').value+'  |  '+el('qSubject').value+'  |  '+c.ch;
+ el('qList').innerHTML=c.mcqs.length?c.mcqs.map((m,i)=>`<div class="qcard"><b>Q${i+1}. ${esc(m.q)}</b><br>`+
+  m.o.map((o,j)=>`${'ABCD'[j]}. ${esc(o)}${m.a===j?' ✔':''}`).join('<br>')+
+  `<br><button class="alt" onclick="qEdit(${i})">✏️ Edit</button><button class="del" onclick="qDelete(${i})">🗑 Delete</button></div>`).join('')
+  :'<p>No question yet. Write first question in Step 4.</p>';
  el('qWritten').value=(c.written||[]).join('\n');
+ el('qPreview').innerHTML='';
 }
-function qCollect(){let c=qCurrent();let mcqs=[];
- for(let i=0;el('qq'+i);i++){mcqs.push({q:el('qq'+i).value,o:[0,1,2,3].map(j=>el('qo'+i+'_'+j).value),a:+el('qa'+i).value})}
- return{ch:c.ch,mcqs:mcqs,written:el('qWritten').value.split('\n').map(x=>x.trim()).filter(Boolean)}}
-function qAdd(){let c=qCollect();c.mcqs.push({q:'New question?',o:['','','',''],a:0});QOVR[qKey()]=c;qLoad()}
-function qDelete(i){let c=qCollect();c.mcqs.splice(i,1);QOVR[qKey()]=c;qLoad()}
-async function qPublish(){
+function qClearForm(){el('nq').value='';[0,1,2,3].forEach(j=>el('no'+j).value='');
+ document.querySelectorAll('input[name=ncorrect]').forEach(r=>r.checked=false);
+ QEDIT=-1;el('qAddBtn').textContent='➕ Add This Question';el('qCancelBtn').classList.add('hide')}
+function qCancelEdit(){qClearForm();el('nMsg').textContent='Edit cancelled.'}
+function qAddFromForm(){
+ let q=el('nq').value.trim(),o=[0,1,2,3].map(j=>el('no'+j).value.trim());
+ let tick=document.querySelector('input[name=ncorrect]:checked');
+ if(!q){el('nMsg').textContent='Step 4: Write the question first.';el('nq').focus();return}
+ if(o.some(x=>!x)){el('nMsg').textContent='Step 5: Write all 4 options A, B, C, D.';return}
+ if(!tick){el('nMsg').textContent='Step 6: Tick ✔ the correct answer.';return}
  let c=qCollect();
- if(!c.mcqs.length||c.mcqs.some(m=>!m.q.trim()||m.o.some(o=>!o.trim()))){el('qMsg').textContent='Fill every question and all 4 options.';return}
- let r=await fetch(API+'/api/test-admin/questions',{method:'POST',headers:{'Content-Type':'application/json','X-Test-Admin':TOKEN},body:JSON.stringify({key:qKey(),value:c})});
- el('qMsg').textContent=r.ok?'✔ Test published. Students will see these questions.':'Publish failed.';
- if(r.ok)QOVR[qKey()]=c;
+ if(QEDIT>=0){c.mcqs[QEDIT]={q:q,o:o,a:+tick.value};el('nMsg').textContent='✔ Question '+(QEDIT+1)+' saved.'}
+ else{c.mcqs.push({q:q,o:o,a:+tick.value});el('nMsg').textContent='✔ Question added. Total questions: '+c.mcqs.length+'. Write next question.'}
+ QOVR[qKey()]=c;qLoad();qClearForm();el('nq').focus();
 }
+function qEdit(i){let c=qCollect(),m=c.mcqs[i];QEDIT=i;
+ el('nq').value=m.q;[0,1,2,3].forEach(j=>el('no'+j).value=m.o[j]||'');
+ document.querySelectorAll('input[name=ncorrect]').forEach(r=>r.checked=+r.value===m.a);
+ el('qAddBtn').textContent='✔ Save Question '+(i+1);el('qCancelBtn').classList.remove('hide');
+ el('nMsg').textContent='Editing Question '+(i+1)+'. Change it, then press Save.';
+ el('nq').scrollIntoView({behavior:'smooth',block:'center'})}
+function qPreview(){let c=qCollect();
+ if(!c.mcqs.length){el('qPreview').innerHTML='<p class="note">No question yet. Add questions first (Step 4 to Step 7).</p>';return}
+ el('qPreview').innerHTML='<div class="preview"><h3 style="text-align:center">Class '+el('qClass').value+' — '+esc(el('qSubject').value)+'</h3>'+
+ '<p style="text-align:center"><b>'+esc(c.ch)+'</b><br>Name: __________ &nbsp; Roll No: ______ &nbsp; School: __________</p>'+
+ '<h4>Part A — Objective (tick one correct answer)</h4>'+
+ c.mcqs.map((m,i)=>'<p><b>Q'+(i+1)+'. '+esc(m.q)+'</b><br>'+m.o.map((o,j)=>'○ '+'ABCD'[j]+'. '+esc(o)).join('<br>')+'</p>').join('')+
+ (c.written.length?'<h4>Part B — Written Questions</h4>'+c.written.map((w,i)=>'<p><b>Q'+(c.mcqs.length+i+1)+'. '+esc(w)+'</b><br>________________________________________</p>').join(''):'')+
+ '</div><p class="note">This is preview only. Test is not published yet. Press Publish in Step 10.</p>';
+ el('qPreview').scrollIntoView({behavior:'smooth'})}
+function qCollect(){let c=qCurrent();
+ return{ch:c.ch,mcqs:JSON.parse(JSON.stringify(c.mcqs||[])),written:el('qWritten').value.split('\n').map(x=>x.trim()).filter(Boolean)}}
 let WEEKLY=[];
 function renderWeeklyList(){let d=el('weeklyList');if(el('cWeekly'))el('cWeekly').textContent=WEEKLY.length;if(!d)return;
  d.innerHTML=WEEKLY.length?'<table><tr><th>Title</th><th>Class</th><th>Subject</th><th>Chapter</th><th>Date</th><th></th></tr>'+
@@ -166,8 +230,8 @@ async function delWeekly(id){if(!confirm('Delete this weekly test? Students will
  el('qMsg').textContent=await saveWeeklyList()?'✔ Weekly test deleted by Admin.':'Delete failed.';
  renderWeeklyList()}
 async function qWeekly(){
- let title=el('weeklyTitle').value.trim(),date=el('weeklyDate').value;
- if(!title||!date){el('qMsg').textContent='Write Weekly Test Title and Date first (Weekly Test page).';showPage('weeklyPage');return}
+ let title=(el('weeklyTitle2').value||el('weeklyTitle').value).trim(),date=el('weeklyDate2').value||el('weeklyDate').value;
+ if(!title||!date){el('qMsg').textContent='Step 10: Write Weekly Test Title and Date first.';return}
  await qPublish();
  let cls=el('qClass').value,subj=el('qSubject').value,ci=+el('qChapter').value;
  WEEKLY.push({id:Date.now(),cls:cls,subject:subj,chapterIdx:ci,chapterName:QDATA[cls][subj][ci].ch,title:title,date:date});
