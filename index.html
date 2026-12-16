@@ -8,14 +8,14 @@
 <section id="home" class="card"><p class="big" id="chooseClass"></p><div id="classes"></div><p class="big" id="chooseSubject"></p><div id="subjects"></div>
 <div id="weekly"></div>
 <div class="weekly" id="accountCard"><p class="big">🎓 Student Admission / Account</p>
-<p id="accStatus">First time? Create your account. Weekly test message will come on your email and phone/WhatsApp.</p>
+<p id="accStatus">First time? Create your account first. Write your email and phone/WhatsApp number — Admin and Muse will send weekly test message on both.</p>
 <div id="accForm">
 <label>Student Name<input id="accName"></label>
 <label>Class<select id="accClass"><option>5</option><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option></select></label>
 <label>School Name<input id="accSchool"></label>
 <label>Roll Number<input id="accRoll"></label>
-<label>Email (Google email)<input id="accEmail" type="email" placeholder="name@gmail.com"></label>
-<label>Phone / WhatsApp Number<input id="accPhone" type="tel" placeholder="03xx xxxxxxx"></label>
+<label>Email (Google email) * Required<input id="accEmail" type="email" required placeholder="name@gmail.com"></label>
+<label>Phone / WhatsApp Number * Required<input id="accPhone" type="tel" required placeholder="03xx xxxxxxx"></label>
 <label>Password (you set it yourself)<input id="accPass" type="password"></label>
 <label style="display:block;margin:10px 0"><input type="checkbox" id="accConsent" style="width:auto;transform:scale(1.4);margin-right:10px">Yes, send me weekly test message on my email and phone/WhatsApp.</label>
 <button onclick="createAccount()">✔ Create Account</button>
@@ -265,6 +265,10 @@ function showAccount(){let s=JSON.parse(localStorage.getItem('account')||'null')
 async function createAccount(){
  let b={name:el('accName').value.trim(),class:el('accClass').value,school:el('accSchool').value.trim(),roll:el('accRoll').value.trim(),email:el('accEmail').value.trim(),phone:el('accPhone').value.trim(),password:el('accPass').value};
  let msg=el('accMsg');
+ if(!b.name||!b.school||!b.roll){msg.textContent='Please write name, school name and roll number.';return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email)){msg.textContent='Please write your correct email. Email is required.';el('accEmail').focus();return}
+ if(b.phone.replace(/\D/g,'').length<10){msg.textContent='Please write your correct phone/WhatsApp number. Phone is required.';el('accPhone').focus();return}
+ if(!b.password||b.password.length<4){msg.textContent='Please set your password.';return}
  if(!el('accConsent').checked){msg.textContent='Please tick Yes for weekly test message.';return}
  msg.textContent='Creating account...';
  try{let r=await fetch(API+'/api/test-account',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});let j=await r.json();

@@ -96,7 +96,7 @@
 <button onclick="emailAll()">✉ Email All / Class</button>
 <button class="alt" onclick="waAll()">💬 WhatsApp Links All / Class</button>
 <div id="waLinks"></div>
-<h2>Reminder List (Email + Phone)</h2><div id="reminders"></div>
+<h2>Reminder List by Class Group (Email + Phone)</h2><p>Admin can message from here. Muse also messages registered students every week by email, and gives WhatsApp links.</p><div id="reminders"></div>
 <p>Email button opens your email app with all addresses. WhatsApp gives one link per student — tap each to send. Automatic SMS is paid, so it is not used.</p>
 </section>
 <section class="card page" id="studentsPage"><h2>Add / Edit Student</h2>
@@ -138,9 +138,12 @@ async function loadData(){
  window.ALLSTUDENTS=j.students;window.ALLRECORDS=j.records;
  el('students').innerHTML=[5,6,7,8,9,10].map(c=>{let list=j.students.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">👥 Class ${c} Group — Students (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>School</th><th>Roll</th><th>Email</th><th>Phone</th><th></th></tr>'+list.map(s=>`<tr><td>${s.name}</td><td>${s.school}</td><td>${s.roll}</td><td>${s.email}</td><td>${s.phone}</td><td><button class="alt" onclick='editStudent(${JSON.stringify(s)})'>Edit</button><button class="del" onclick="delStudent(${s.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No student in Class '+c+' group yet.</p>')+'</div>'}).join('');
  el('records').innerHTML=[5,6,7,8,9,10].map(c=>{let list=j.records.filter(x=>String(x.class)===String(c));return `<div class="groupbox"><div class="grouphead">📊 Class ${c} Group — Records (${list.length})</div>`+(list.length?'<table><tr><th>Name</th><th>Subject</th><th>Chapter</th><th>Marks</th><th>Date</th><th></th></tr>'+list.map(x=>`<tr><td>${x.name||''}</td><td>${x.subject||''}</td><td>${x.chapter||''}</td><td>${x.score}/${x.total}</td><td>${new Date(x.created_at).toLocaleString()}</td><td><button class="del" onclick="delRecord(${x.id})">Delete</button></td></tr>`).join('')+'</table>':'<p>No record in Class '+c+' group yet.</p>')+'</div>'}).join('');renderClassGroups();
- window.STUDENTS=j.students;el('cStudents').textContent=j.students.length;el('cRecords').textContent=j.records.length;let rem=j.students.map(s=>({name:s.name,phone:s.phone,message:'Class '+s.class+' | '+s.email})).concat(j.reminders||[]);
- el('reminders').innerHTML=rem.length?'<table><tr><th>Name</th><th>Phone</th><th>Email / Class</th><th>WhatsApp</th></tr>'+
-  rem.map(x=>`<tr><td>${x.name}</td><td>${x.phone}</td><td>${x.message}</td><td><a target="_blank" href="https://wa.me/${String(x.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(document.getElementById('msgText').value)}">WhatsApp</a></td></tr>`).join('')+'</table>':'No reminders yet.';
+ window.STUDENTS=j.students;el('cStudents').textContent=j.students.length;el('cRecords').textContent=j.records.length;
+ let rem=j.students.map(s=>({name:s.name,class:s.class,email:s.email,phone:s.phone})).concat((j.reminders||[]).map(x=>({name:x.name,class:x.class,email:x.email||x.message||'',phone:x.phone})));
+ el('reminders').innerHTML=[5,6,7,8,9,10].map(c=>{let list=rem.filter(x=>String(x.class)===String(c));
+ return `<div class="groupbox"><div class="grouphead">✉️ Class ${c} Group — Message List (${list.length})</div>
+ <button onclick="el('msgClass').value='${c}';emailAll()">✉ Email Class ${c} All</button><button class="alt" onclick="el('msgClass').value='${c}';waAll()">💬 WhatsApp Class ${c} Links</button>`+
+ (list.length?'<table><tr><th>Name</th><th>Email</th><th>Phone</th><th>Message</th></tr>'+list.map(x=>`<tr><td>${x.name}</td><td>${x.email}</td><td>${x.phone}</td><td><a href="mailto:${x.email}?subject=${encodeURIComponent('Weekly Test Reminder')}&body=${encodeURIComponent(document.getElementById('msgText').value)}">Email</a> | <a target="_blank" href="https://wa.me/${String(x.phone).replace(/\D/g,'').replace(/^0/,'92')}?text=${encodeURIComponent(document.getElementById('msgText').value)}">WhatsApp</a></td></tr>`).join('')+'</table>':'<p>No student in Class '+c+' group yet.</p>')+'</div>'}).join('');
  (j.settings||[]).forEach(s=>{if(s.key==='weekly_note'&&el('weeklyNote'))el('weeklyNote').value=s.value;if(s.key==='questions_note')el('qNote').value=s.value});
 }
 function editStudent(s){el('sId').value=s.id;el('sName').value=s.name;el('sClass').value=s.class;el('sSchool').value=s.school;el('sRoll').value=s.roll;el('sEmail').value=s.email;el('sPhone').value=s.phone;window.scrollTo(0,0)}
