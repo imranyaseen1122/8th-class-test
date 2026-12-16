@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Online Test Admin</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:5;background:#7f1d1d;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}nav button{background:#fff;color:#7f1d1d;padding:10px 12px;font-size:15px;margin:0}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}</style></head>
+<style>body{font-family:system-ui,sans-serif;margin:0;background:#eef4ff;color:#122}header{background:#7f1d1d;color:#fff;padding:18px;text-align:center}main{max-width:900px;margin:auto;padding:14px}.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 8px #0002}button{background:#15803d;color:#fff;border:0;border-radius:10px;padding:12px 16px;font-size:16px;margin:6px;cursor:pointer}button.alt{background:#1d4ed8}button.del{background:#dc2626}input,select{width:100%;padding:12px;font-size:16px;margin:6px 0 12px;border:1px solid #999;border-radius:9px;box-sizing:border-box}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border:1px solid #ccc;padding:7px}.hide{display:none}nav{position:sticky;top:0;z-index:999;background:#7f1d1d;padding:6px;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px;justify-content:flex-start;-webkit-overflow-scrolling:touch}nav button{background:#fff;color:#7f1d1d;padding:8px 10px;font-size:14px;margin:0;white-space:nowrap;flex:0 0 auto;touch-action:manipulation}nav button.on{background:#facc15;color:#111}.page{display:none}.page.on{display:block}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#eef4ff;border-radius:12px;padding:18px;text-align:center;font-size:18px;font-weight:700;cursor:pointer}.note{font-weight:700;color:#14532d}.step{background:#fffbeb;border:2px solid #facc15;border-radius:14px;padding:16px;margin:14px 0}.step h3{margin:0 0 10px;font-size:20px}.step input,.step select,.step textarea{font-size:18px;padding:14px}textarea{width:100%;padding:14px;font-size:17px;border:1px solid #999;border-radius:9px;box-sizing:border-box}.bigbtn{width:100%;font-size:19px;padding:16px;margin:8px 0}.optrow{display:flex;gap:10px;align-items:center}.optrow b{font-size:20px}.optrow input[type=text]{flex:1}.optrow label{white-space:nowrap;font-weight:700}.optrow input[type=radio]{width:26px;height:26px}.qcard{background:#f8fafc;border:1px solid #cbd5e1;border-radius:12px;padding:14px;margin:10px 0;font-size:17px}.preview{background:#fff;border:2px solid #111;padding:20px;margin:12px 0;line-height:1.7}.count{font-size:19px;font-weight:800;color:#14532d}</style><script>function showPage(id){document.querySelectorAll('.page').forEach(function(p){p.classList.toggle('on',p.id===id)});document.querySelectorAll('#adminNav button').forEach(function(b){b.classList.toggle('on',b.dataset.p===id)});window.scrollTo(0,0)}</script></head>
 <body><header><h1>🔐 Online Test Admin</h1><p>Full control — students, records, weekly test, reminders</p></header>
 <main>
 <section class="card" id="loginCard"><h2>Admin Login</h2>
@@ -11,13 +11,13 @@
 
 <div class="hide" id="dash">
 <nav id="adminNav">
-<button data-p="dashboard" onclick="showPage('dashboard')">🏠 Dashboard</button>
-<button data-p="studentsPage" onclick="showPage('studentsPage')">👥 Students</button>
-<button data-p="testMaker" onclick="showPage('testMaker')">🧪 Test Maker</button>
-<button data-p="weeklyPage" onclick="showPage('weeklyPage')">🗓️ Weekly Test</button>
-<button data-p="recordsPage" onclick="showPage('recordsPage')">📊 Records</button>
-<button data-p="messagesPage" onclick="showPage('messagesPage')">✉️ Messages</button>
-<button data-p="settingsPage" onclick="showPage('settingsPage')">⚙️ Settings</button>
+<button type="button" data-p="dashboard" onclick="showPage('dashboard')">🏠 Dashboard</button>
+<button type="button" data-p="studentsPage" onclick="showPage('studentsPage')">👥 Students</button>
+<button type="button" data-p="testMaker" onclick="showPage('testMaker')">🧪 Test Maker</button>
+<button type="button" data-p="weeklyPage" onclick="showPage('weeklyPage')">🗓️ Weekly Test</button>
+<button type="button" data-p="recordsPage" onclick="showPage('recordsPage')">📊 Records</button>
+<button type="button" data-p="messagesPage" onclick="showPage('messagesPage')">✉️ Messages</button>
+<button type="button" data-p="settingsPage" onclick="showPage('settingsPage')">⚙️ Settings</button>
 </nav>
 <section class="card page" id="dashboard"><h2>🏠 Dashboard</h2>
 <div class="grid">
@@ -130,7 +130,6 @@ async function adminLogin(){
  else el('aMsg').textContent=j.error||'Login failed.';
  }catch(e){el('aMsg').textContent='Login failed. Check internet.'}
 }
-function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#adminNav button').forEach(b=>b.classList.toggle('on',b.dataset.p===id))}
 function adminLogout(){TOKEN='';sessionStorage.removeItem('testAdmin');location.reload()}
 function showDash(){el('loginCard').classList.add('hide');el('dash').classList.remove('hide');showPage('dashboard');loadData()}
 async function loadData(){
